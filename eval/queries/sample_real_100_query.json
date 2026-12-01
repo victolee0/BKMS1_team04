@@ -1,0 +1,16 @@
+{
+  "query_id": "real_100",
+  "query_text": "미국에 거주하는 미드 레벨(경력 3~5년) AI 엔지니어가 원격으로 근무할 수 있는 정규직 공고 중에서, 연봉이 12만 달러 미만인 공고는 제외하고 적합한 순서대로 찾아줘.",
+  "profile": {
+    "home_location": "United States",
+    "remote_required": true,
+    "years": 4,
+    "acceptable_years_range": [3, 5],
+    "target_role": "AI engineer (ML/AI/LLM engineer, Applied Scientist)",
+    "min_salary_usd": 120000,
+    "employment_type": "full-time",
+    "preferences": "AI/ML 모델을 만들거나 서비스에 적용하는 엔지니어링 업무"
+  },
+  "candidate_post_ids_file": "eval/labels/real_100_labels.csv",
+  "top_k": 10
+}
