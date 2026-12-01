@@ -1,0 +1,85 @@
+"""Recall@K, nDCG@K 및 정답 라벨 검증."""
+from __future__ import annotations
+
+import csv
+import json
+import math
+from pathlib import Path
+
+from .schemas import JobPost, RankedJob, normalize_post_id
+
+
+def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subset: bool = False) -> dict[str, int]:
+    """입력: post_id,relevance(0/1/2) JSON 배열. 출력: 전체 게시물 정답."""
+    path = Path(path)
+    if path.suffix.lower() == ".csv":
+        with path.open(encoding="utf-8-sig", newline="") as fp:
+            reader = csv.DictReader(fp)
+            if not {"post_id", "score"}.issubset(reader.fieldnames or []):
+                raise ValueError("CSV requires post_id,score columns")
+            rows = []
+            for row in reader:
+                score = (row.get("score") or "").strip()
+                if score not in {"0", "1", "2"}:
+                    raise ValueError(f"Invalid score for post_id={row.get('post_id')}")
+                rows.append({"post_id": row["post_id"], "relevance": int(score)})
+    else:
+        rows = json.loads(path.read_text(encoding="utf-8-sig"))
+    if not isinstance(rows, list):
+        raise ValueError("평가 JSON은 배열이어야 함")
+    labels: dict[str, int] = {}
+    for row in rows:
+        if not isinstance(row, dict) or not {"post_id", "relevance"}.issubset(row):
+            raise ValueError("평가 행에는 post_id,relevance가 필요함")
+        post_id, value = normalize_post_id(row["post_id"]), row["relevance"]
+        if post_id in labels:
+            raise ValueError(f"중복 라벨 ID: {post_id}")
+        if type(value) is not int or value not in (0, 1, 2):
+            raise ValueError(f"유효하지 않은 라벨: {post_id}={value}")
+        labels[post_id] = value
+    job_ids = {j.post_id for j in jobs}
+    if not labels:
+        raise ValueError("Labels must not be empty")
+    if set(labels) - job_ids or (not allow_subset and job_ids != set(labels)):
+        missing = sorted(job_ids - set(labels))[:5]
+        extra = sorted(set(labels) - job_ids)[:5]
+        raise ValueError(f"정답 라벨과 공고 ID 불일치: 누락={missing}, 초과={extra}")
+    if kind in ("synthetic", "real") and len(labels) != 100:
+        raise ValueError(f"{kind} 평가는 정확히 100개 공고가 필요함")
+    if kind == "synthetic":
+        hist = {i: list(labels.values()).count(i) for i in (0, 1, 2)}
+        if hist != {0: 75, 1: 20, 2: 5}:
+            raise ValueError(f"가상 데이터 라벨 분포 오류: {hist} (예상 75/20/5)")
+    return labels
+
+
+def recall_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int) -> float:
+    """입력: 추천 공고·정답 라벨. 출력: relevance=2 공고에 대한 Recall@K."""
+    gold = {key for key, val in labels.items() if val == 2}
+    if not gold:
+        return 0.0
+    found = {row.post_id for row in ranked[:k]}
+    return len(found & gold) / len(gold)
+
+
+def ndcg_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int) -> float:
+    """입력: 추천 순위·0/1/2 정답. 출력: 표준 exponential gain nDCG@K."""
+    def dcg(values: list[int]) -> float:
+        return sum((2 ** rel - 1) / math.log2(i + 2) for i, rel in enumerate(values))
+
+    actual = [labels.get(row.post_id, 0) for row in ranked[:k]]
+    ideal = sorted(labels.values(), reverse=True)[:k]
+    denom = dcg(ideal)
+    return dcg(actual) / denom if denom else 0.0
+
+
+def evaluate(ranked: list[RankedJob], labels: dict[str, int], kind: str) -> dict:
+    """입력: 방법별 추천 결과. 출력: 가상 Recall / 실제 nDCG / 데모 전체 지표."""
+    if kind == "synthetic":
+        return {"recall@5": recall_at_k(ranked, labels, 5),
+                "recall@10": recall_at_k(ranked, labels, 10)}
+    if kind == "real":
+        return {"ndcg@10": ndcg_at_k(ranked, labels, 10)}
+    return {"recall@5": recall_at_k(ranked, labels, 5),
+            "recall@10": recall_at_k(ranked, labels, 10),
+            "ndcg@10": ndcg_at_k(ranked, labels, 10)}
