@@ -9,8 +9,10 @@ from pathlib import Path
 from .schemas import JobPost, RankedJob, normalize_post_id
 
 
-def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subset: bool = False) -> dict[str, int]:
-    """입력: post_id,relevance(0/1/2) JSON 배열. 출력: 전체 게시물 정답."""
+def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subset: bool = False, max_score: int = 3) -> dict[str, int]:
+    """입력: post_id,relevance(0..max_score) JSON 배열. 출력: 전체 게시물 정답."""
+    if max_score not in (2, 3):
+        raise ValueError("max_score must be 2 or 3")
     path = Path(path)
     if path.suffix.lower() == ".csv":
         with path.open(encoding="utf-8-sig", newline="") as fp:
@@ -20,7 +22,7 @@ def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subse
             rows = []
             for row in reader:
                 score = (row.get("score") or "").strip()
-                if score not in {"0", "1", "2"}:
+                if score not in {str(i) for i in range(max_score + 1)}:
                     raise ValueError(f"Invalid score for post_id={row.get('post_id')}")
                 rows.append({"post_id": row["post_id"], "relevance": int(score)})
     else:
@@ -34,7 +36,7 @@ def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subse
         post_id, value = normalize_post_id(row["post_id"]), row["relevance"]
         if post_id in labels:
             raise ValueError(f"중복 라벨 ID: {post_id}")
-        if type(value) is not int or value not in (0, 1, 2):
+        if type(value) is not int or value not in range(max_score + 1):
             raise ValueError(f"유효하지 않은 라벨: {post_id}={value}")
         labels[post_id] = value
     job_ids = {j.post_id for j in jobs}
@@ -47,15 +49,17 @@ def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subse
     if kind in ("synthetic", "real") and len(labels) != 100:
         raise ValueError(f"{kind} 평가는 정확히 100개 공고가 필요함")
     if kind == "synthetic":
+        if max_score != 2:
+            raise ValueError("synthetic evaluation requires the legacy 0..2 scale")
         hist = {i: list(labels.values()).count(i) for i in (0, 1, 2)}
         if hist != {0: 75, 1: 20, 2: 5}:
             raise ValueError(f"가상 데이터 라벨 분포 오류: {hist} (예상 75/20/5)")
     return labels
 
 
-def recall_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int) -> float:
-    """입력: 추천 공고·정답 라벨. 출력: relevance=2 공고에 대한 Recall@K."""
-    gold = {key for key, val in labels.items() if val == 2}
+def recall_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int, *, relevant_score: int = 3) -> float:
+    """입력: 추천 공고·정답 라벨. 출력: 지정한 정답 등급 공고에 대한 Recall@K."""
+    gold = {key for key, val in labels.items() if val == relevant_score}
     if not gold:
         return 0.0
     found = {row.post_id for row in ranked[:k]}
@@ -63,7 +67,7 @@ def recall_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int) -> floa
 
 
 def ndcg_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int) -> float:
-    """입력: 추천 순위·0/1/2 정답. 출력: 표준 exponential gain nDCG@K."""
+    """입력: 추천 순위·등급 정답. 출력: 표준 exponential gain nDCG@K."""
     def dcg(values: list[int]) -> float:
         return sum((2 ** rel - 1) / math.log2(i + 2) for i, rel in enumerate(values))
 
@@ -73,13 +77,13 @@ def ndcg_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int) -> float:
     return dcg(actual) / denom if denom else 0.0
 
 
-def evaluate(ranked: list[RankedJob], labels: dict[str, int], kind: str) -> dict:
+def evaluate(ranked: list[RankedJob], labels: dict[str, int], kind: str, *, relevant_score: int = 3) -> dict:
     """입력: 방법별 추천 결과. 출력: 가상 Recall / 실제 nDCG / 데모 전체 지표."""
     if kind == "synthetic":
-        return {"recall@5": recall_at_k(ranked, labels, 5),
-                "recall@10": recall_at_k(ranked, labels, 10)}
+        return {"recall@5": recall_at_k(ranked, labels, 5, relevant_score=relevant_score),
+                "recall@10": recall_at_k(ranked, labels, 10, relevant_score=relevant_score)}
     if kind == "real":
         return {"ndcg@10": ndcg_at_k(ranked, labels, 10)}
-    return {"recall@5": recall_at_k(ranked, labels, 5),
-            "recall@10": recall_at_k(ranked, labels, 10),
+    return {"recall@5": recall_at_k(ranked, labels, 5, relevant_score=relevant_score),
+            "recall@10": recall_at_k(ranked, labels, 10, relevant_score=relevant_score),
             "ndcg@10": ndcg_at_k(ranked, labels, 10)}

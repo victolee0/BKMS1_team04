@@ -1,7 +1,7 @@
 """팀원들이 공유할 입출력 스키마 및 LLM 응답 형식."""
 from __future__ import annotations
 
-from typing import Literal
+from typing import Any, Literal
 from pydantic import AliasChoices, BaseModel, ConfigDict, Field, field_validator
 
 
@@ -172,10 +172,12 @@ class EligibilityResponse(BaseModel):
 
 
 class EvaluationQuery(BaseModel):
-    """All user facts and requirements belong in query_text."""
+    """query_text is model input; profile/grading retain evaluation metadata."""
     model_config = ConfigDict(extra="forbid")
     query_id: str = Field(min_length=1)
     query_text: str = Field(min_length=1)
+    profile: dict[str, dict[str, Any]] | None = None
+    grading: dict[str, str] | None = None
     candidate_post_ids_file: str = Field(min_length=1)
     top_k: int = Field(default=10, ge=10, strict=True)
 
@@ -185,3 +187,17 @@ class EvaluationQuery(BaseModel):
         if not value.strip():
             raise ValueError("Query fields must not be blank")
         return value
+
+    @field_validator("grading")
+    @classmethod
+    def validate_grading(cls, value: dict[str, str] | None) -> dict[str, str] | None:
+        if value is not None:
+            if set(value) not in ({"0", "1", "2"}, {"0", "1", "2", "3"}):
+                raise ValueError("grading must define scores 0..2 or 0..3")
+            if any(not description.strip() for description in value.values()):
+                raise ValueError("grading descriptions must not be blank")
+        return value
+
+    @property
+    def max_score(self) -> int:
+        return max(map(int, self.grading)) if self.grading else 3

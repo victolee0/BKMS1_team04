@@ -1,4 +1,4 @@
-"""Sample one post per score (0/1/2) and run the real extraction pipeline."""
+"""Sample one post per score (0/1/2/3) and run the real extraction pipeline."""
 from pathlib import Path
 import sys
 

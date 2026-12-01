@@ -49,16 +49,20 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--k", type=int, default=None)
     parser.add_argument("--sample-size", type=int, help="Smoke test: sample labeled posts, skip ranking evaluation")
     parser.add_argument("--sample-per-score", action="store_true",
-                        help="Smoke test: select one post for each score 0, 1, 2")
+                        help="Smoke test: select one post for each score 0, 1, 2, 3")
+    parser.add_argument("--sample-scores", nargs="+", type=int, default=[0, 1, 2, 3],
+                        help="Scores to sample with --sample-per-score (default: 0 1 2 3)")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--max-llm-calls", type=int, default=None,
                         help="Maximum generation API calls across methods (default: unlimited)")
     parser.add_argument("--out", default="results/example")
     args = parser.parse_args(argv)
     if args.sample_per_score:
-        if args.sample_size not in (None, 3):
-            parser.error("--sample-per-score requires --sample-size 3 (or omitted)")
-        args.sample_size = 3
+        if len(set(args.sample_scores)) != len(args.sample_scores):
+            parser.error("--sample-scores must not contain duplicates")
+        if args.sample_size not in (None, len(args.sample_scores)):
+            parser.error("--sample-size must match the number of --sample-scores (or be omitted)")
+        args.sample_size = len(args.sample_scores)
     if args.k is not None and args.k < 10:
         parser.error("평가 지표가 @10까지이므로 --k는 최소 10이어야 함")
     methods = list(METHODS) if args.methods == ["all"] else args.methods
@@ -84,7 +88,10 @@ def main(argv: list[str] | None = None) -> int:
     args.k = args.k if args.k is not None else query.top_k if query else 10
     profile = UserProfile(text=profile_text)
     all_jobs = load_json_posts(args.dataset)
-    labels = read_labels(labels_path, all_jobs, args.eval_kind, allow_subset=True)
+    max_score = query.max_score if query else 3
+    if args.sample_per_score and any(score < 0 or score > max_score for score in args.sample_scores):
+        parser.error("--sample-scores must be within the query grading scale")
+    labels = read_labels(labels_path, all_jobs, args.eval_kind, allow_subset=True, max_score=max_score)
     by_id = {job.post_id: job for job in all_jobs}
     jobs = [by_id[post_id] for post_id in sorted(labels)]
     n_labeled = len(jobs)
@@ -94,11 +101,11 @@ def main(argv: list[str] | None = None) -> int:
         rng = random.Random(args.seed)
         if args.sample_per_score:
             groups = {score: [job for job in jobs if labels[job.post_id] == score]
-                      for score in (0, 1, 2)}
+                      for score in args.sample_scores}
             missing = [score for score, group in groups.items() if not group]
             if missing:
                 parser.error(f"Cannot sample one post per score: no posts with score {missing}")
-            jobs = [rng.choice(groups[score]) for score in (0, 1, 2)]
+            jobs = [rng.choice(groups[score]) for score in args.sample_scores]
         else:
             jobs = rng.sample(jobs, args.sample_size)
     selected_labels = {job.post_id: labels[job.post_id] for job in jobs}
@@ -125,7 +132,7 @@ def main(argv: list[str] | None = None) -> int:
         try:
             ranked = run_pipeline(method, jobs, profile, metrics, llm, embedder,
                                   k=args.k, candidate_count=args.candidate_count)
-            values = {} if args.sample_size is not None else evaluate(ranked, labels, args.eval_kind)
+            values = {} if args.sample_size is not None else evaluate(ranked, labels, args.eval_kind, relevant_score=max_score)
             row = {"method": method, "backend": args.backend, "n_input": len(jobs),
                    "n_recommended": len(ranked), **values, **metrics.totals()}
             summary_rows.append(row)
@@ -150,6 +157,8 @@ def main(argv: list[str] | None = None) -> int:
         "note": "mock 결과는 API/실제 LLM 성능 측정이 아님" if args.backend == "mock" else "실제 API 호출 측정",
         "config": {"query_id": query.query_id if query else None,
                    "sample_size": args.sample_size, "sample_per_score": args.sample_per_score,
+                   "sample_scores": args.sample_scores if args.sample_per_score else None,
+                   "max_score": max_score, "recall_relevant_score": max_score,
                    "seed": args.seed, "n_labeled": n_labeled,
                    "selected_post_ids": [job.post_id for job in jobs], "methods": methods, "k": args.k, "candidate_count": args.candidate_count,
                    "max_llm_calls_across_methods": args.max_llm_calls, "attempted_llm_calls": global_budget.used,

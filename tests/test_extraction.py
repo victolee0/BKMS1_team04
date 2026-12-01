@@ -59,7 +59,7 @@ def test_location_and_disabled_rules():
     [{'post_id': 'p', 'relevance': True}],
     [{'post_id': 'p', 'relevance': '2'}],
     [{'post_id': 'p', 'relevance': 2.0}],
-    [{'post_id': 'p', 'relevance': 3}],
+    [{'post_id': 'p', 'relevance': 4}],
     [{'post_id': 'p', 'relevance': 2}] * 2,
     [{'post_id': 'other', 'relevance': 2}],
     {'p': 2},

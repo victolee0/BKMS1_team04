@@ -56,7 +56,7 @@ def test_metrics_known_values():
     ranked = [RankedJob(post_id=str(p), job_id=str(p), role='X', company=None,
                         url=None, score=100.0, rank=i+1, reason='')
               for i, p in enumerate([2,1,4,3])]
-    labels = {'1': 2, '2': 2, '3': 0, '4': 0}
+    labels = {'1': 3, '2': 3, '3': 0, '4': 0}
     assert recall_at_k(ranked, labels, 1) == 0.5
     assert recall_at_k(ranked, labels, 2) == 1.0
     assert ndcg_at_k(ranked, labels, 2) == pytest.approx(1.0)
