@@ -1,0 +1,7 @@
+[
+  {
+    "query_id": "US_AI_engineer",
+    "query_text": "I'm a US-based AI engineer with five years of experience, and I'm only interested in full-time ML/AI engineering roles, such as ML engineer, AI engineer, LLM engineer, applied scientist, or research engineer. The role must be open to candidates in the US and suit someone at my experience level. Ideally, I'd mainly work on building production LLM systems such as agents, RAG, or LLM inference and evaluation, the job would be fully remote, and the salary would be at least $120,000 a year. Please rank the matching postings from best to worst fit.",
+    "top_k": 10
+  }
+]
