@@ -1,0 +1,920 @@
+{
+  "original-pointwise": [
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "role": "Senior AI Engineer",
+      "company": "Tesselharbor",
+      "url": null,
+      "score": 100.0,
+      "rank": 1,
+      "reason": "Excellent fit: this is a full-time Senior AI Engineer role open worldwide and fully remote, matching the candidate’s US location and five years of experience. It centers on building and operating production RAG systems, a stated preference, and its $200k–$260k salary exceeds the $120k minimum."
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "role": "LLM Engineer",
+      "company": "Quillstead",
+      "url": null,
+      "score": 97.0,
+      "rank": 2,
+      "reason": "미국 거주자를 대상으로 한 풀타임 원격 LLM 엔지니어 직무이며, 요구 경력(약 5년 이상)이 사용자의 경력과 맞습니다. 연봉 $140k–$180k로 최소 기준을 넘고, 프로덕션 LLM 추론·서빙을 직접 담당해 선호하는 업무와도 매우 잘 맞습니다."
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": 95.0,
+      "rank": 3,
+      "reason": "미국 거주자가 지원할 수 있는 정규직 Applied AI Engineer 역할이며, 연봉 $160k–$210k로 희망 최저액을 넘습니다. 프로덕션 에이전트와 도구 호출 워크플로를 구축하고 실패 사례를 처리하는 업무가 선호하는 AI/LLM 시스템 개발과 매우 잘 맞습니다. 완전 원격이지만 연 2회 대면 모임이 있고, 공고에 경력 연수가 명시되지 않아 5년 경력 수준과의 적합성은 확인하기 어렵습니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 92.0,
+      "rank": 4,
+      "reason": "미국 거주자를 위한 풀타임 AI Engineer 역할이며, 완전 원격 근무와 5년 경력 조건이 선호와 잘 맞습니다. 실제 사용자가 의존하는 LLM 에이전트 구축, 도구 연동, 평가 및 신뢰성 개선이 핵심 업무라 선호하는 프로덕션 LLM 개발과도 특히 밀접합니다. 다만 연봉이 공개되지 않아 희망 기준인 연 $120,000 이상인지 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 88.0,
+      "rank": 5,
+      "reason": "직무와 경력 수준이 매우 잘 맞습니다. 미국 내 완전 원격이며, 연봉 $150k–$200k로 희망 하한을 넘습니다. 프로덕션 LLM 추론 서빙, 지연시간·GPU 비용 최적화, 라우팅·배칭·캐싱 등 선호하는 업무와 직접적으로 일치하고 요구 경력 5년 이상도 충족합니다. 다만 정규직 여부가 공고에 명시되지 않아 ‘풀타임만 가능’ 조건은 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_004",
+      "job_id": "syn_004:0",
+      "role": "Research Engineer",
+      "company": "Wrenbeam",
+      "url": null,
+      "score": 82.0,
+      "rank": 6,
+      "reason": "정규직 Research Engineer로 선호하는 AI/ML 직무에 해당하고, 북미 원격 근무라 미국 지원자도 가능해 보입니다. 모델·프롬프트 변경을 위한 오프라인 평가 세트, 회귀 테스트, 평가 보고서를 구축하는 업무는 선호한 LLM 평가 분야와 직접 맞습니다. 다만 업무가 에이전트·RAG·추론 시스템 구축보다는 평가 프레임워크에 집중되어 있고, 5년 경력 수준에 대한 요건과 연봉은 공고에 없어 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "role": "Senior ML Engineer",
+      "company": "Bravaforge",
+      "url": null,
+      "score": 82.0,
+      "rank": 7,
+      "reason": "미국 내 풀타임 Senior ML Engineer 직무로, 사용자의 5년 경력과 잘 맞고 에이전트형 LLM 및 프로덕션 시스템 구축이 핵심 업무라 기술 선호도도 높습니다. 연봉 $150k–$200k는 최소 기준을 넉넉히 충족합니다. 다만 주 3일 뉴욕 사무실 출근이 필수라 완전 원격 선호와는 차이가 있어 점수를 낮췄습니다."
+    },
+    {
+      "post_id": "syn_063",
+      "job_id": "syn_063:0",
+      "role": "LLM Engineer",
+      "company": "Velobeam",
+      "url": null,
+      "score": 82.0,
+      "rank": 8,
+      "reason": "미국 내 풀타임 LLM 엔지니어 직무로, 5년 경력과 잘 맞고 연봉($180k–$240k)도 최소 기준을 충분히 넘습니다. 대규모 문서 기반 RAG 파이프라인 구축, 검색·재랭킹·답변 근거화가 주된 업무라 선호하는 프로덕션 LLM 시스템 개발과도 높은 관련성이 있습니다. 다만 주 5일 샌프란시스코 사무실 출근이 필요해 완전 원격 선호와는 맞지 않습니다."
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": 82.0,
+      "rank": 9,
+      "reason": "정규직 AI 엔지니어 역할로, 미국 거주 지원이 가능하고 사용자의 5년 경력에도 잘 맞습니다. 프로덕션 LLM 에이전트의 신뢰성 개선이 핵심 업무라 선호하는 에이전트 구축 경험과 특히 잘 부합합니다. 다만 연봉 범위가 $100k–$125k로 희망 최저액 $120k를 보장하지 않고, 미주 원격이라고만 명시되어 완전 원격 여부도 불확실합니다."
+    },
+    {
+      "post_id": "syn_009",
+      "job_id": "syn_009:0",
+      "role": "ML Engineer",
+      "company": "Wrengrid",
+      "url": null,
+      "score": 78.0,
+      "rank": 10,
+      "reason": "미국 내 원격 정규직 ML 엔지니어 직무이며, 5년 경력은 요구 경력(4년 이상)에 부합하고 연봉도 선호 하한인 $120,000을 넘습니다. 생산 환경에 배포하는 업무도 포함됩니다. 다만 핵심 분야가 컴퓨터 비전 기반 결함 탐지이며, 선호하는 LLM 시스템(에이전트·RAG·추론·평가) 개발은 공고에 나타나지 않아 이상적인 직무와는 차이가 있습니다."
+    }
+  ],
+  "original-pairwise": [
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "role": "Senior AI Engineer",
+      "company": "Tesselharbor",
+      "url": null,
+      "score": null,
+      "rank": 1,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": null,
+      "rank": 2,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "role": "LLM Engineer",
+      "company": "Quillstead",
+      "url": null,
+      "score": null,
+      "rank": 3,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "role": "Senior ML Engineer",
+      "company": "Bravaforge",
+      "url": null,
+      "score": null,
+      "rank": 4,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": null,
+      "rank": 5,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": null,
+      "rank": 6,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": null,
+      "rank": 7,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_099",
+      "job_id": "syn_099:0",
+      "role": "Senior LLM Engineer",
+      "company": "Bravanest",
+      "url": null,
+      "score": null,
+      "rank": 8,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_063",
+      "job_id": "syn_063:0",
+      "role": "LLM Engineer",
+      "company": "Velobeam",
+      "url": null,
+      "score": null,
+      "rank": 9,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "role": "LLM Engineer",
+      "company": "Sablestead",
+      "url": null,
+      "score": null,
+      "rank": 10,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    }
+  ],
+  "structured-pointwise": [
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": 98.0,
+      "rank": 1,
+      "reason": "주요 업무가 프로덕션 환경의 툴 사용형 AI 에이전트와 에이전트 워크플로 구축·운영으로, 프로덕션 LLM 시스템을 만들고자 하는 선호와 매우 잘 맞습니다. 미국 또는 캐나다 어디서나 가능한 완전 원격 근무이며, 연봉 $160,000~$210,000도 최소 희망액인 $120,000을 충분히 충족합니다."
+    },
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "role": "Senior AI Engineer",
+      "company": "Tesselharbor",
+      "url": null,
+      "score": 98.0,
+      "rank": 2,
+      "reason": "선호 조건과 매우 잘 맞습니다. 직무의 핵심이 실제 사용자에게 제공되는 프로덕션 RAG 시스템 구축·운영이며, 문서 파싱, 청킹, 하이브리드 검색, 재순위화, 출처 기반 답변 생성까지 선호하는 업무와 직접 일치합니다. 전 세계 완전 원격 근무가 가능하고 연봉도 $200,000~$260,000로 희망 기준인 $120,000 이상을 충족합니다."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 97.0,
+      "rank": 3,
+      "reason": "선호사항과 매우 잘 맞습니다. 직무의 중심이 프로덕션 LLM 추론 시스템이며, 모델 서빙·라우팅·배칭·캐싱·성능 및 비용 최적화를 직접 맡습니다. 미국 내 어디서나 완전 원격이고 연봉도 $150k–$200k로 희망 최저액인 $120k를 넘습니다. 다만 에이전트나 RAG보다 추론 인프라에 특화된 역할입니다."
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "role": "LLM Engineer",
+      "company": "Corvimint",
+      "url": null,
+      "score": 96.0,
+      "rank": 4,
+      "reason": "선호하는 프로덕션 LLM 시스템 구축과 직접 맞닿아 있으며, 특히 보안 에이전트·도구 연동·평가를 담당합니다. 미국 또는 캐나다 원격 근무 조건과 연봉 연환산 $180k~$240k도 원격·최저 $120k 선호를 충족합니다. 다만 12개월 계약직이며 정규직 전환이 보장되지 않는 점은 유의할 사항입니다."
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "role": "Principal LLM Engineer",
+      "company": "Veloloop",
+      "url": null,
+      "score": 96.0,
+      "rank": 5,
+      "reason": "선호하는 생산 환경의 LLM 시스템 구축과 에이전트 개발에 직접 부합하며, 직무는 제조 업무용 에이전트의 설계·평가·운영을 다룹니다. 완전 원격(미국)이고 연봉 $200k~$260k로 최소 희망액 $120k를 크게 웃돕니다. 다만 역할에 기술 방향 설정, 멘토링, 고객 임원 대상 설명 등 리더십 업무 비중도 포함됩니다."
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "role": "AI Engineer",
+      "company": "Rivunest",
+      "url": null,
+      "score": 96.0,
+      "rank": 6,
+      "reason": "선호와 매우 잘 맞습니다. 커뮤니티 솔라용 에이전트와 도구를 설계하고, 고객 업무에 적용하며 평가 세트를 구축하는 역할이라 프로덕션 LLM 시스템·에이전트·평가 업무에 직접 부합합니다. 원격 근무이고 연봉 환산액도 $150,000~$200,000으로 최소 기준인 $120,000을 넘습니다. 다만 12개월 기간제 계약이며 이후 고용은 보장되지 않는다는 점은 장기 고용을 원할 경우 고려할 사항입니다."
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "role": "LLM Engineer",
+      "company": "Quillstead",
+      "url": null,
+      "score": 96.0,
+      "rank": 7,
+      "reason": "LLM 추론·서빙을 엔드투엔드로 맡고 배칭, KV-cache 튜닝, 양자화, GPU 비용 최적화를 수행하는 직무라 프로덕션 LLM 시스템 선호와 매우 잘 맞습니다. 미국 원격 근무이며 연봉 범위가 $140k~$180k로 선호하는 최소 연봉 $120k를 넘습니다."
+    },
+    {
+      "post_id": "syn_091",
+      "job_id": "syn_091:0",
+      "role": "ML Engineer, Inference",
+      "company": "Sablevane",
+      "url": null,
+      "score": 96.0,
+      "rank": 8,
+      "reason": "주요 업무가 대규모 고객지원 문서 컬렉션의 RAG 파이프라인 개선, 검색·재랭킹, 평가 구축 및 추론팀과의 협업으로, 프로덕션 LLM 시스템 선호와 매우 잘 맞습니다. 미국 내 완전 원격이며 연환산 급여 $130k–$165k로 최소 $120k 조건도 충족합니다. 다만 12개월 계약직이고 정규직 전환이 보장되지 않는 점은 선호조건에 명시되진 않았지만 고려할 사항입니다."
+    },
+    {
+      "post_id": "syn_027",
+      "job_id": "syn_027:0",
+      "role": "AI Engineer",
+      "company": "Sablewise",
+      "url": null,
+      "score": 94.0,
+      "rank": 9,
+      "reason": "직무의 핵심이 LLM 기능의 평가 체계 구축, 회귀 테스트, LLM-as-judge 보정, 운영 실패를 테스트 케이스로 전환하는 도구 개발이라 ‘프로덕션 LLM 시스템 구축·평가’ 선호와 매우 잘 맞습니다. 미국 내 완전 원격이며 연환산 보수 $200k~$260k로 최소 급여 조건도 충족합니다. 다만 업무가 일반적인 에이전트·RAG 개발보다 평가에 특히 집중되고, 처음 약 3개월은 계약직이라는 점은 고려할 요소입니다."
+    },
+    {
+      "post_id": "syn_072",
+      "job_id": "syn_072:0",
+      "role": "ML Engineer",
+      "company": "Kestrawise",
+      "url": null,
+      "score": 94.0,
+      "rank": 10,
+      "reason": "주요 선호와 매우 잘 맞습니다. 업무의 중심이 프로덕션 LLM 에이전트의 워크플로 설계·신뢰성 개선·평가이며, 미국 원격 근무가 가능하고 계약 기간의 연환산 급여도 연 $130k~$165k로 최소 기준 $120k를 넘습니다. 다만 처음 3개월은 계약직이고 이후 정규직 전환은 상호 합의에 달려 있으며, 전환 후 급여 조건은 공고에 명시되지 않아 확인이 필요합니다."
+    }
+  ],
+  "structured-pairwise": [
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "role": "Senior AI Engineer",
+      "company": "Tesselharbor",
+      "url": null,
+      "score": null,
+      "rank": 1,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": null,
+      "rank": 2,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "role": "LLM Engineer",
+      "company": "Corvimint",
+      "url": null,
+      "score": null,
+      "rank": 3,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_091",
+      "job_id": "syn_091:0",
+      "role": "ML Engineer, Inference",
+      "company": "Sablevane",
+      "url": null,
+      "score": null,
+      "rank": 4,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_072",
+      "job_id": "syn_072:0",
+      "role": "ML Engineer",
+      "company": "Kestrawise",
+      "url": null,
+      "score": null,
+      "rank": 5,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": null,
+      "rank": 6,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "role": "LLM Engineer",
+      "company": "Quillstead",
+      "url": null,
+      "score": null,
+      "rank": 7,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "role": "AI Engineer",
+      "company": "Rivunest",
+      "url": null,
+      "score": null,
+      "rank": 8,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "role": "Principal LLM Engineer",
+      "company": "Veloloop",
+      "url": null,
+      "score": null,
+      "rank": 9,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_005",
+      "job_id": "syn_005:0",
+      "role": "Principal Research Engineer",
+      "company": "Halcyloop",
+      "url": null,
+      "score": null,
+      "rank": 10,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    }
+  ],
+  "bm25-prefilter-pointwise": [
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": 96.0,
+      "rank": 1,
+      "reason": "미국 거주 지원이 가능한 정규직 Applied AI Engineer 직무로, 선호하는 AI 엔지니어링 분야와 잘 맞습니다. 에이전트·툴/API 호출 워크플로를 구축해 프로덕션에 배포하고 실패 상황을 처리하는 일이 핵심이어서, 프로덕션 LLM 시스템을 만들고 싶다는 선호와 특히 높은 일치도를 보입니다. 미국·캐나다 완전 원격이며 연봉 $160k–$210k로 원격 및 최소 연봉 조건도 충족합니다. 다만 공고에 요구 경력 연수가 없어 5년 경력 수준에 대한 적합성은 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 94.0,
+      "rank": 2,
+      "reason": "미국 거주 지원자 대상의 정규직 AI Engineer 역할이며, 요구 경력 5년 이상으로 지원자의 경력 수준과 맞습니다. 실사용 LLM 에이전트의 설계·구현, 도구 호출, 평가 및 신뢰성 개선이 핵심 업무라 선호하는 프로덕션 LLM 구축과도 매우 잘 부합하고, 완전 원격 조건도 충족합니다. 다만 급여가 공개되지 않아 연 $120,000 이상인지 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 91.0,
+      "rank": 3,
+      "reason": "미국 지원 가능, 완전 원격, 연봉 $150k–$200k로 선호 조건을 충족하며, 5년 경력도 요구 수준과 맞습니다. 프로덕션 LLM 추론·서빙을 직접 구축하고 비용·지연시간·품질을 최적화하는 역할이라 희망하는 LLM 시스템 분야와 특히 잘 맞습니다. 다만 정규직 여부가 공고에 명시되지 않아 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": 91.0,
+      "rank": 4,
+      "reason": "직무와 경력의 적합도가 높습니다. 정규직 AI 엔지니어 역할이며 미국에서 원격 근무가 가능하고, 5년 경력은 요구되는 3년 이상에 부합합니다. 특히 실제 운영 중인 LLM 에이전트의 신뢰성 개선을 맡아 선호하는 프로덕션 LLM 시스템 구축과 직접 연결됩니다. 다만 연봉 범위가 $100,000~$125,000이므로 희망 최저액인 $120,000 이상이 보장되지는 않습니다."
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "role": "Senior ML Engineer",
+      "company": "Bravaforge",
+      "url": null,
+      "score": 82.0,
+      "rank": 5,
+      "reason": "직무와의 적합도가 높습니다. 정규직 미국 ML 엔지니어 역할이며, 5년 경력은 요구 경력(3년 이상)에 부합합니다. 프로덕션 에이전트와 툴 호출 시스템을 구축하는 일이 선호하는 LLM 시스템 개발과 직접 맞고, 연봉도 선호 하한인 $120,000을 넘습니다. 다만 주 3일 뉴욕 사무실 출근이 필요해 완전 원격 선호와는 맞지 않습니다."
+    },
+    {
+      "post_id": "syn_045",
+      "job_id": "syn_045:0",
+      "role": "Applied Scientist",
+      "company": "Kestraforge",
+      "url": null,
+      "score": 78.0,
+      "rank": 6,
+      "reason": "미국 거주자 대상의 풀타임 원격 Applied Scientist 직무이며, 5년 경력은 요구하는 4년 이상에 부합하고 연봉($200k–$260k)도 희망 하한선인 $120k를 크게 넘습니다. 다만 핵심 업무가 거래 데이터 기반 사기 탐지와 그래디언트 부스팅·그래프 특성·실시간 스코어링이며, 선호하는 프로덕션 LLM 시스템(에이전트, RAG, 추론·평가) 개발과는 거리가 있습니다."
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "role": "Applied Scientist",
+      "company": "Junopath",
+      "url": null,
+      "score": 78.0,
+      "rank": 7,
+      "reason": "경력 5년이 요구사항(응용 ML 4년 이상)에 부합하고, Applied Scientist 직무에서 RAG 파이프라인 구축·검색·재정렬·근거 기반 생성과 품질 평가를 직접 다루므로 핵심 선호와 잘 맞습니다. 정규직이며 미국 내 시애틀 근무라 지원 조건에도 부합합니다. 다만 주 2일 출근하는 하이브리드 근무로 완전 원격 선호와 다르고, 연봉 정보가 없어 연 $120,000 이상인지 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "role": "LLM Engineer",
+      "company": "Sablestead",
+      "url": null,
+      "score": 78.0,
+      "rank": 8,
+      "reason": "정규직 LLM 엔지니어로서 에이전트, 툴 호출, 계획 및 안전성 검증을 구축하므로 선호하는 프로덕션 LLM 업무와 매우 잘 맞습니다. 미국 내 근무 가능하고 연봉도 $170k–$210k로 기준을 충족합니다. 다만 샌프란시스코 온사이트 근무라 선호하는 완전 원격 조건과 다르며, 공고의 senior 수준이 경력 5년에 적합한지는 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "role": "Senior ML Engineer",
+      "company": "Tesselstead",
+      "url": null,
+      "score": 76.0,
+      "rank": 9,
+      "reason": "Strong overall match: this is a full-time Senior ML Engineer role suited to five years of experience, open to US-based candidates, with remote work and compensation well above the $120,000 minimum. The production ML work—search ranking, query understanding, evaluation, and service ownership—fits your ML engineering interests. However, the core focus is search/ranking rather than production LLM systems, and the team meets in person twice a year, so it may not meet your ideal of primarily LLM work and fully remote work."
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "role": "LLM Engineer",
+      "company": "Corvimint",
+      "url": null,
+      "score": 72.0,
+      "rank": 10,
+      "reason": "미국 거주 지원 가능하고, 5년 경력은 요구 경력(4년+)에 부합합니다. 보안 업무용 LLM 에이전트 구축, 도구 연동, 가드레일·승인 흐름, 평가 업무가 선호하는 프로덕션 LLM 엔지니어링과 특히 잘 맞으며 연봉도 선호 기준을 충족합니다. 다만 12개월 기간제 계약이고 정규직 전환이 보장되지 않으며, 상근 여부도 공고에 명시되지 않았습니다. 상근 고용이 필수 조건이라면 이 점을 확인하기 전까지는 적합도를 낮게 보는 것이 타당합니다."
+    }
+  ],
+  "bm25-prefilter-pairwise": [
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": null,
+      "rank": 1,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": null,
+      "rank": 2,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": null,
+      "rank": 3,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "role": "Senior ML Engineer",
+      "company": "Bravaforge",
+      "url": null,
+      "score": null,
+      "rank": 4,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": null,
+      "rank": 5,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "role": "Applied Scientist",
+      "company": "Junopath",
+      "url": null,
+      "score": null,
+      "rank": 6,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "role": "LLM Engineer",
+      "company": "Sablestead",
+      "url": null,
+      "score": null,
+      "rank": 7,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_045",
+      "job_id": "syn_045:0",
+      "role": "Applied Scientist",
+      "company": "Kestraforge",
+      "url": null,
+      "score": null,
+      "rank": 8,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "role": "Senior ML Engineer",
+      "company": "Tesselstead",
+      "url": null,
+      "score": null,
+      "rank": 9,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "role": "ML Engineer, Platform",
+      "company": "Corvistead",
+      "url": null,
+      "score": null,
+      "rank": 10,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    }
+  ],
+  "structured-bm25-prefilter-pointwise": [
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": 100.0,
+      "rank": 1,
+      "reason": "선호조건과 매우 잘 맞습니다. 핵심 업무가 에이전트형 AI 워크플로를 구축해 실제 운영 환경에 배포하는 것이며, 페이어 포털·EHR·스케줄링 서비스 연동과 운영 중 실패 대응도 포함됩니다. 완전 원격이고 연봉이 $160,000~$210,000로 희망 최저액인 $120,000을 넘습니다."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 100.0,
+      "rank": 2,
+      "reason": "선호하는 프로덕션 LLM 시스템 구축과 직접 맞닿은 추론 서빙 직무로, 모델 라우팅·배칭·캐싱 및 지연시간과 GPU 비용 최적화를 담당합니다. 미국 전역 완전 원격이며 연봉 $150,000–$200,000으로 희망 하한인 $120,000을 넘습니다."
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "role": "LLM Engineer",
+      "company": "Corvimint",
+      "url": null,
+      "score": 96.0,
+      "rank": 3,
+      "reason": "선호하는 프로덕션 LLM 시스템 구축과 직접 맞닿은 에이전트 개발 직무이며, 원격 근무가 가능하고 연환산 급여도 $180k~$240k로 최소 기준인 $120k를 넘습니다. 다만 12개월 고정 기간 계약이고 정규직 전환이 보장되지 않는 점은 고려할 사항입니다."
+    },
+    {
+      "post_id": "syn_027",
+      "job_id": "syn_027:0",
+      "role": "AI Engineer",
+      "company": "Sablewise",
+      "url": null,
+      "score": 96.0,
+      "rank": 4,
+      "reason": "LLM 기능의 평가 프레임워크, 오프라인 평가 세트, 회귀 테스트, LLM-as-judge 보정 등 프로덕션 LLM 시스템의 평가 업무를 직접 주도하므로 선호하는 업무와 매우 잘 맞습니다. 미국 내 완전 원격이며 계약 기간 연환산 보수도 연 $200,000~$260,000으로 희망 최저액 $120,000을 크게 넘습니다. 다만 처음 약 3개월은 계약직이고 이후 정규직 전환 조건이므로 고용 형태에는 약간의 불확실성이 있습니다."
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "role": "AI Engineer",
+      "company": "Rivunest",
+      "url": null,
+      "score": 92.0,
+      "rank": 5,
+      "reason": "직무가 프로덕션 LLM 에이전트와 도구 설계, 평가 세트 구축을 중심으로 하므로 선호하는 업무와 매우 잘 맞습니다. 원격 근무이며 연 환산 보수도 $150k–$200k로 최소 희망액을 충족합니다. 다만 12개월 계약직이고 이후 고용 연장이 보장되지 않으며, 풀타임 여부도 공고에 명시되지 않아 장기 고용 안정성 측면에서 약간의 불확실성이 있습니다."
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "role": "ML Engineer",
+      "company": "Yarrowise",
+      "url": null,
+      "score": 89.0,
+      "rank": 6,
+      "reason": "선호도와의 적합도가 높습니다. LLM 평가 프레임워크, 회귀 테스트, LLM-as-judge, 사용자 피드백 기반 테스트 케이스 구축이 핵심 업무라 프로덕션 LLM 시스템 구축·평가 선호와 직접 맞닿아 있습니다. 미국 내 완전 원격이며 연환산 급여도 $145k–$190k로 희망 최저액 $120k를 넘습니다. 다만 최초 3개월 계약 후 상호 합의에 따라 정규직 전환되는 방식이고, 전환이 보장되지는 않습니다."
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "role": "Principal LLM Engineer",
+      "company": "Veloloop",
+      "url": null,
+      "score": 88.0,
+      "rank": 7,
+      "reason": "선호하는 프로덕션 LLM 시스템 구축과 직접 맞닿은 에이전트·툴 호출·평가 아키텍처를 다루고, 미국 내 완전 원격이며 연봉도 선호 최저액인 $120,000을 크게 웃돕니다. 다만 공고는 여러 해의 프로덕션 ML/LLM 경험과 팀 간 기술 방향 설정을 요구하는 principal급 역할입니다. 후보자의 경력 정보가 없어 이 수준의 자격 충족 여부는 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": 85.0,
+      "rank": 8,
+      "reason": "프로덕션 환경에서 운용 중인 LLM 에이전트를 구축하고 신뢰성을 책임지는 역할로, 선호하는 실전 LLM 시스템 개발과 매우 잘 맞습니다. 미주 지역 완전 원격 조건도 충족합니다. 연봉 범위가 $100k–$125k로 최소 희망액인 $120k를 일부 구간에서 충족하지만, 실제 제안액이 $120k 이상인지 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 82.0,
+      "rank": 9,
+      "reason": "프로덕션 LLM 에이전트 구축과 평가가 핵심 업무라 선호하는 업무와 매우 잘 맞고, 미국 전역 완전 원격도 충족합니다. 다만 연봉 정보가 없어 최소 USD 120,000 조건 충족 여부는 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "role": "Applied Scientist",
+      "company": "Junopath",
+      "url": null,
+      "score": 68.0,
+      "rank": 10,
+      "reason": "RAG 파이프라인 구축·개선, 검색·재순위화, 근거 기반 생성과 답변 품질 평가가 주 업무라서 프로덕션 LLM 시스템 구축 선호와 매우 잘 맞습니다. 다만 주 2일 출근하는 하이브리드 근무로 완전 원격 선호에는 맞지 않으며, 연봉 정보가 없어 연 $120,000 이상인지 확인할 수 없습니다."
+    }
+  ],
+  "extract-filter-pairwise": [
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "role": "Senior AI Engineer",
+      "company": "Tesselharbor",
+      "url": null,
+      "score": null,
+      "rank": 1,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_091",
+      "job_id": "syn_091:0",
+      "role": "ML Engineer, Inference",
+      "company": "Sablevane",
+      "url": null,
+      "score": null,
+      "rank": 2,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": null,
+      "rank": 3,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "role": "LLM Engineer",
+      "company": "Corvimint",
+      "url": null,
+      "score": null,
+      "rank": 4,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "role": "LLM Engineer",
+      "company": "Quillstead",
+      "url": null,
+      "score": null,
+      "rank": 5,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "role": "Principal LLM Engineer",
+      "company": "Veloloop",
+      "url": null,
+      "score": null,
+      "rank": 6,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_072",
+      "job_id": "syn_072:0",
+      "role": "ML Engineer",
+      "company": "Kestrawise",
+      "url": null,
+      "score": null,
+      "rank": 7,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": null,
+      "rank": 8,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "role": "AI Engineer",
+      "company": "Rivunest",
+      "url": null,
+      "score": null,
+      "rank": 9,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "syn_027",
+      "job_id": "syn_027:0",
+      "role": "AI Engineer",
+      "company": "Sablewise",
+      "url": null,
+      "score": null,
+      "rank": 10,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    }
+  ],
+  "extract-bm25-filter-pointwise": [
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": 100.0,
+      "rank": 1,
+      "reason": "프로덕션 환경에서 에이전트와 도구/API 연동 워크플로를 구축·운영하는 일이 핵심이라 LLM 시스템 구축 선호와 매우 잘 맞습니다. 완전 원격 근무이며, 연봉 범위($160,000~$210,000)도 선호 기준인 $120,000 이상을 충족합니다."
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "role": "Principal LLM Engineer",
+      "company": "Veloloop",
+      "url": null,
+      "score": 98.0,
+      "rank": 2,
+      "reason": "프로덕션 LLM 에이전트와 툴 호출 워크플로의 아키텍처·평가를 이끄는 역할로, 프로덕션 LLM 시스템 구축을 주요 업무로 원하는 조건에 매우 잘 맞습니다. 미국 완전 원격이며 연봉도 $200,000~$260,000로 최소 기준인 $120,000을 크게 웃돕니다. 다만 원격 근무 가능 지역이 미국으로 한정되어 있어 미국 외 거주자라면 적합하지 않을 수 있습니다."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 98.0,
+      "rank": 3,
+      "reason": "프로덕션 LLM 추론·서빙이 핵심 업무이며, 모델 라우팅·배칭·캐싱과 지연시간 및 GPU 비용 최적화를 직접 담당해 선호하는 LLM 시스템 구축 역할과 매우 잘 맞습니다. 미국 전역 원격 근무가 가능하고 연봉 범위($150,000~$200,000)도 희망 기준인 $120,000 이상을 충족합니다."
+    },
+    {
+      "post_id": "syn_005",
+      "job_id": "syn_005:0",
+      "role": "Principal Research Engineer",
+      "company": "Halcyloop",
+      "url": null,
+      "score": 96.0,
+      "rank": 4,
+      "reason": "RAG 파이프라인과 검색·그라운딩·평가 아키텍처를 이끄는 것이 핵심 업무라 프로덕션 LLM 시스템 선호와 매우 잘 맞습니다. 미주 전역 원격 근무가 가능하고 연봉도 $160,000~$210,000으로 희망 기준인 $120,000 이상을 충족합니다. 다만 주된 영향력이 기술 방향 설정과 8명 팀의 멘토링에 있는 principal급 리더십 역할이므로, 구현 중심 업무를 선호한다면 일부 차이가 있을 수 있습니다."
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "role": "ML Engineer",
+      "company": "Yarrowise",
+      "url": null,
+      "score": 95.0,
+      "rank": 5,
+      "reason": "주요 업무가 LLM 평가 프레임워크 구축, 회귀 테스트, LLM-as-judge 및 사용자 피드백을 통한 테스트 개선으로, 프로덕션 LLM 시스템의 평가·개선과 매우 잘 맞습니다. 미국 내 완전 원격이며 연환산 보수도 $145,000~$190,000으로 최소 선호액 $120,000을 충족합니다. 다만 처음 3개월은 계약직이고 이후 정규직 전환은 상호 적합성에 달려 있습니다."
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "role": "LLM Engineer",
+      "company": "Corvimint",
+      "url": null,
+      "score": 93.0,
+      "rank": 6,
+      "reason": "프로덕션 LLM 에이전트를 구축하고 보안 업무에 적용하는 것이 핵심이라 선호하는 에이전트·추론·평가 중심 역할과 잘 맞습니다. 미국·캐나다 완전 원격이며 연환산 보수도 $180k~$240k로 희망 기준인 $120k를 넘습니다. 다만 12개월 고정 계약이고 정규직 전환이 보장되지 않는 점은 선호조건상 감점 요소입니다."
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "role": "AI Engineer",
+      "company": "Rivunest",
+      "url": null,
+      "score": 92.0,
+      "rank": 7,
+      "reason": "프로덕션 LLM 에이전트와 도구를 설계·구축하고 출시 전 평가 세트를 만드는 일이 핵심이어서 첫 번째 선호와 매우 잘 맞습니다. 미국 내 완전 원격이며 연환산 보수 $150,000~$200,000도 최소 기준인 $120,000을 충족합니다. 다만 보장된 기간이 12개월인 계약직이고 이후 고용은 확정되지 않았다는 점이 감점 요인입니다."
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": 84.0,
+      "rank": 8,
+      "reason": "프로덕션에서 운영 중인 LLM 에이전트의 신뢰성을 맡는 역할이라 에이전트 구축·운영 선호와 매우 잘 맞습니다. 미주 어디서나 가능한 완전 원격 근무도 선호를 충족합니다. 연봉은 $100,000~$125,000으로 희망 기준인 $120,000 이상을 충족할 수 있지만, 상단에 가까운 금액이 보장되지는 않아 감점했습니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 80.0,
+      "rank": 9,
+      "reason": "프로덕션 LLM 에이전트를 설계·개선하는 일이 핵심이라 선호하는 역할과 잘 맞고, 미국 내 완전 원격 근무도 명시되어 있습니다. 다만 연봉 정보가 없어 연 $120,000 이상인지 확인할 수 없으므로 점수를 일부 낮췄습니다."
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "role": "Senior ML Engineer",
+      "company": "Bravaforge",
+      "url": null,
+      "score": 72.0,
+      "rank": 10,
+      "reason": "프로덕션 LLM 에이전트와 툴 호출 워크플로를 설계·출시하고 안정성을 높이는 일이 핵심이라 직무 선호와 매우 잘 맞습니다. 연봉도 $150k–$200k로 희망 하한인 $120k를 넘습니다. 다만 주 3일 뉴욕 사무실 근무가 명시되어 있어 완전 원격 선호와는 크게 어긋납니다."
+    }
+  ]
+}
