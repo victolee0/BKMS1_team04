@@ -3,7 +3,8 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from threading import Lock
 from typing import TypeVar
 
 from pydantic import BaseModel
@@ -23,11 +24,14 @@ class CallBudget:
     """여러 파이프라인이 공유하는 최대 API 요청 횟수 (실패한 시도 포함)."""
     max_calls: int | None = None
     used: int = 0
+    _lock: Lock = field(default_factory=Lock, init=False, repr=False, compare=False)
 
     def reserve(self):
-        if self.max_calls is not None and self.used >= self.max_calls:
-            raise RuntimeError(f"전체 API 호출 한도({self.max_calls}) 초과: --max-llm-calls 확인")
-        self.used += 1
+        with self._lock:
+            if self.max_calls is not None and self.used >= self.max_calls:
+                raise RuntimeError(f"전체 API 호출 한도({self.max_calls}) 초과: --max-llm-calls 확인")
+            self.used += 1
+
 
 
 class LLMClient:
@@ -64,12 +68,16 @@ class EmbeddingClient:
 
     def embed(self, stage: str, texts: list[str], batch_size: int = 32) -> list[list[float]]:
         """입력: 텍스트 배열. 출력: 동일한 순서의 임베딩 배열."""
+        if batch_size < 1:
+            raise ValueError("batch_size must be positive")
         vectors: list[list[float]] = []
-        for offset in range(0, len(texts), batch_size):
-            chunk = texts[offset:offset + batch_size]
+        chunks = [texts[offset:offset + batch_size] for offset in range(0, len(texts), batch_size)]
+        def process(chunk):
             result = self.client.embeddings.create(model=self.model, input=chunk)
             self.metrics.usage(stage, result.usage.prompt_tokens, 0, embedding=True)
-            vectors.extend([x.embedding for x in sorted(result.data, key=lambda v: v.index)])
+            return [x.embedding for x in sorted(result.data, key=lambda v: v.index)]
+        for chunk_vectors in self.metrics.map(stage, process, chunks):
+            vectors.extend(chunk_vectors)
         return vectors
 
 

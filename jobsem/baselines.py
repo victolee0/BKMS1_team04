@@ -62,7 +62,7 @@ def baseline_single_prompt(jobs: list[JobPost], profile: UserProfile,
     """입력: 공고 원문 N개·사용자 전체 프로필. 출력: 단일 호출/게시물로 얻은 추천 순위."""
     chosen: list[tuple[JobPost, str, str, float, str]] = []
     with metrics.stage("baseline_single_prompt", len(jobs)) as metric:
-        for job in jobs:
+        def process(job):
             result = llm.generate(
                 "baseline_single_prompt",
                 "이 단일 프롬프트에서 채용공고 직무를 분리하고 사용자 필수조건 충족 여부와 "
@@ -75,9 +75,10 @@ def baseline_single_prompt(jobs: list[JobPost], profile: UserProfile,
             )
             valid = [x for x in result.roles if x.eligibility == "eligible"]
             if not valid:
-                continue
+                return None
             best = max(valid, key=lambda x: x.score)
-            chosen.append((job, best.company or "", best.role, best.score, best.reason))
+            return job, best.company or "", best.role, best.score, best.reason
+        chosen = [row for row in metrics.map("baseline_single_prompt", process, jobs) if row is not None]
         chosen.sort(key=lambda x: (-x[3], x[0].post_id))
         ranked = [RankedJob(
             post_id=j.post_id, job_id=j.post_id, company=company or None,

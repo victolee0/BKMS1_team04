@@ -9,9 +9,9 @@ from jobsem.database import load_json_posts
 from jobsem.evaluation import read_labels
 
 BASE = Path(__file__).resolve().parents[1]
-QUERY = BASE / 'eval/queries/sample_real_100_query.json'
+QUERY = BASE / 'data/eval/queries.json'
 DATASET = BASE / 'data/raw/postings.jsonl'
-LABELS = BASE / 'eval/labels/real_100_labels.example.csv'
+LABELS = BASE / 'data/eval/real_labels.csv'
 
 
 def test_csv_selects_real_100():
@@ -37,7 +37,7 @@ def test_bad_csv(tmp_path, rows):
 
 
 def test_repeat_runs_preserve_outputs_and_sample(tmp_path):
-    args = ['--dataset', str(DATASET), '--query', str(QUERY), '--eval-kind', 'real',
+    args = ['--dataset', str(DATASET), '--query', str(QUERY), '--labels', str(LABELS), '--eval-kind', 'real',
             '--backend', 'mock', '--methods', 'extract-filter-pointwise',
             '--sample-size', '3', '--seed', '42', '--out', str(tmp_path)]
     assert main(args) == 0
@@ -59,7 +59,7 @@ def test_repeat_runs_preserve_outputs_and_sample(tmp_path):
 
 
 def test_full_evaluation_subset(tmp_path):
-    assert main(['--dataset', str(DATASET), '--query', str(QUERY), '--eval-kind', 'real',
+    assert main(['--dataset', str(DATASET), '--query', str(QUERY), '--labels', str(LABELS), '--eval-kind', 'real',
                  '--backend', 'mock', '--methods', 'baseline-bm25', '--out', str(tmp_path)]) == 0
     summary = json.loads(next(tmp_path.glob('*/summary.json')).read_text(encoding='utf8'))
     assert summary['results'][0]['n_input'] == 100
@@ -74,17 +74,17 @@ def test_query_only_enters_profile_extract(tmp_path, monkeypatch):
         payloads.append((stage, payload))
         return original(self, stage, system, payload, response_model)
     monkeypatch.setattr(MockLLMClient, 'generate', record)
-    assert main(['--dataset', str(DATASET), '--query', str(QUERY), '--eval-kind', 'real',
+    assert main(['--dataset', str(DATASET), '--query', str(QUERY), '--labels', str(LABELS), '--eval-kind', 'real',
                  '--backend', 'mock', '--methods', 'extract-filter-pointwise', '--sample-size', '3',
                  '--out', str(tmp_path)]) == 0
-    query = json.loads(QUERY.read_text(encoding='utf8'))
+    query = json.loads(QUERY.read_text(encoding='utf8'))[0]
     assert payloads[0] == ('sem_profile_extract', {'text': query['query_text']})
     for _, payload in payloads:
         assert not {'score', 'header', 'labels', 'note'} & payload.keys()
 
 
 def test_one_post_per_score_reproducible(tmp_path):
-    args = ['--dataset', str(DATASET), '--query', str(QUERY), '--eval-kind', 'real',
+    args = ['--dataset', str(DATASET), '--query', str(QUERY), '--labels', str(LABELS), '--eval-kind', 'real',
             '--backend', 'mock', '--methods', 'extract-filter-pointwise',
             '--sample-per-score', '--sample-scores', '0', '1', '2', '--seed', '42', '--out', str(tmp_path)]
     assert main(args) == 0
@@ -127,11 +127,11 @@ def test_per_score_rejects_incompatible_sample_size():
 
 def test_remote_query_metadata_and_grade_validation():
     from jobsem.schemas import EvaluationQuery
-    query = EvaluationQuery.model_validate_json(QUERY.read_text(encoding='utf8'))
+    query = EvaluationQuery.model_validate(json.loads(QUERY.read_text(encoding='utf8'))[0])
     assert query.max_score == 3
-    assert query.profile['preferred']['fully_remote'] is True
-    assert 'Preferred:' in query.query_text
-    assert (QUERY.parent / query.candidate_post_ids_file).is_file()
+    assert query.profile is None
+    assert query.query_id == 'US_AI_engineer'
+    assert query.candidate_post_ids_file is None
     with pytest.raises(ValueError):
         EvaluationQuery.model_validate(query.model_dump() | {'grading': {'0': 'bad', '3': 'good'}})
 
@@ -173,3 +173,62 @@ def test_default_scale_without_grading(tmp_path):
     path = tmp_path / 'labels.csv'
     path.write_text('post_id,score\np,3\n', encoding='utf8')
     assert read_labels(path, [JobPost(post_id='p', text='AI')], 'demo') == {'p': 3}
+
+
+@pytest.mark.parametrize('kind', ['real', 'synthetic'])
+def test_new_evaluation_files_and_full_cli(kind, tmp_path):
+    from jobsem.database import load_query
+    posts_path = BASE / f'data/eval/{kind}_postings.jsonl'
+    labels_path = BASE / f'data/eval/{kind}_labels.csv'
+    posts = load_json_posts(posts_path)
+    query = load_query(QUERY, 'US_AI_engineer')
+    labels = read_labels(labels_path, posts, kind, query_id=query.query_id)
+    assert len(posts) == len(labels) == 100
+    assert set(labels.values()) == {0, 1, 2, 3}
+    assert main(['--dataset', str(posts_path), '--query', str(QUERY), '--query-id', query.query_id,
+                 '--labels', str(labels_path), '--eval-kind', kind, '--backend', 'mock',
+                 '--methods', 'all', '--out', str(tmp_path)]) == 0
+    summary = json.loads(next(tmp_path.glob('*/summary.json')).read_text(encoding='utf8'))
+    assert not summary['errors']
+    assert len(summary['results']) == 14
+    assert all(r['n_input'] == 100 for r in summary['results'])
+    metric = 'ndcg@10' if kind == 'real' else 'recall@10'
+    assert all(metric in r for r in summary['results'])
+
+
+def test_query_array_selection(tmp_path):
+    from jobsem.database import load_query
+    path = tmp_path / 'queries.json'
+    queries = [{'query_id': q, 'query_text': 'AI roles', 'top_k': 10} for q in ['a', 'b']]
+    path.write_text(json.dumps(queries), encoding='utf8')
+    assert load_query(path, 'b').query_id == 'b'
+    with pytest.raises(ValueError, match='Multiple queries'):
+        load_query(path)
+    with pytest.raises(ValueError, match='not found'):
+        load_query(path, 'missing')
+    path.write_text(json.dumps([queries[0], queries[0]]), encoding='utf8')
+    with pytest.raises(ValueError, match='Duplicate'):
+        load_query(path, 'a')
+
+
+def test_grade_labels_are_scoped_by_query(tmp_path):
+    from jobsem.schemas import JobPost
+    path = tmp_path / 'labels.csv'
+    path.write_text('query_id,post_id,role,grade\na,p,Engineer,3\nb,p,Engineer,0\n', encoding='utf8')
+    posts = [JobPost(post_id='p', text='AI')]
+    assert read_labels(path, posts, 'demo', query_id='a') == {'p': 3}
+    assert read_labels(path, posts, 'demo', query_id='b') == {'p': 0}
+    with pytest.raises(ValueError, match='Multiple label queries'):
+        read_labels(path, posts, 'demo')
+    with pytest.raises(ValueError, match='No labels'):
+        read_labels(path, posts, 'demo', query_id='missing')
+    path.write_text('query_id,post_id,role,grade\na,p,Engineer,4\n', encoding='utf8')
+    with pytest.raises(ValueError, match='Invalid grade'):
+        read_labels(path, posts, 'demo', query_id='a')
+
+
+def test_array_query_requires_labels_argument(tmp_path):
+    with pytest.raises(SystemExit) as exc:
+        main(['--dataset', str(DATASET), '--query', str(QUERY), '--backend', 'mock', '--out', str(tmp_path / 'out')])
+    assert exc.value.code == 2
+    assert not (tmp_path / 'out').exists()

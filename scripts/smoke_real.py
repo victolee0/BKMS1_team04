@@ -10,8 +10,10 @@ from jobsem.cli import main
 
 if __name__ == '__main__':
     raise SystemExit(main([
-        '--dataset', str(ROOT / 'data/raw/postings.jsonl'),
-        '--query', str(ROOT / 'eval/queries/sample_real_100_query.json'),
+        '--dataset', str(ROOT / 'data/eval/real_postings.jsonl'),
+        '--query', str(ROOT / 'data/eval/queries.json'),
+        '--query-id', 'US_AI_engineer',
+        '--labels', str(ROOT / 'data/eval/real_labels.csv'),
         '--eval-kind', 'real',
         '--backend', 'openai',
         '--methods', 'extract-no-filter-pointwise',

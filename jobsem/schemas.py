@@ -178,10 +178,10 @@ class EvaluationQuery(BaseModel):
     query_text: str = Field(min_length=1)
     profile: dict[str, dict[str, Any]] | None = None
     grading: dict[str, str] | None = None
-    candidate_post_ids_file: str = Field(min_length=1)
+    candidate_post_ids_file: str | None = Field(default=None, min_length=1)
     top_k: int = Field(default=10, ge=10, strict=True)
 
-    @field_validator("query_id", "query_text", "candidate_post_ids_file")
+    @field_validator("query_id", "query_text")
     @classmethod
     def nonblank(cls, value: str) -> str:
         if not value.strip():

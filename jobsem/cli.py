@@ -6,17 +6,33 @@ import csv
 import json
 import os
 import random
-from uuid import uuid4
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-from .database import load_json_posts
+from .database import load_json_posts, load_query
 from .evaluation import evaluate, read_labels
 from .llm import LLMClient, EmbeddingClient, MockLLMClient, MockEmbeddingClient, CallBudget
 from .metrics import Metrics
 from .pipelines import METHODS, run_pipeline
-from .schemas import UserProfile, EvaluationQuery
+from .schemas import UserProfile
+
+
+def create_run_directory(root: Path, methods: list[str]) -> Path:
+    """KST timestamp and method name; atomic creation avoids overwrites."""
+    timestamp = datetime.now(timezone(timedelta(hours=9))).strftime("%y%m%d%H%M%S")
+    method = methods[0] if len(methods) == 1 else "multi"
+    base_name = f"{timestamp}_{method}"
+    root.mkdir(parents=True, exist_ok=True)
+    suffix = 0
+    while True:
+        name = base_name if suffix == 0 else f"{base_name}_{suffix:02d}"
+        path = root / name
+        try:
+            path.mkdir(exist_ok=False)
+            return path
+        except FileExistsError:
+            suffix += 1
 
 
 def write_csv(path: Path, rows: list[dict]):
@@ -39,12 +55,14 @@ def main(argv: list[str] | None = None) -> int:
     profile_source.add_argument("--query", help="Evaluation query JSON")
     profile_source.add_argument("--profile", help="UTF-8 프로필 텍스트 파일 경로")
     profile_source.add_argument("--profile-text", help="자연어 프로필 직접 입력")
-    parser.add_argument("--labels", help="post_id,score CSV (overrides query label path); legacy JSON supported")
+    parser.add_argument("--query-id", help="Select a query from the query JSON array")
+    parser.add_argument("--labels", help="query_id,post_id,role,grade CSV; legacy score CSV/JSON supported")
     parser.add_argument("--eval-kind", choices=["synthetic", "real", "demo"], default="demo")
     parser.add_argument("--methods", nargs="+", default=["baseline-bm25", "original-pointwise", "structured-pointwise"], help="방법명 또는 all")
     parser.add_argument("--backend", choices=["mock", "openai"], default="mock")
     parser.add_argument("--model", default=os.getenv("OPENAI_MODEL", "gpt-4.1-mini"))
     parser.add_argument("--embedding-model", default=os.getenv("OPENAI_EMBED_MODEL", "text-embedding-3-small"))
+    parser.add_argument("--concurrency", type=int, default=5, help="Maximum concurrent independent API requests (default: 5)")
     parser.add_argument("--candidate-count", type=int, default=50)
     parser.add_argument("--k", type=int, default=None)
     parser.add_argument("--sample-size", type=int, help="Smoke test: sample labeled posts, skip ranking evaluation")
@@ -57,6 +75,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="Maximum generation API calls across methods (default: unlimited)")
     parser.add_argument("--out", default="results/example")
     args = parser.parse_args(argv)
+    if args.concurrency < 1:
+        parser.error("--concurrency must be at least 1")
     if args.sample_per_score:
         if len(set(args.sample_scores)) != len(args.sample_scores):
             parser.error("--sample-scores must not contain duplicates")
@@ -75,10 +95,17 @@ def main(argv: list[str] | None = None) -> int:
     query = None
     if args.query:
         query_path = Path(args.query).resolve()
-        query = EvaluationQuery.model_validate_json(query_path.read_text(encoding="utf-8-sig"))
+        query = load_query(query_path, args.query_id)
         profile_text = query.query_text
-        labels_path = Path(args.labels) if args.labels else query_path.parent / query.candidate_post_ids_file
+        if args.labels:
+            labels_path = Path(args.labels)
+        elif query.candidate_post_ids_file:
+            labels_path = query_path.parent / query.candidate_post_ids_file
+        else:
+            parser.error("--labels is required when the query has no candidate_post_ids_file")
     else:
+        if args.query_id:
+            parser.error("--query-id requires --query")
         if not args.labels:
             parser.error("--labels is required without --query")
         labels_path = Path(args.labels)
@@ -91,7 +118,8 @@ def main(argv: list[str] | None = None) -> int:
     max_score = query.max_score if query else 3
     if args.sample_per_score and any(score < 0 or score > max_score for score in args.sample_scores):
         parser.error("--sample-scores must be within the query grading scale")
-    labels = read_labels(labels_path, all_jobs, args.eval_kind, allow_subset=True, max_score=max_score)
+    labels = read_labels(labels_path, all_jobs, args.eval_kind, allow_subset=True, max_score=max_score,
+                         query_id=query.query_id if query else None)
     by_id = {job.post_id: job for job in all_jobs}
     jobs = [by_id[post_id] for post_id in sorted(labels)]
     n_labeled = len(jobs)
@@ -110,9 +138,8 @@ def main(argv: list[str] | None = None) -> int:
             jobs = rng.sample(jobs, args.sample_size)
     selected_labels = {job.post_id: labels[job.post_id] for job in jobs}
 
-    run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ") + "_" + uuid4().hex[:8]
-    out = Path(args.out) / run_id
-    out.mkdir(parents=True, exist_ok=False)
+    out = create_run_directory(Path(args.out), methods)
+    run_id = out.name
     (out / "rankings").mkdir()
     (out / "intermediates").mkdir()
     snapshot = {
@@ -124,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
     summary_rows, stage_rows, errors = [], [], []
     global_budget = CallBudget(max_calls=args.max_llm_calls)
     for method in methods:
-        metrics = Metrics()
+        metrics = Metrics(concurrency=args.concurrency, progress=True, method=method)
         llm = MockLLMClient(metrics) if args.backend == "mock" else LLMClient(
             metrics, model=args.model, budget=global_budget)
         embedder = MockEmbeddingClient(metrics) if args.backend == "mock" else EmbeddingClient(
@@ -155,7 +182,7 @@ def main(argv: list[str] | None = None) -> int:
         "run_type": "smoke" if args.sample_size is not None else "evaluation",
         "backend": args.backend,
         "note": "mock 결과는 API/실제 LLM 성능 측정이 아님" if args.backend == "mock" else "실제 API 호출 측정",
-        "config": {"query_id": query.query_id if query else None,
+        "config": {"concurrency": args.concurrency, "query_id": query.query_id if query else None,
                    "sample_size": args.sample_size, "sample_per_score": args.sample_per_score,
                    "sample_scores": args.sample_scores if args.sample_per_score else None,
                    "max_score": max_score, "recall_relevant_score": max_score,

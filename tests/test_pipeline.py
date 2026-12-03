@@ -16,9 +16,9 @@ BASE = Path(__file__).resolve().parents[1]
 def inputs():
     import json
     posts = load_json_posts(BASE / 'data/raw/postings.jsonl')
-    query = json.loads((BASE / 'eval/queries/sample_real_100_query.json').read_text(encoding='utf8'))
+    query = json.loads((BASE / 'data/eval/queries.json').read_text(encoding='utf8'))[0]
     profile = UserProfile(text=query['query_text'])
-    labels = read_labels(BASE / 'eval/labels/real_100_labels.example.csv', posts, kind='real', allow_subset=True)
+    labels = read_labels(BASE / 'data/eval/real_labels.csv', posts, kind='real', allow_subset=True)
     posts = [p for p in posts if p.post_id in labels]
     return posts, profile, labels
 
@@ -26,7 +26,7 @@ def inputs():
 def test_dataset_contract():
     jobs, profile, labels = inputs()
     assert len(jobs) == 100
-    assert set(labels.values()) == {0,1,2}
+    assert set(labels.values()) == {0,1,2,3}
     assert {p.post_id for p in jobs} == set(labels)
 
 

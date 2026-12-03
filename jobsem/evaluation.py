@@ -9,7 +9,7 @@ from pathlib import Path
 from .schemas import JobPost, RankedJob, normalize_post_id
 
 
-def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subset: bool = False, max_score: int = 3) -> dict[str, int]:
+def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subset: bool = False, max_score: int = 3, query_id: str | None = None) -> dict[str, int]:
     """입력: post_id,relevance(0..max_score) JSON 배열. 출력: 전체 게시물 정답."""
     if max_score not in (2, 3):
         raise ValueError("max_score must be 2 or 3")
@@ -17,13 +17,29 @@ def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subse
     if path.suffix.lower() == ".csv":
         with path.open(encoding="utf-8-sig", newline="") as fp:
             reader = csv.DictReader(fp)
-            if not {"post_id", "score"}.issubset(reader.fieldnames or []):
-                raise ValueError("CSV requires post_id,score columns")
+            fields = set(reader.fieldnames or [])
+            score_column = "grade" if "grade" in fields else "score"
+            if not {"post_id", score_column}.issubset(fields):
+                raise ValueError("CSV requires post_id,grade columns (legacy score supported)")
+            raw_rows = list(reader)
+            if "query_id" in fields:
+                ids = {(row.get("query_id") or "").strip() for row in raw_rows}
+                if "" in ids:
+                    raise ValueError("Label query_id must not be blank")
+                if query_id is None:
+                    if len(ids) != 1:
+                        raise ValueError("Multiple label queries; specify query_id")
+                    selected_query = next(iter(ids))
+                else:
+                    selected_query = query_id
+                if selected_query not in ids:
+                    raise ValueError(f"No labels for query_id={selected_query}")
+                raw_rows = [row for row in raw_rows if row["query_id"].strip() == selected_query]
             rows = []
-            for row in reader:
-                score = (row.get("score") or "").strip()
+            for row in raw_rows:
+                score = (row.get(score_column) or "").strip()
                 if score not in {str(i) for i in range(max_score + 1)}:
-                    raise ValueError(f"Invalid score for post_id={row.get('post_id')}")
+                    raise ValueError(f"Invalid grade for post_id={row.get('post_id')}")
                 rows.append({"post_id": row["post_id"], "relevance": int(score)})
     else:
         rows = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -48,12 +64,6 @@ def read_labels(path: str | Path, jobs: list[JobPost], kind: str, *, allow_subse
         raise ValueError(f"정답 라벨과 공고 ID 불일치: 누락={missing}, 초과={extra}")
     if kind in ("synthetic", "real") and len(labels) != 100:
         raise ValueError(f"{kind} 평가는 정확히 100개 공고가 필요함")
-    if kind == "synthetic":
-        if max_score != 2:
-            raise ValueError("synthetic evaluation requires the legacy 0..2 scale")
-        hist = {i: list(labels.values()).count(i) for i in (0, 1, 2)}
-        if hist != {0: 75, 1: 20, 2: 5}:
-            raise ValueError(f"가상 데이터 라벨 분포 오류: {hist} (예상 75/20/5)")
     return labels
 
 

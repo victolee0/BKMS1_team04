@@ -47,23 +47,47 @@ python -m pytest -q
 
 구현 목록: [pipelines.py](jobsem/pipelines.py)의 `METHODS`. `--methods all`로 14개 방법 전체 실행
 
+## 평가 데이터
+
+| 파일 (`data/eval/`) | 용도 |
+|---|---|
+| `queries.json` | 쿼리 배열: `query_id`, `query_text`, `top_k` |
+| `real_postings.jsonl`, `real_labels.csv` | 실데이터 100개와 정답 |
+| `synthetic_postings.jsonl`, `synthetic_labels.csv` | 합성데이터 100개와 정답 |
+| `real_prelabels.csv` | 사전 라벨 참고용, 기본 평가에서 미사용 |
+| `labeling_guide.md` | 조건별 라벨링 기준 |
+
+라벨 CSV: `query_id,post_id,role,grade`. 선택한 query_id의 라벨만 평가에 사용. `role`은 정답 검수용으로 모델 입력에서 제외, `grade`는 0~3점
+
+- 0: 필수조건 불충족
+- 1: 필수조건 충족·주요 업무 선호 불일치
+- 2: 필수조건 충족·production LLM 업무 일치
+- 3: 2점 조건 + 완전 원격근무 + 명시 급여 범위 상한 $120K 이상
+
+
 ## 실행
 
 
-**100개 평가**
+**실데이터 100개 평가 — nDCG@10**
 
 ```powershell
-python -m jobsem.cli --dataset data/raw/postings.jsonl --query eval/queries/sample_real_100_query.json --eval-kind real --backend openai --methods extract-filter-pointwise --out results/eval
+python -m jobsem.cli --dataset data/eval/real_postings.jsonl --query data/eval/queries.json --query-id US_AI_engineer --labels data/eval/real_labels.csv --eval-kind real --backend openai --methods extract-filter-pointwise --out results/eval
+```
+
+**합성 데이터 100개 평가 — Recall@5·10**
+
+```powershell
+python -m jobsem.cli --dataset data/eval/synthetic_postings.jsonl --query data/eval/queries.json --query-id US_AI_engineer --labels data/eval/synthetic_labels.csv --eval-kind synthetic --backend openai --methods extract-filter-pointwise --out results/synthetic
 ```
 
 `--methods all`로 전체 비교, `--candidate-count`로 BM25 후보 수 지정. 호출 제한 필요 시 `--max-llm-calls 500`처럼 명시. 미지정 시 제한 없음, 결과 설정의 호출 상한은 `null`
 
 ## 결과
 
-매 실행마다 `<out>/<UTC시각>_<고유ID>/` 신규 생성, 기존 결과 보존
+매 실행마다 `<out>/<YYMMDDHHMMSS>_<PIPELINENAME>/` 신규 생성. 같은 초에 이름 중복 시 `_01`, `_02` 순으로 추가하여 기존 결과 보존
 
 ```text
-results/eval/20261201T100000_123456Z_a1b2c3d4/
+results/eval/261203103000_extract-filter-pointwise/
 ├── inputs.json
 ├── summary.json
 ├── summary.csv
@@ -83,13 +107,12 @@ results/eval/20261201T100000_123456Z_a1b2c3d4/
 ```json
 {
   "query": {
-    "query_id": "real_100",
+    "query_id": "US_AI_engineer",
     "query_text": "I require remote work from the US...",
-    "candidate_post_ids_file": "../labels/real_100_labels.example.csv",
     "top_k": 10
   },
-  "dataset_path": "C:/project/data/raw/postings.jsonl",
-  "labels_path": "C:/project/eval/labels/real_100_labels.example.csv",
+  "dataset_path": "C:/project/data/eval/real_postings.jsonl",
+  "labels_path": "C:/project/data/eval/real_labels.csv",
   "posts": [{"post_id": "49922584", "content": "Example AI role...", "url": null}],
   "labels": {"49922584": 2}
 }
@@ -106,7 +129,7 @@ results/eval/20261201T100000_123456Z_a1b2c3d4/
 {
   "run_type": "evaluation",
   "backend": "openai",
-  "config": {"query_id": "real_100", "sample_size": null, "n_labeled": 100, "k": 10},
+  "config": {"query_id": "US_AI_engineer", "sample_size": null, "n_labeled": 100, "k": 10},
   "results": [{
     "method": "extract-filter-pointwise", "backend": "openai",
     "n_input": 100, "n_recommended": 10, "ndcg@10": 0.82,
@@ -117,7 +140,7 @@ results/eval/20261201T100000_123456Z_a1b2c3d4/
 }
 ```
 
-`real`: nDCG@10 / `synthetic`: Recall@5·10 / `demo`: 모두. 평가 단위 `post_id`, Recall 정답 `score=2`. `run_type=smoke`에서는 정확도 필드 없음. 비용은 호출·토큰 기준이며 금액 환산 없음
+`real`: nDCG@10 / `synthetic`: Recall@5·10 / `demo`: 모두. 평가 단위 `post_id`, Recall 정답 `grade=3`. `run_type=smoke`에서는 정확도 필드 없음. 비용은 호출·토큰 기준이며 금액 환산 없음
 
 ### `summary.csv` — 방법 간 비교표
 
