@@ -1,0 +1,2114 @@
+{
+  "sem_job_filter_decisions": {
+    "required_conditions": "I'm a US-based AI engineer with five years of experience, and I'm only interested in full-time ML/AI engineering roles, such as ML engineer, AI engineer, LLM engineer, applied scientist, or research engineer. The role must be open to candidates in the US and suit someone at my experience level. Ideally, I'd mainly work on building production LLM systems such as agents, RAG, or LLM inference and evaluation, the job would be fully remote, and the salary would be at least $120,000 a year. Please rank the matching postings from best to worst fit.",
+    "decisions": [
+      {
+        "post_id": "syn_001",
+        "job_id": "syn_001:0",
+        "company": "Halcygrid",
+        "role": "Product Manager, AI",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting describes a Product Manager role focused on roadmap ownership and carrier collaboration, not an ML/AI engineering role, which is a required condition. The stated experience range includes five years, and the listed salary is $140k–$180k."
+      },
+      {
+        "post_id": "syn_001",
+        "job_id": "syn_001:1",
+        "company": "Halcygrid",
+        "role": "Backend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting identifies this as a Backend Engineer role building internal APIs, not an ML/AI engineering role as required. It is remote in the US; salary and experience requirements are not stated."
+      },
+      {
+        "post_id": "syn_002",
+        "job_id": "syn_002:0",
+        "company": "Bravagrid",
+        "role": "Research Scientist (research only)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 풀타임이고 미국 거주 지원자를 대상으로 하며, 5년 경력 조건도 프로필과 맞습니다. 다만 직무가 명시적으로 연구 전용이고 프로덕션 개발이 없으므로, ML/AI 엔지니어링 직무만 원한다는 필수조건에 맞지 않습니다."
+      },
+      {
+        "post_id": "syn_003",
+        "job_id": "syn_003:0",
+        "company": "Marlovane",
+        "role": "ML Engineer, Inference",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능하고 5년 경력은 요구 경력에 부합합니다. 다만 공고는 freelance/contract 직무로, 정규직만 원한다는 필수조건과 명시적으로 불일치합니다."
+      },
+      {
+        "post_id": "syn_004",
+        "job_id": "syn_004:0",
+        "company": "Wrenbeam",
+        "role": "Research Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직 AI/LLM 연구 엔지니어 직무이며, 북미 원격으로 미국 거주자도 지원 가능한 것으로 보입니다. 평가 프레임워크와 모델·프롬프트 변경 검증 업무가 프로필과 맞습니다. 경력 요건과 급여는 공고에 없어 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_005",
+        "job_id": "syn_005:0",
+        "company": "Halcyloop",
+        "role": "Principal Research Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The full-time research engineering role is focused on production RAG, is remote across the Americas, and lists $160k–$210k compensation. However, it explicitly requires principal-level, many-years experience leading ML systems and teams at scale; the user has five years of experience."
+      },
+      {
+        "post_id": "syn_006",
+        "job_id": "syn_006:0",
+        "company": "Tesselwise",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The full-time LLM engineering role and 4+ year requirement fit, but it is explicitly onsite in Bangalore five days a week, so it is not open to a US-based candidate. Salary is not stated."
+      },
+      {
+        "post_id": "syn_007",
+        "job_id": "syn_007:0",
+        "company": "Fenwilytic",
+        "role": "Applied AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 거주 지원 가능하며 정규직 AI 엔지니어 역할이고, 연봉 $160k–$210k로 희망 최저액을 충족합니다. 프로덕션 에이전트 구축이 주요 업무이며 완전 분산 근무입니다(연 2회 대면 모임). 요구 경력 연수는 공고에 없어 5년 경력과의 일치 여부는 확인 불가합니다."
+      },
+      {
+        "post_id": "syn_008",
+        "job_id": "syn_008:0",
+        "company": "Junogrid",
+        "role": "Research Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is full-time and open to US candidates, and its $145k–$190k salary meets the stated minimum. However, it explicitly requires 12+ years of experience and several years leading teams, while the user has five years."
+      },
+      {
+        "post_id": "syn_009",
+        "job_id": "syn_009:0",
+        "company": "Wrengrid",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 내 원격 근무와 정규직이며, 요구 경력 4년 이상으로 사용자의 5년 경력에 부합합니다. 연봉은 $145k–$190k로 급여 선호 조건도 충족합니다. 생산 환경의 ML 엔지니어 직무이지만 LLM 시스템 개발 여부는 공고에 명시되지 않았습니다."
+      },
+      {
+        "post_id": "syn_009",
+        "job_id": "syn_009:1",
+        "company": "Wrengrid",
+        "role": "Data Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 내 원격 정규직이지만, 공고상 직무는 이미지·센서 데이터용 ETL 파이프라인 구축을 맡는 Data Engineer로, 사용자가 필수로 지정한 ML/AI 엔지니어링 직무가 아닙니다. 경력 요건은 명시되지 않았습니다."
+      },
+      {
+        "post_id": "syn_010",
+        "job_id": "syn_010:0",
+        "company": "Vantapath",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting explicitly limits applicants to class of 2026 graduates, which does not match the user's five years of experience. The role is full-time, open to US candidates, and lists a salary of $160k–$210k; it involves evaluating LLM features."
+      },
+      {
+        "post_id": "syn_011",
+        "job_id": "syn_011:0",
+        "company": "Vantamint",
+        "role": "Staff Machine Learning Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "정규직 ML 엔지니어 직무이고, 미국 지원 가능 및 원격 근무가 명시되어 있으며 연봉은 $160k–$210k입니다. 다만 공고가 경력 10년 이상을 요구하는데 사용자는 5년 경력이라 필수 경력 조건에 미달합니다."
+      },
+      {
+        "post_id": "syn_012",
+        "job_id": "syn_012:0",
+        "company": "Orrinpath",
+        "role": "Applied AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "This is a full-time AI engineering role and the Americas location includes US candidates. The post does not specify whether five years meets its senior-level requirement, so that is unconfirmed rather than a stated mismatch. The $90k–$115k salary is below the $120k preference, and fully remote status is not confirmed; neither is a stated required condition."
+      },
+      {
+        "post_id": "syn_013",
+        "job_id": "syn_013:0",
+        "company": "Tarngrid",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time Applied Scientist role focused on production LLM inference, matching the user's role and technical interests. Seniority may or may not match five years of experience; the posting does not specify a years threshold. US-candidate eligibility is unconfirmed, and the Paris office requirement is two days per week. Salary is not provided. Neither these unknowns nor the user's preference for fully remote work establish a required-condition mismatch."
+      },
+      {
+        "post_id": "syn_014",
+        "job_id": "syn_014:0",
+        "company": "Fenwiwise",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 거주자를 대상으로 한다는 조건을 충족하지 못합니다. 공고에서 모든 직원이 호주에 거주해야 한다고 명시합니다. 그 외에 풀타임 AI 직무이며 프로덕션 LLM 에이전트 개발을 포함합니다."
+      },
+      {
+        "post_id": "syn_015",
+        "job_id": "syn_015:0",
+        "company": "Fenwipath",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능성을 포함하는 Americas 원격·풀타임 직무이며, 연봉 $180k–$240k는 필수 기준을 충족합니다. 다만 공고는 경력 8년 이상을 필수로 요구해 사용자의 5년 경력과 맞지 않습니다. 완전 원격 여부는 확인되지 않습니다."
+      },
+      {
+        "post_id": "syn_016",
+        "job_id": "syn_016:0",
+        "company": "Quillwise",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time ML engineering role and the 3+ years requirement fits the user's five years of experience. However, the job explicitly requires five days onsite in London, which conflicts with the requirement that the role be open to a US-based candidate."
+      },
+      {
+        "post_id": "syn_017",
+        "job_id": "syn_017:0",
+        "company": "Zephyloop",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "풀타임 LLM Engineer이며 경력 5년 이상 조건은 부합합니다. 하지만 공고에서 미국 거주 후보자는 채용할 수 없다고 명시해 필수 조건을 충족하지 않습니다. 급여는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "syn_018",
+        "job_id": "syn_018:0",
+        "company": "Corvimint",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role matches your US eligibility, five years of experience, and production LLM focus, and the stated annualized salary exceeds your minimum. However, it is explicitly a fixed-term 12-month contract, not a full-time role as required."
+      },
+      {
+        "post_id": "syn_019",
+        "job_id": "syn_019:0",
+        "company": "Corvibeam",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능, 풀타임, 원격, ML Engineer 직무 및 연봉 $180k–$240k는 조건에 부합합니다. 다만 공고는 관련 경력 7년 이상을 필수로 요구하며 사용자는 5년 경력이라 명시적으로 불충족합니다."
+      },
+      {
+        "post_id": "syn_020",
+        "job_id": "syn_020:0",
+        "company": "Quillbeam",
+        "role": "Data Analyst",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is full-time and open to US candidates, but the role is explicitly Data Analyst, not a required ML/AI engineering role."
+      },
+      {
+        "post_id": "syn_021",
+        "job_id": "syn_021:0",
+        "company": "Junoloop",
+        "role": "Research Scientist (research only)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting describes a research-only role with no production work, while your required condition is for an ML/AI engineering role. The role is full-time, North America remote, and pays $160k–$210k; whether your five years meet the post-PhD experience requirement is unconfirmed."
+      },
+      {
+        "post_id": "syn_022",
+        "job_id": "syn_022:0",
+        "company": "Yarroharbor",
+        "role": "Research Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time AI research engineering role, open in the US, and the stated 3–6 years of experience includes the user's five years. Salary is $140k–$180k. Onsite work is stated; fully remote is only a preference, not a required condition."
+      },
+      {
+        "post_id": "syn_023",
+        "job_id": "syn_023:0",
+        "company": "Aldolytic",
+        "role": "Developer Advocate",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 개발자 교육·콘텐츠·커뮤니티 중심의 Developer Advocate 직무이며, 검색 엔진이나 ML 모델을 맡지 않는다고 명시합니다. 사용자의 필수조건인 ML/AI 엔지니어링 직무와 맞지 않습니다. 미국 원격 근무, 풀타임, 5년 이상 경력 및 연봉 $140k-$180k는 조건을 충족합니다."
+      },
+      {
+        "post_id": "syn_024",
+        "job_id": "syn_024:0",
+        "company": "Zephygrid",
+        "role": "Research Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능, 경력 5년 요건 및 RAG 업무는 조건에 부합합니다. 하지만 공고가 주 20시간 파트타임으로 명시되어 있어 풀타임만 원한다는 필수조건에 불충족합니다."
+      },
+      {
+        "post_id": "syn_025",
+        "job_id": "syn_025:0",
+        "company": "Stratagrid",
+        "role": "Staff ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 미국 지원 가능, 풀타임 ML 엔지니어링 역할이며 생산형 LLM 에이전트 개발과 연봉 $150k–$200k가 조건에 부합합니다. 다만 9년 이상 경력을 명시적으로 요구해 사용자의 5년 경력과 맞지 않습니다."
+      },
+      {
+        "post_id": "syn_026",
+        "job_id": "syn_026:0",
+        "company": "Corvivane",
+        "role": "AI Engineer, Agents",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is full-time and its 5+ years requirement matches the user's five years of experience, but the posting explicitly limits remote work to people based in the UK. The user is US-based."
+      },
+      {
+        "post_id": "syn_027",
+        "job_id": "syn_027:0",
+        "company": "Sablewise",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무·미국 지원 자격·5년 경력 요건은 프로필과 맞고, 연 환산 $200k–$260k도 급여 선호를 충족합니다. 다만 공고는 처음 약 3개월간 계약직으로 일한 뒤 정규직 전환을 검토하는 계약-정규직 전환형이며, 정규직 역할만 원한다는 필수조건과 충돌합니다."
+      },
+      {
+        "post_id": "syn_028",
+        "job_id": "syn_028:0",
+        "company": "Rivuloop",
+        "role": "Data Analyst",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is for a Data Analyst role focused on product analytics and dashboards, not an ML/AI engineering role. It explicitly says the hire will not build or tune the assistant; the ML team does that."
+      },
+      {
+        "post_id": "syn_029",
+        "job_id": "syn_029:0",
+        "company": "Fenwinest",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "경력 5년 이상은 사용자의 5년 경력과 부합하고, US 원격 근무도 명시되어 있습니다. 다만 공고가 파트타임이라고 명시해 필수조건인 풀타임 직무에 해당하지 않습니다."
+      },
+      {
+        "post_id": "syn_030",
+        "job_id": "syn_030:0",
+        "company": "Kestralytic",
+        "role": "Site Reliability Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is for a Site Reliability Engineer, not a full-time ML/AI engineering role, which is a required condition. The role is full-time and open to US candidates; compensation is $145,000–$190,000, but those do not overcome the role mismatch."
+      },
+      {
+        "post_id": "syn_031",
+        "job_id": "syn_031:0",
+        "company": "Bravavane",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 거주 지원 가능, 풀타임 AI Engineer이며 사용자가 의존하는 LLM 시스템 구축·운영 업무로 필수조건에 부합합니다. 급여는 공고에 명시되지 않아 확인이 필요합니다."
+      },
+      {
+        "post_id": "syn_032",
+        "job_id": "syn_032:0",
+        "company": "Nimboloop",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is full-time and focuses on production LLM agents, but it explicitly requires EU residence and says it cannot hire elsewhere. The user is US-based, so they are ineligible."
+      },
+      {
+        "post_id": "syn_033",
+        "job_id": "syn_033:0",
+        "company": "Corviforge",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 거주자도 지원 가능한 직무여야 한다는 필수조건에 불충족합니다. 공고는 독일 거주와 독일 법인 고용만 허용한다고 명시합니다. 경력 5년은 요구 범위에 들며, 연봉도 $120,000 이상이지만 근무 지역 제한으로 부적격입니다."
+      },
+      {
+        "post_id": "syn_034",
+        "job_id": "syn_034:0",
+        "company": "Pivowise",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role requires 8+ years of experience, but the user has five years. The full-time, US-eligible remote role, $145k–$190k salary, and production RAG work otherwise match stated conditions."
+      },
+      {
+        "post_id": "syn_035",
+        "job_id": "syn_035:0",
+        "company": "Veloloop",
+        "role": "Principal LLM Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능, 정규직, 완전 원격, 연봉 $200k–$260k 및 LLM 엔지니어링 업무는 조건에 부합합니다. 다만 공고는 ‘principal-level’ 및 생산 ML/LLM 시스템 구축·리딩 경력 다년을 요구하므로, 경력 5년인 사용자에게 명시된 경력 수준 불일치가 있습니다."
+      },
+      {
+        "post_id": "syn_036",
+        "job_id": "syn_036:0",
+        "company": "Tarnlytic",
+        "role": "Applied AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "풀타임 AI 엔지니어 직무이며 경력 요건은 4년 이상으로 사용자의 5년 경력에 부합합니다. 하지만 공고는 데이터 거주 요건으로 EU 거주자만 채용한다고 명시해, 미국 거주자인 사용자는 지원 자격을 충족하지 않습니다."
+      },
+      {
+        "post_id": "syn_037",
+        "job_id": "syn_037:0",
+        "company": "Rivunest",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 거주 조건과 5년 경력이 공고의 US only 및 4년 이상 요건에 부합합니다. AI/LLM 에이전트 구축·평가 업무이고 연봉 환산 $150k–$200k로 희망 최저액 이상이며 원격입니다. 다만 정규 풀타임 근무 여부는 명시되지 않았고, 계약은 12개월 기간제이며 이후 연장도 보장되지 않습니다."
+      },
+      {
+        "post_id": "syn_038",
+        "job_id": "syn_038:0",
+        "company": "Orrinvane",
+        "role": "Senior AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The AI engineering work, full-time status, 5+ years of experience, and stated salary align with the profile. However, the posting explicitly limits employment to people living in Canada, while the user is US-based."
+      },
+      {
+        "post_id": "syn_039",
+        "job_id": "syn_039:0",
+        "company": "Aldonest",
+        "role": "ML Engineer, Inference (freelance/contract)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 거주 요건과 5년 경력 수준은 부합하고, LLM 추론 업무도 관련성이 있습니다. 하지만 공고는 프리랜서/계약직이며 사용자의 필수조건인 정규직(full-time) 역할이 아닙니다."
+      },
+      {
+        "post_id": "syn_040",
+        "job_id": "syn_040:0",
+        "company": "Zephypath",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "충족: 미국 근무 가능, 풀타임 AI 엔지니어 직무, 요구 경력 5년 이상이며 생산 환경의 에이전트 구축 업무가 프로필과 맞습니다. 확인된 선호사항 불일치: 매일 오스틴 사무실 근무이며 연봉 $85k–$110k로 희망 최저 연봉 $120k 미만입니다. 원격근무와 연봉은 필수조건이 아니므로 탈락 사유가 아닙니다."
+      },
+      {
+        "post_id": "syn_041",
+        "job_id": "syn_041:0",
+        "company": "Orrinnest",
+        "role": "Data Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "명시된 필수조건인 풀타임 ML/AI 엔지니어링 직무에 해당하지 않습니다. 데이터 파이프라인과 웨어하우스를 구축하는 Data Engineer이며 공고에 모델 작업이 없다고 명시되어 있습니다. 미국 원격·풀타임이고 경력 4년 이상 조건은 충족합니다."
+      },
+      {
+        "post_id": "syn_042",
+        "job_id": "syn_042:0",
+        "company": "Tesselstead",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time ML engineering role open to US-based candidates, and the stated 3–6 years matches the user's five years. Salary is $160k–$210k. Remote work is available across the US, with twice-yearly in-person meetings. The work centers on search ranking rather than production LLM systems; LLM query rewriting is only a possible future experiment, which is a preference rather than a required condition."
+      },
+      {
+        "post_id": "syn_043",
+        "job_id": "syn_043:0",
+        "company": "Bravaloop",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "불충족: 사용자는 ML/AI 엔지니어링 직무만 원하지만, 공고는 React 채팅 UI를 만드는 Frontend Engineer 직무입니다. US 지원 가능, 풀타임, 연봉 $160k–$210k로 기재되어 있습니다."
+      },
+      {
+        "post_id": "syn_044",
+        "job_id": "syn_044:0",
+        "company": "Rivuvane",
+        "role": "Full Stack Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "정규직이고 미국 원격 근무가 가능하며 경력 요건(4년+)과 급여 범위($160k–$210k)는 충족합니다. 하지만 직무는 변호사용 제품의 프론트엔드·백엔드 기능 개발이며, 게시글에서 모델과 프롬프트는 별도 에이전트 팀이 담당한다고 명시합니다. 따라서 필수 조건인 ML/AI 엔지니어링 직무에 해당하지 않습니다."
+      },
+      {
+        "post_id": "syn_045",
+        "job_id": "syn_045:0",
+        "company": "Kestraforge",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time Applied Scientist role open to US candidates; the 4+ years requirement is compatible with the user's five years. The $200k–$260k salary meets the stated preference. The work focuses on fraud detection rather than production LLM systems, so that preference is not a close match."
+      },
+      {
+        "post_id": "syn_046",
+        "job_id": "syn_046:0",
+        "company": "Stratalytic",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time ML engineering role, open to North America, with a stated salary of $200k–$260k. However, the posting specifies 0–2 years of experience, which does not suit the user's five years."
+      },
+      {
+        "post_id": "syn_047",
+        "job_id": "syn_047:0",
+        "company": "Sablelytic",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The full-time role and 3+ years requirement fit, but it is explicitly based onsite in London five days a week, so it is not open as a US-based role."
+      },
+      {
+        "post_id": "syn_047",
+        "job_id": "syn_047:1",
+        "company": "Sablelytic",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The full-time, US-remote conditions fit, but the posting describes a frontend engineering role building a web app, not an ML/AI engineering role."
+      },
+      {
+        "post_id": "syn_048",
+        "job_id": "syn_048:0",
+        "company": "Corvinest",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The full-time ML engineering role and 3+ years of experience fit, but the requirement to work in the Zurich office three days a week conflicts with your requirement that the role be open to US-based candidates."
+      },
+      {
+        "post_id": "syn_049",
+        "job_id": "syn_049:0",
+        "company": "Junopath",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 시애틀 근무의 정규직 Applied Scientist로, RAG 시스템 구축·평가 중심의 ML/AI 업무이며 요구 경력 4년 이상은 사용자의 5년 경력과 부합합니다. 주 2일 출근하는 하이브리드 근무로 완전 원격 선호와는 다르지만 필수조건은 아닙니다. 급여는 공고에 명시되지 않아 연 $120,000 이상 여부는 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_050",
+        "job_id": "syn_050:0",
+        "company": "Wrenlytic",
+        "role": "Product Designer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 풀타임·미국 완전 원격이고 경력 범위(3–6년)와 급여($130k–$165k)는 조건에 맞습니다. 하지만 직무는 AI 에이전트를 만드는 엔지니어링이 아니라 제품 디자인이며, 사용자의 필수조건인 풀타임 ML/AI 엔지니어링 직무에 해당하지 않습니다."
+      },
+      {
+        "post_id": "syn_051",
+        "job_id": "syn_051:0",
+        "company": "Sableforge",
+        "role": "Applied AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 파트타임·유연 근무로 명시되어 있어 필수조건인 풀타임과 불일치합니다. 미국 완전 원격은 충족하며, 5년 경력과 시니어 기준의 적합성 및 급여의 연간 환산액은 확인되지 않습니다."
+      },
+      {
+        "post_id": "syn_052",
+        "job_id": "syn_052:0",
+        "company": "Tesselgrid",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time applied science role building production LLM agents and evaluation sets; the stated 4+ years of applied ML experience matches the user's five years. The posting requires three office days weekly in Berlin and offers relocation, but does not state whether US-based candidates are eligible; salary is also unspecified. Neither uncertainty alone is grounds for disqualification."
+      },
+      {
+        "post_id": "syn_053",
+        "job_id": "syn_053:0",
+        "company": "Bravastead",
+        "role": "ML Engineer, Inference",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 내 원격 근무 가능, 경력 5년 이상 조건 부합, 연봉 $150k–$200k이며 프로덕션 LLM 추론 시스템 구축 업무가 명시되어 있습니다. 정규직 여부는 공고에 명시되지 않았습니다."
+      },
+      {
+        "post_id": "syn_054",
+        "job_id": "syn_054:0",
+        "company": "Corviwise",
+        "role": "ML Engineer, Inference",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "정규직 ML Engineer 직무이며 5년 경력은 요구 경력과 부합하고, LLM 평가 업무도 관심 분야와 맞습니다. 그러나 암스테르담 사무실에 주 3일 출근해야 하므로 미국 거주자를 대상으로 한 역할이라는 필수조건과 맞지 않습니다. 급여 정보는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "syn_055",
+        "job_id": "syn_055:0",
+        "company": "Halcyvane",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 지원 가능, 풀타임 ML 엔지니어 직무이며 5년 경력 요건에 부합합니다. 연봉 $150k–$200k로 급여 선호도도 충족하고 원격 근무입니다. 다만 주 업무는 로봇 비전·인식 모델이며 LLM 시스템 구축 직무는 아닙니다."
+      },
+      {
+        "post_id": "syn_056",
+        "job_id": "syn_056:0",
+        "company": "Lumistead",
+        "role": "Backend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "게시물은 이 역할이 ML 직무가 아니며 모델을 학습하거나 프롬프트하지 않는다고 명시합니다. 사용자의 필수조건인 풀타임 ML/AI 엔지니어링 직무와 맞지 않습니다. 미국 지원 가능, 풀타임, 연봉 $200k–$260k, 경력 5년 이상은 조건에 부합합니다."
+      },
+      {
+        "post_id": "syn_057",
+        "job_id": "syn_057:0",
+        "company": "Tarnpath",
+        "role": "ML Engineer, Inference",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "풀타임 ML 엔지니어 직무이고 요구 경력 3년 이상은 사용자의 5년 경력과 맞으며, LLM 평가 업무도 관심 분야와 부합합니다. 다만 텔아비브 사무실 온사이트 근무가 명시되어 있어 미국 기반 지원자의 근무 조건과 맞지 않습니다. 급여는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "syn_058",
+        "job_id": "syn_058:0",
+        "company": "Sablenest",
+        "role": "Junior ML Engineer, Inference",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 기반, 정규직 ML 엔지니어, 완전 원격, 연봉 $150k~$200k 조건은 맞습니다. 그러나 공고는 경력 1~2년의 초기 경력자용이며, 더 경력이 많은 후보자는 추후에 논의하겠다고 명시합니다. 사용자의 경력 5년과 맞지 않아 부적격입니다."
+      },
+      {
+        "post_id": "syn_059",
+        "job_id": "syn_059:0",
+        "company": "Kestraloop",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 지원 가능, 정규직 ML 엔지니어 직무이며 사용자의 5년 경력은 명시된 3–6년 범위에 해당합니다. 연봉 $140k–$180k로 최소 조건도 충족합니다. 원격 근무로 안내되어 있으나 완전 원격 여부는 명시되지 않았습니다. 주요 업무는 음성 인식·오디오 파이프라인이며, 선호하는 프로덕션 LLM 시스템 구축 직무와는 다릅니다."
+      },
+      {
+        "post_id": "syn_060",
+        "job_id": "syn_060:0",
+        "company": "Orrinmint",
+        "role": "Research Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "LLM 에이전트 구축은 필수 직무 유형에 해당하지만, 베를린 사무실에 주 3일 출근하는 하이브리드 근무로 명시되어 있어 미국 거주자가 지원 가능한 역할이라는 조건에 맞지 않습니다. 정확한 경력 연수는 확인되지 않습니다."
+      },
+      {
+        "post_id": "syn_060",
+        "job_id": "syn_060:1",
+        "company": "Orrinmint",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 거주자 대상 원격·풀타임 조건은 충족하지만, 직무는 조정자용 리뷰 인터페이스를 만드는 프런트엔드 역할로 설명되어 있어 필수 조건인 ML/AI 엔지니어링 직무가 아닙니다. 경력 요건은 명시되지 않았습니다."
+      },
+      {
+        "post_id": "syn_061",
+        "job_id": "syn_061:0",
+        "company": "Kestragrid",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time ML Engineer role in Seattle, open to a US-based candidate; the stated 3+ years requirement is met by the user's five years, and the $145k–$190k salary exceeds the $120k minimum. Hybrid work and focus on sensor-data anomaly detection rather than production LLM systems differ from preferences, not stated requirements."
+      },
+      {
+        "post_id": "syn_062",
+        "job_id": "syn_062:0",
+        "company": "Bravaforge",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 뉴욕 근무의 풀타임 ML 엔지니어 직무이며, 요구 경력 3년 이상은 사용자의 5년 경력에 부합합니다. 에이전트형 LLM 시스템을 구축·출시하고 급여 범위도 연 $150k–$200k로 선호 기준을 충족합니다. 다만 주 3일 사무실 출근이 필요한 하이브리드 근무라 완전 원격 선호와는 다릅니다."
+      },
+      {
+        "post_id": "syn_063",
+        "job_id": "syn_063:0",
+        "company": "Velobeam",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time LLM engineering role building production RAG systems; the posting prefers 5+ years and lists a $180k–$240k salary, matching the stated experience and salary requirements. The role is onsite, not fully remote, but remote work is a preference rather than a required condition."
+      },
+      {
+        "post_id": "syn_064",
+        "job_id": "syn_064:0",
+        "company": "Marlostead",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 내 풀타임 원격 ML 엔지니어 직무이며 급여는 연 $150k–$200k입니다. 다만 공고는 프로덕션 모델 서빙을 포함한 경력 7년 이상을 필수로 요구하지만, 사용자는 경력 5년이라고 밝혀 필수 경력 조건을 충족하지 않습니다."
+      },
+      {
+        "post_id": "syn_065",
+        "job_id": "syn_065:0",
+        "company": "Nimbowise",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 원격 가능, 5년 경력에 맞고 RAG 중심 업무 및 연환산 급여 $130k–$165k는 조건에 부합합니다. 그러나 공고는 6개월 계약직이며, 필수조건인 정규직(full-time) 역할이 아닙니다."
+      },
+      {
+        "post_id": "syn_066",
+        "job_id": "syn_066:0",
+        "company": "Lumiwise",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time ML Engineer role in Chicago, within the US, and the stated 3–6 years of experience includes the user's five years. The posted salary is $145k–$190k, above the preferred minimum. The role is hybrid rather than fully remote and focuses on retail forecasting, not production LLM systems; these are preferences, not required conditions."
+      },
+      {
+        "post_id": "syn_067",
+        "job_id": "syn_067:0",
+        "company": "Aldovane",
+        "role": "AI Engineer, Agents",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "명시된 필수 경력은 12년 이상이며, 사용자는 경력 5년이라고 밝혀 조건에 미달합니다. 미국 거주 지원 가능, 풀타임, 원격, 연봉 $180k–$240k 및 생산 LLM 시스템 업무는 사용자 조건과 맞습니다."
+      },
+      {
+        "post_id": "syn_068",
+        "job_id": "syn_068:0",
+        "company": "Stratanest",
+        "role": "Developer Advocate",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 풀타임·전 세계 원격이며 연봉 $140k–$180k, 경력 4년 이상으로 사용자 조건과 부합합니다. 다만 직무는 개발자 옹호 활동과 커뮤니티 지원이며 검색 엔진을 담당하지 않는다고 명시되어 있어, 필수조건인 풀타임 ML/AI 엔지니어링 직무에 해당하지 않습니다."
+      },
+      {
+        "post_id": "syn_069",
+        "job_id": "syn_069:0",
+        "company": "Junostead",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 주 20시간 파트타임으로, 풀타임만 원하는 필수조건과 명시적으로 불일치합니다. 미국 내 완전 원격이며 급여는 $140k–$180k에 지분 보상이 명시되어 있습니다."
+      },
+      {
+        "post_id": "syn_070",
+        "job_id": "syn_070:0",
+        "company": "Corvistead",
+        "role": "ML Engineer, Platform",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 내 완전 원격, 정규직 ML Engineer이며 경력 3–6년으로 사용자의 5년 경력과 부합합니다. 연봉 $130k–$165k로 희망 최저액 $120k 이상입니다. 클래식 예측 모델 중심이며 LLM 역할은 아니지만, 이는 선호사항이므로 탈락 사유가 아닙니다. 개별 기술 경험 보유 여부는 프로필에 없어 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_071",
+        "job_id": "syn_071:0",
+        "company": "Quillstead",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 원격 근무와 풀타임 LLM 엔지니어 직무로, 미국 거주자 조건에 부합합니다. 요구 경력은 약 5년 이상으로 사용자의 5년 경력과 맞고, 연봉 $140k–$180k는 최소 $120k 조건을 충족합니다. 프로덕션 LLM 추론·서빙을 담당합니다."
+      },
+      {
+        "post_id": "syn_072",
+        "job_id": "syn_072:0",
+        "company": "Kestrawise",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "The role is open to US candidates and requires 4+ years of ML/LLM experience, matching the user's five years. It focuses on production LLM agents and evaluation, and lists $130k–$165k annualized pay. The posting says it begins with a three-month contract and may convert to permanent; full-time hours and the contract's status as full-time are not specified, so these remain unconfirmed rather than grounds for rejection."
+      },
+      {
+        "post_id": "syn_073",
+        "job_id": "syn_073:0",
+        "company": "Junonest",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time ML engineering role; the 4+ years requirement matches the user's five years, and the listed salary is $160k–$210k. However, EU residency is explicitly required, so it is not open to the US-based user."
+      },
+      {
+        "post_id": "syn_074",
+        "job_id": "syn_074:0",
+        "company": "Fenwiloop",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "사용자는 풀타임만 원하지만 공고는 파트타임이라고 명시해 필수조건에 맞지 않습니다. 미국 지원 가능, 경력 5년은 요구 범위에 들며 LLM 추론·서빙 업무도 선호와 부합합니다. 급여는 연 $140k~$180k로 표시됐지만 파트타임 비례 지급이라 실제 연간 급여는 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_075",
+        "job_id": "syn_075:0",
+        "company": "Quillnest",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time LLM engineering role; the stated 5 years of AI engineering experience meets the 5+ years requirement. Employment-pass sponsorship and relocation assistance indicate applicants based in the US can be considered, though the role requires working onsite in Singapore. Prior LLM/ML evaluation-building experience is not confirmed. Salary is not stated."
+      },
+      {
+        "post_id": "syn_076",
+        "job_id": "syn_076:0",
+        "company": "Yarrowise",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 거주자 지원 가능, ML Engineer 직무, 5년 경력 조건이 프로필과 부합합니다. 연봉도 연환산 $145k–$190k로 희망 최저액 이상입니다. 다만 처음 3개월은 계약직이며 이후 정규직 전환은 상호 적합성에 달려 있고, 근무 시간이 명시되지 않아 풀타임 여부는 확인이 필요합니다."
+      },
+      {
+        "post_id": "syn_077",
+        "job_id": "syn_077:0",
+        "company": "Veloharbor",
+        "role": "Data Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting meets the full-time, US-eligible, and five-year experience conditions. However, it is a Data Engineer role focused on data pipelines and warehousing, and explicitly says the role will not train or prompt models; this conflicts with the required condition of only considering ML/AI engineering roles."
+      },
+      {
+        "post_id": "syn_078",
+        "job_id": "syn_078:0",
+        "company": "Nimbomint",
+        "role": "Staff Applied Scientist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is full-time, US-remote, and pays $145k–$190k, but it requires 9+ years of experience at Staff level; the user has five years."
+      },
+      {
+        "post_id": "syn_079",
+        "job_id": "syn_079:0",
+        "company": "Halcystead",
+        "role": "Senior AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능, 경력 4년 이상 조건은 5년 경력과 맞고 에이전트 구축 업무도 선호와 부합합니다. 다만 공고는 주 20시간 파트타임이며, 사용자는 풀타임만 원한다고 명시했습니다."
+      },
+      {
+        "post_id": "syn_080",
+        "job_id": "syn_080:0",
+        "company": "Kestravane",
+        "role": "Junior AI Engineer, Agents",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 거주자 지원 가능, 풀타임 AI 엔지니어 직무이며 에이전트 구축 업무와 완전 원격 근무, 연봉 $145k–$190k는 조건에 부합합니다. 다만 공고는 경력 1–2년의 주니어 역할로 명시되어 있어 사용자의 5년 경력 수준과 맞지 않습니다."
+      },
+      {
+        "post_id": "syn_081",
+        "job_id": "syn_081:0",
+        "company": "Junomint",
+        "role": "Staff Applied AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time, worldwide-remote AI engineering role with a listed salary of $145k–$190k, and the LLM fine-tuning and serving work aligns with the profile. However, the post requires 10+ years of experience, while the user has five."
+      },
+      {
+        "post_id": "syn_082",
+        "job_id": "syn_082:0",
+        "company": "Velomint",
+        "role": "Full Stack Engineer (Full-time)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 원격·풀타임이고 급여($200k–$260k)는 조건에 부합합니다. 다만 필수조건은 풀타임 ML/AI 엔지니어링 직무인데, 공고는 Full Stack Engineer이며 에이전트는 별도 팀이 소유하고 이 역할은 고객용 제품 기능을 담당한다고 명시합니다."
+      },
+      {
+        "post_id": "syn_083",
+        "job_id": "syn_083:0",
+        "company": "Halcylytic",
+        "role": "Backend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고의 직무는 AI 플랫폼의 billing·auth·API 등을 담당하는 Backend Engineer이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무가 아닙니다. 미국 지원 가능, 원격 근무, 풀타임 및 4년 이상 경력 조건은 명시되어 있지만 직무 조건이 불충족됩니다."
+      },
+      {
+        "post_id": "syn_084",
+        "job_id": "syn_084:0",
+        "company": "Velostead",
+        "role": "AI Engineer, Agents",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is a 6-month contract, but the user is only interested in full-time roles. It otherwise matches the AI Engineer role type and US remote location; the posting requests senior experience building LLM evaluations."
+      },
+      {
+        "post_id": "syn_085",
+        "job_id": "syn_085:0",
+        "company": "Rivuwise",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 거주 지원 가능(전 세계 원격)이고, 5년 경력은 3년 이상 요건에 부합하며 연환산 보수도 $180,000~$240,000입니다. 다만 공고는 프리랜서/계약직으로 명시되어 있어 정규직만 원한다는 필수조건에 불일치합니다."
+      },
+      {
+        "post_id": "syn_086",
+        "job_id": "syn_086:0",
+        "company": "Tesselharbor",
+        "role": "Senior AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Matches the required full-time AI engineering role and five-year experience level; worldwide remote is open to US candidates. Production RAG work and $200k–$260k salary also match preferences."
+      },
+      {
+        "post_id": "syn_086",
+        "job_id": "syn_086:1",
+        "company": "Tesselharbor",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting describes a frontend role building a web app, not a required ML/AI engineering role. It is also onsite in San Francisco; remote-work preference does not affect eligibility."
+      },
+      {
+        "post_id": "syn_087",
+        "job_id": "syn_087:0",
+        "company": "Aldomint",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "풀타임 ML 엔지니어 직무이고 연봉 범위($130k–$165k)는 필수 기준을 충족합니다. 그러나 공고가 LATAM 거주자만 대상으로 하며 미국에서는 채용하지 않는다고 명시해, 미국 거주자 조건에 부합하지 않습니다. 5년 경력이 시니어급 요건에 해당하는지는 공고에서 확인되지 않습니다."
+      },
+      {
+        "post_id": "syn_088",
+        "job_id": "syn_088:0",
+        "company": "Wrenforge",
+        "role": "Applied Scientist (New Grad)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 대상 풀타임 AI 직무이고 RAG 업무도 명시되어 있으나, 공고는 경력 0–2년의 신입 역할로 한정합니다. 사용자의 경력 5년과 맞지 않습니다."
+      },
+      {
+        "post_id": "syn_089",
+        "job_id": "syn_089:0",
+        "company": "Quillforge",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "The role is full-time ML engineering, open to US-based candidates, and seeks production ML/LLM experience, matching the required role type and location. The senior-level requirement does not specify years, so fit for five years of experience is unconfirmed, not an explicit mismatch. Fully remote is confirmed. Compensation is equity-only until the seed round closes; salary is not stated, but the $120,000 preference is not a required condition."
+      },
+      {
+        "post_id": "syn_090",
+        "job_id": "syn_090:0",
+        "company": "Stratabeam",
+        "role": "Research Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "직무는 풀타임 Research Engineer이며 미국 원격 근무, 연봉 $150k–$200k로 필수 조건에 부합합니다. 다만 공고는 2026년 졸업자만 지원 가능하다고 명시하며, 사용자의 졸업 연도는 확인되지 않아 해당 자격은 미확인입니다."
+      },
+      {
+        "post_id": "syn_091",
+        "job_id": "syn_091:0",
+        "company": "Sablevane",
+        "role": "ML Engineer, Inference",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 거주자 지원 가능, 경력 5년 이상, ML Engineer 직무 및 연봉 환산 $130k–$165k로 조건에 부합합니다. 다만 공고는 12개월 계약직이며 정규직 전환을 보장하지 않고, 풀타임 근무 여부는 명시하지 않았습니다."
+      },
+      {
+        "post_id": "syn_092",
+        "job_id": "syn_092:0",
+        "company": "Sablestead",
+        "role": "LLM Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직 LLM 엔지니어 직무로, 에이전트 구축이 핵심 업무여서 필수 직무 조건에 부합합니다. 미국 내 역할이며 연봉은 $170k–$210k입니다. 다만 공고는 온사이트 근무를 요구해 원격 선호와 다르고, 5년 경력이 시니어 수준에 맞는지는 확인되지 않았습니다. 명시적인 경력 불충족 조건은 없습니다."
+      },
+      {
+        "post_id": "syn_092",
+        "job_id": "syn_092:1",
+        "company": "Sablestead",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "정규직·미국 원격 근무·연봉 $160k–$210k 조건은 맞지만, 직무는 React 대시보드 개발을 위한 프런트엔드 엔지니어입니다. 사용자의 필수 조건인 ML/AI 엔지니어링 직무와 명시적으로 맞지 않습니다."
+      },
+      {
+        "post_id": "syn_093",
+        "job_id": "syn_093:0",
+        "company": "Wrenstead",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time ML engineering role in the US; the posting requires 5+ years and includes a $180k–$240k base salary. It focuses on recommendation and ranking rather than production LLM systems, and is onsite in Boston, so it does not match those stated preferences."
+      },
+      {
+        "post_id": "syn_094",
+        "job_id": "syn_094:0",
+        "company": "Tesselbeam",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is full-time, open to US candidates, and requires 3+ years of experience, but it is explicitly a Frontend Engineer position focused on UI development, not a required ML/AI engineering role."
+      },
+      {
+        "post_id": "syn_095",
+        "job_id": "syn_095:0",
+        "company": "Rivulytic",
+        "role": "Product Manager, AI",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting explicitly says this is a product role and that the hire will not build the agents. The user requires a full-time ML/AI engineering role, so this role does not meet that mandatory condition. US availability and the $160k–$210k salary are stated."
+      },
+      {
+        "post_id": "syn_096",
+        "job_id": "syn_096:0",
+        "company": "Stratavane",
+        "role": "Solutions Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is full-time, North America remote, and lists $145k–$190k base; its 3+ year experience requirement is consistent with five years. However, this is a pre-sales Solutions Engineer role, not an ML/AI engineering role, and it explicitly says the role will not build models or agents—so it does not meet your required role type."
+      },
+      {
+        "post_id": "syn_097",
+        "job_id": "syn_097:0",
+        "company": "Cindergrid",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무 내용, 미국 지원 가능 여부, 5년 경력 기준, 원격근무, 연환산 급여는 조건에 부합합니다. 하지만 공고는 6개월 계약직이며 사용자는 정규직만 원해 필수조건에 맞지 않습니다."
+      },
+      {
+        "post_id": "syn_098",
+        "job_id": "syn_098:0",
+        "company": "Vantaloop",
+        "role": "AI Engineer, Agents",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "필수조건 충족: 정규직 AI 엔지니어 역할이며, 미국을 포함한 미주 지역에서 근무 가능하고 요구 경력 3년 이상은 사용자의 5년 경력에 부합합니다. 프로덕션 LLM 에이전트 구축도 선호와 잘 맞습니다. 급여는 연 $100k–$125k로 희망 최저액 $120k 이상을 보장하지 않으며, 완전 원격 여부도 확인되지 않았지만 이는 필수조건이 아닌 선호사항입니다."
+      },
+      {
+        "post_id": "syn_099",
+        "job_id": "syn_099:0",
+        "company": "Bravanest",
+        "role": "Senior LLM Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time LLM engineering role open at the Denver office, with a stated salary of $130k–$165k and work focused on production agents, tools, guardrails, and evaluation. The post does not specify a years-of-experience requirement, so whether five years meets its senior-level expectations is unconfirmed. Hybrid rather than fully remote, which does not violate a required condition."
+      },
+      {
+        "post_id": "syn_100",
+        "job_id": "syn_100:0",
+        "company": "Wrenmint",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time US remote ML engineering role building agents, and the $160k–$210k salary meets the stated preference. However, the posting requires 8+ years of experience, while the user has five."
+      }
+    ]
+  },
+  "sem_job_filter": [
+    {
+      "post_id": "syn_004",
+      "job_id": "syn_004:0",
+      "content": "Wrenbeam | Research Engineer | Remote (North America) | Full-time\n\nAbout us\nWrenbeam builds LLM assistants for lab scientists: protocol drafting, literature Q&A and experiment notes.\n\nThe role\nYou'll own our evaluation framework: offline eval sets, regression tests for every model or prompt change, and the reports that decide what ships.\n\nApply: careers@wrenbeam.example",
+      "url": null,
+      "company": "Wrenbeam",
+      "role": "Research Engineer",
+      "location": "North America",
+      "required_skills": [
+        "LLM evaluation frameworks",
+        "Offline evaluation sets",
+        "Regression testing for model and prompt changes",
+        "Evaluation reporting"
+      ],
+      "required_experience": null,
+      "remote_policy": "Remote (North America)",
+      "filter_reason": "정규직 AI/LLM 연구 엔지니어 직무이며, 북미 원격으로 미국 거주자도 지원 가능한 것으로 보입니다. 평가 프레임워크와 모델·프롬프트 변경 검증 업무가 프로필과 맞습니다. 경력 요건과 급여는 공고에 없어 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "content": "Fenwilytic | Applied AI Engineer | Remote (US or Canada) | Full-time | $160k-$210k\n\nFenwilytic builds software for outpatient clinics. Front-desk teams spend hours on insurance eligibility checks, referral faxes and prior-auth paperwork, and our product takes that work off their plate.\n\nWe're hiring an Applied AI Engineer to design and ship agentic workflows for our healthcare customers. Day to day that means building agents that call tools (payer portals, EHR APIs, our own scheduling service), handling the messy failure cases, and getting those agents into production where clinics depend on them every morning. You'll work closely with our clinical ops lead and two other engineers.\n\nYou can live anywhere in the US or Canada; the team is fully distributed and meets in person twice a year.\n\nTo apply, email jobs@fenwilytic.example with a few lines about an agent or tool-using system you've shipped.",
+      "url": null,
+      "company": "Fenwilytic",
+      "role": "Applied AI Engineer",
+      "location": "US or Canada",
+      "required_skills": [
+        "에이전트 및 도구 호출 워크플로 구축",
+        "payer portal·EHR API 등과 연동",
+        "실패 사례 처리",
+        "프로덕션 배포"
+      ],
+      "required_experience": null,
+      "remote_policy": "완전 분산 근무, 연 2회 대면 모임",
+      "filter_reason": "미국 거주 지원 가능하며 정규직 AI 엔지니어 역할이고, 연봉 $160k–$210k로 희망 최저액을 충족합니다. 프로덕션 에이전트 구축이 주요 업무이며 완전 분산 근무입니다(연 2회 대면 모임). 요구 경력 연수는 공고에 없어 5년 경력과의 일치 여부는 확인 불가합니다."
+    },
+    {
+      "post_id": "syn_009",
+      "job_id": "syn_009:0",
+      "content": "Wrengrid | REMOTE (US) | Full-time | wrengrid.example\nWrengrid inspects parts on factory lines using cameras and deep learning. Two openings:\n- ML Engineer ($145k-$190k, 4+ years): train computer vision models for defect detection on factory lines, from labeling strategy to edge deployment.\n- Data Engineer: build the ETL pipelines that move image and sensor data from plants into our training lake.\nBoth roles are remote within the US.",
+      "url": null,
+      "company": "Wrengrid",
+      "role": "ML Engineer",
+      "location": "US",
+      "required_skills": [
+        "Computer vision",
+        "Deep learning",
+        "Defect detection",
+        "Labeling strategy",
+        "Edge deployment"
+      ],
+      "required_experience": "4+ years",
+      "remote_policy": "Remote within the US",
+      "filter_reason": "미국 내 원격 근무와 정규직이며, 요구 경력 4년 이상으로 사용자의 5년 경력에 부합합니다. 연봉은 $145k–$190k로 급여 선호 조건도 충족합니다. 생산 환경의 ML 엔지니어 직무이지만 LLM 시스템 개발 여부는 공고에 명시되지 않았습니다."
+    },
+    {
+      "post_id": "syn_012",
+      "job_id": "syn_012:0",
+      "content": "Orrinpath | Applied AI Engineer | Remote (Americas) | Full-time | $90k-$115k\n\nOrrinpath helps universities answer student questions about financial aid, course requirements and deadlines. Each school has thousands of policy pages, PDFs and handbook sections, and they change every term. We build RAG pipelines over those large document collections so students get accurate answers with links to the official source. You'll own ingestion, retrieval quality and answer grounding. We're looking for someone at a senior level. The team works remotely across North and South America. Apply at orrinpath.example/jobs.",
+      "url": null,
+      "company": "Orrinpath",
+      "role": "Applied AI Engineer",
+      "location": "Americas",
+      "required_skills": [
+        "RAG pipelines",
+        "Document ingestion",
+        "Retrieval quality",
+        "Answer grounding"
+      ],
+      "required_experience": "Senior level; specific years of experience are not stated.",
+      "remote_policy": "Remote across North and South America; whether fully remote is not specified.",
+      "filter_reason": "This is a full-time AI engineering role and the Americas location includes US candidates. The post does not specify whether five years meets its senior-level requirement, so that is unconfirmed rather than a stated mismatch. The $90k–$115k salary is below the $120k preference, and fully remote status is not confirmed; neither is a stated required condition."
+    },
+    {
+      "post_id": "syn_013",
+      "job_id": "syn_013:0",
+      "content": "Tarngrid | Applied Scientist | Hybrid, Paris, France | Full-time\n\nTarngrid powers trip-planning assistants for European travel agencies and rail operators. Every itinerary request goes through several LLM calls, and inference latency is now the main thing standing between us and our biggest customers.\n\nYou'll optimize LLM inference and serving for our travel product: batching, speculative decoding, quantization, prompt caching, and routing between small and large models. You'll own the benchmarks that tell us whether a change helped and the dashboards that track cost per itinerary.\n\nWe're looking for someone senior who has worked on model serving in production. We work from our office near Gare de Lyon two days a week. Apply at tarngrid.example/careers.",
+      "url": null,
+      "company": "Tarngrid",
+      "role": "Applied Scientist",
+      "location": "Paris, France",
+      "required_skills": [
+        "Production LLM model serving",
+        "LLM inference optimization",
+        "Batching",
+        "Speculative decoding",
+        "Quantization",
+        "Prompt caching",
+        "Model routing",
+        "Benchmarking",
+        "Cost and performance monitoring"
+      ],
+      "required_experience": "Senior; experience with model serving in production",
+      "remote_policy": "Hybrid; office near Gare de Lyon two days per week",
+      "filter_reason": "Full-time Applied Scientist role focused on production LLM inference, matching the user's role and technical interests. Seniority may or may not match five years of experience; the posting does not specify a years threshold. US-candidate eligibility is unconfirmed, and the Paris office requirement is two days per week. Salary is not provided. Neither these unknowns nor the user's preference for fully remote work establish a required-condition mismatch."
+    },
+    {
+      "post_id": "syn_022",
+      "job_id": "syn_022:0",
+      "content": "Yarroharbor | Research Engineer | Onsite, Palo Alto, CA | Full-time | $140k-$180k + equity\nYarroharbor is a research lab working on foundation models for medical time-series and imaging. As a Research Engineer you'll do pretraining research on new model architectures, run large-scale experiments, and publish papers with our scientists. Mid-to-senior level (3-6 years). In-person in Palo Alto. yarroharbor.example/research",
+      "url": null,
+      "company": "Yarroharbor",
+      "role": "Research Engineer",
+      "location": "Palo Alto, CA, USA",
+      "required_skills": [
+        "Foundation-model pretraining",
+        "Research on model architectures",
+        "Large-scale experimentation",
+        "Publishing research papers"
+      ],
+      "required_experience": "Mid-to-senior level; 3–6 years",
+      "remote_policy": "Onsite; in-person in Palo Alto",
+      "filter_reason": "Full-time AI research engineering role, open in the US, and the stated 3–6 years of experience includes the user's five years. Salary is $140k–$180k. Onsite work is stated; fully remote is only a preference, not a required condition."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "content": "Bravavane | AI Engineer | REMOTE (US) | Full-time\n\nHi HN, I'm Dana, co-founder and CTO of Bravavane.\n\nA real estate transaction involves an absurd amount of busywork: chasing signatures, ordering inspections, reconciling disclosure packets, reminding everyone about deadlines. Brokerages pay coordinators to do it by hand. We build LLM agents that do it for them, and they run in production for a few hundred agents across four states today.\n\nI'm hiring an AI Engineer to help build those agents. Concretely, you'd design agent loops that read incoming documents and emails, decide what needs to happen next, call our integrations (e-signature, MLS, calendars, title companies) and know when to stop and ask a human. A lot of the work is reliability: evaluating agent runs, finding where they go wrong, and fixing the prompts, tools or code behind them.\n\nYou should have 5+ years building ML systems, and you should have shipped something with LLMs that real users depend on. Experience with tool calling, structured outputs and tracing would help a lot.\n\nWe're a small team, fully remote across the US, and we keep meetings to a minimum. We write things down, review each other's code quickly, and ship most days.\n\nIf this sounds interesting, email me at dana@bravavane.example with a link to something you've built. I read every email myself.",
+      "url": null,
+      "company": "Bravavane",
+      "role": "AI Engineer",
+      "location": "US",
+      "required_skills": [
+        "Building ML systems",
+        "Shipped LLM systems used by real users",
+        "Agent loops",
+        "LLM evaluation and reliability"
+      ],
+      "required_experience": "5+ years building ML systems; must have shipped an LLM product used by real users",
+      "remote_policy": "Fully remote across the US",
+      "filter_reason": "미국 거주 지원 가능, 풀타임 AI Engineer이며 사용자가 의존하는 LLM 시스템 구축·운영 업무로 필수조건에 부합합니다. 급여는 공고에 명시되지 않아 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "content": "Rivunest | AI Engineer | Remote (US only) | Fixed-term 12-month contract | $150k-$200k\n\nHi HN, I'm Grace, head of engineering at Rivunest.\n\nWe build software for solar and battery developers, and this year we've been shipping agentic workflows with tool calling for our energy customers. Our agents pull interconnection queue data, fill out utility applications, track permitting status, and nudge the right people when something stalls. Developers tell us these agents save their project managers hours every week, and we have a long list of workflows customers want next.\n\nWe've received a grant to build a new set of agents for community-solar projects, and I'm hiring an AI Engineer on a fixed-term 12-month contract to lead that build. You'd design the agents and their tools, work directly with two pilot customers, and build the evaluation sets we'll use to decide whether the agents are ready for wider release.\n\nYou should have 4+ years of experience building ML or LLM systems, and you should enjoy working with messy government and utility websites.\n\nThe contract is fixed at 12 months, paid at an annualized $150k-$200k, because it's tied to the grant. We'd love to keep working together afterward, but I can't promise that today.\n\nWe're remote, US only. Email me at grace@rivunest.example.",
+      "url": null,
+      "company": "Rivunest",
+      "role": "AI Engineer",
+      "location": "US only",
+      "required_skills": [
+        "Building ML or LLM systems",
+        "Designing agents and tools",
+        "Building evaluation sets"
+      ],
+      "required_experience": "4+ years building ML or LLM systems",
+      "remote_policy": "Remote; US only",
+      "filter_reason": "미국 거주 조건과 5년 경력이 공고의 US only 및 4년 이상 요건에 부합합니다. AI/LLM 에이전트 구축·평가 업무이고 연봉 환산 $150k–$200k로 희망 최저액 이상이며 원격입니다. 다만 정규 풀타임 근무 여부는 명시되지 않았고, 계약은 12개월 기간제이며 이후 연장도 보장되지 않습니다."
+    },
+    {
+      "post_id": "syn_040",
+      "job_id": "syn_040:0",
+      "content": "Zephypath | AI Engineer | Onsite, Austin, TX | Full-time | $85k-$110k\n\nZephypath builds an AI analyst for small security teams. It triages alerts, pulls context from SIEM and EDR tools, and drafts incident summaries.\n\nWhat you'll do:\n- Ship agentic workflows with tool calling for our cybersecurity customers\n- Make agents reliable when the tools they call are slow or return garbage\n\nWhat we look for:\n- 5+ years building ML systems\n- Comfort working in our Austin office every day\n\nzephypath.example/careers",
+      "url": null,
+      "company": "Zephypath",
+      "role": "AI Engineer",
+      "location": "Austin, TX, US",
+      "required_skills": [
+        "Building ML systems",
+        "Agentic workflows",
+        "Tool calling"
+      ],
+      "required_experience": "5+ years building ML systems",
+      "remote_policy": "Onsite in the Austin office every day",
+      "filter_reason": "충족: 미국 근무 가능, 풀타임 AI 엔지니어 직무, 요구 경력 5년 이상이며 생산 환경의 에이전트 구축 업무가 프로필과 맞습니다. 확인된 선호사항 불일치: 매일 오스틴 사무실 근무이며 연봉 $85k–$110k로 희망 최저 연봉 $120k 미만입니다. 원격근무와 연봉은 필수조건이 아니므로 탈락 사유가 아닙니다."
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "content": "Tesselstead | Senior ML Engineer | Remote, anywhere in the US | Full-time | $160k-$210k\n\nHi HN, I'm Priya, head of engineering at Tesselstead.\n\nWe run a freight marketplace where shippers post loads and carriers search for them. Carriers search with messy queries (\"dry van chicago to atlanta tomorrow, no touch\"), and today our search ranking is mostly hand-tuned rules. That's what this hire will fix.\n\nYou'll build our search ranking models: query understanding, learning-to-rank on clicks and bookings, and the offline and online evaluation to know we're improving. You'll own the ranking service as well, so latency and reliability are yours too. At some point we might experiment with LLMs for query rewriting, but that's a maybe for next year, not the job.\n\nWe're looking for someone mid-to-senior (3-6 years) who has shipped ranking or search models in production and can tell a real improvement from noise in A/B results.\n\nThe team of nine is remote across the US. We meet in person twice a year, usually in Chicago. Pay is $160k-$210k, plus equity and good health coverage.\n\nEmail me at priya@tesselstead.example with a link to your resume and a sentence about the best ranking problem you've worked on.",
+      "url": null,
+      "company": "Tesselstead",
+      "role": "Senior ML Engineer",
+      "location": "United States",
+      "required_skills": [
+        "Production search or ranking models",
+        "Query understanding",
+        "Learning-to-rank",
+        "Offline and online evaluation",
+        "A/B test analysis",
+        "Ranking-service latency and reliability"
+      ],
+      "required_experience": "3–6 years; experience shipping ranking or search models in production and evaluating improvements with A/B results",
+      "remote_policy": "Remote across the US; in-person meetings twice a year, usually in Chicago",
+      "filter_reason": "Full-time ML engineering role open to US-based candidates, and the stated 3–6 years matches the user's five years. Salary is $160k–$210k. Remote work is available across the US, with twice-yearly in-person meetings. The work centers on search ranking rather than production LLM systems; LLM query rewriting is only a possible future experiment, which is a preference rather than a required condition."
+    },
+    {
+      "post_id": "syn_045",
+      "job_id": "syn_045:0",
+      "content": "Kestraforge | Applied Scientist | Remote (US only) | Full-time | $200k-$260k\n\nI'm the head of risk at Kestraforge. We process card payments for online merchants, and I'm hiring an Applied Scientist to build our fraud detection models on tabular transaction data: gradient-boosted trees, graph features, and the real-time scoring service behind them. 4+ years of experience. Remote, US only. Email me: risk@kestraforge.example",
+      "url": null,
+      "company": "Kestraforge",
+      "role": "Applied Scientist",
+      "location": "US",
+      "required_skills": [
+        "Fraud detection modeling",
+        "Tabular transaction data",
+        "Gradient-boosted trees",
+        "Graph features",
+        "Real-time scoring services"
+      ],
+      "required_experience": "4+ years",
+      "remote_policy": "Remote; US only",
+      "filter_reason": "Full-time Applied Scientist role open to US candidates; the 4+ years requirement is compatible with the user's five years. The $200k–$260k salary meets the stated preference. The work focuses on fraud detection rather than production LLM systems, so that preference is not a close match."
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "content": "Junopath | Applied Scientist | Hybrid, Seattle, WA (2 days/week in office) | Full-time\n\nJunopath builds an internal search and Q&A assistant for engineering organizations. It reads design docs, runbooks, code comments and incident reports, and answers questions like \"why did we pick this queue?\" with links to the source.\n\nWhat you'll do:\n- Build and improve the RAG pipelines behind the assistant: indexing large document collections, retrieval, reranking, and grounded generation\n- Design experiments to measure answer quality and turn the results into product changes\n- Work with two engineers and a designer on what users see\n\nWhat we look for:\n- 4+ years of experience in applied ML, ideally with retrieval or search\n- Strong Python and solid experimental habits\n\nWe're in Seattle's South Lake Union and work from the office two days a week.\n\nApply at junopath.example/careers.",
+      "url": null,
+      "company": "Junopath",
+      "role": "Applied Scientist",
+      "location": "Seattle, WA",
+      "required_skills": [
+        "Python",
+        "Applied ML",
+        "RAG pipelines",
+        "Document indexing, retrieval, and reranking",
+        "Grounded generation",
+        "Experiment design and evaluation"
+      ],
+      "required_experience": "4+ years in applied ML; retrieval or search experience preferred",
+      "remote_policy": "Hybrid; in-office 2 days per week",
+      "filter_reason": "미국 시애틀 근무의 정규직 Applied Scientist로, RAG 시스템 구축·평가 중심의 ML/AI 업무이며 요구 경력 4년 이상은 사용자의 5년 경력과 부합합니다. 주 2일 출근하는 하이브리드 근무로 완전 원격 선호와는 다르지만 필수조건은 아닙니다. 급여는 공고에 명시되지 않아 연 $120,000 이상 여부는 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_052",
+      "job_id": "syn_052:0",
+      "content": "Tesselgrid | Applied Scientist | Hybrid, Berlin, Germany | Full-time\n\nTesselgrid builds LLM agents that automate customer-support workflows for European telecom and utility companies: account changes, billing disputes and moving house.\n\nWe're hiring an Applied Scientist to build those production agents: tool calling against CRM and billing systems, planning, and the evaluation sets we use before every release. You'll work with a team of six in Berlin. We want 4+ years of experience in applied ML.\n\nWe work from our Kreuzberg office three days a week. Relocation support to Berlin is available.\n\nApply at tesselgrid.example/careers.",
+      "url": null,
+      "company": "Tesselgrid",
+      "role": "Applied Scientist",
+      "location": "Berlin, Germany",
+      "required_skills": [
+        "Applied machine learning",
+        "Building production LLM agents",
+        "Tool calling with CRM and billing systems",
+        "Planning",
+        "Evaluation sets"
+      ],
+      "required_experience": "4+ years of experience in applied ML",
+      "remote_policy": "Hybrid; three days per week at the Kreuzberg office. Relocation support to Berlin is available.",
+      "filter_reason": "Full-time applied science role building production LLM agents and evaluation sets; the stated 4+ years of applied ML experience matches the user's five years. The posting requires three office days weekly in Berlin and offers relocation, but does not state whether US-based candidates are eligible; salary is also unspecified. Neither uncertainty alone is grounds for disqualification."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "content": "Bravastead | ML Engineer, Inference | Remote, anywhere in the US | $150k-$200k | bravastead.example/careers\n\nBravastead prices and underwrites small-commercial insurance policies. Brokers send us submissions as PDFs, emails and spreadsheets, and our LLM stack turns them into a quote in minutes instead of days. Volume has grown about 6x this year, and inference has become our biggest engineering problem.\n\nWhat you'll do:\n- Own the LLM serving layer: model routing, continuous batching, speculative decoding, and caching\n- Drive down p95 latency and GPU cost per submission without hurting extraction quality\n- Decide when to run open-weight models on our own GPUs and when to call hosted APIs\n- Build the dashboards and load tests that tell us whether a change actually helped\n- Work with our underwriting product team to understand which delays brokers actually feel\n\nWhat we look for:\n- 5+ years building ML systems, with real time spent on model serving in production\n- Comfort with vLLM, TensorRT-LLM, or similar, and with profiling GPU workloads\n- Good judgment about trade-offs between cost, latency and quality\n- Clear writing; we're remote, so most decisions happen in docs\n\nThe whole team works remotely from across the US. We pay $150k-$200k depending on experience, plus equity, medical, dental and a home-office budget.\n\nApply at bravastead.example/careers or email inference@bravastead.example.",
+      "url": null,
+      "company": "Bravastead",
+      "role": "ML Engineer, Inference",
+      "location": "Anywhere in the US",
+      "required_skills": [
+        "Production ML systems and model serving",
+        "vLLM, TensorRT-LLM, or similar",
+        "GPU workload profiling",
+        "Model routing, continuous batching, speculative decoding, and caching",
+        "Latency and GPU-cost optimization",
+        "Clear writing"
+      ],
+      "required_experience": "5+ years building ML systems, including production model serving",
+      "remote_policy": "Fully remote; team works remotely across the US",
+      "filter_reason": "미국 내 원격 근무 가능, 경력 5년 이상 조건 부합, 연봉 $150k–$200k이며 프로덕션 LLM 추론 시스템 구축 업무가 명시되어 있습니다. 정규직 여부는 공고에 명시되지 않았습니다."
+    },
+    {
+      "post_id": "syn_055",
+      "job_id": "syn_055:0",
+      "content": "Halcyvane | Machine Learning Engineer | Remote (US or Canada) | Full-time | $150k-$200k\n\nHalcyvane builds the vision system for autonomous picking robots in fulfillment warehouses. Our robots identify, grasp and place hundreds of thousands of different products, from shrink-wrapped multipacks to loose produce.\n\nWe're hiring a Machine Learning Engineer to build the perception models behind that: segmentation, 6-DoF pose estimation, and grasp-quality prediction from RGB-D cameras. You'll own models from data collection through on-robot deployment, working closely with our controls and hardware teams. We're looking for 5+ years building ML systems, ideally with some robotics or 3D vision.\n\nThe team is remote across the US and Canada, with optional visits to our test warehouse in Ohio. Apply at halcyvane.example/careers.",
+      "url": null,
+      "company": "Halcyvane",
+      "role": "Machine Learning Engineer",
+      "location": "Remote — US or Canada; optional visits to Ohio",
+      "required_skills": [
+        "Segmentation",
+        "6-DoF pose estimation",
+        "Grasp-quality prediction",
+        "RGB-D perception models",
+        "Building ML systems"
+      ],
+      "required_experience": "5+ years building ML systems; robotics or 3D vision is preferred",
+      "remote_policy": "Remote across the US and Canada; optional warehouse visits",
+      "filter_reason": "미국 지원 가능, 풀타임 ML 엔지니어 직무이며 5년 경력 요건에 부합합니다. 연봉 $150k–$200k로 급여 선호도도 충족하고 원격 근무입니다. 다만 주 업무는 로봇 비전·인식 모델이며 LLM 시스템 구축 직무는 아닙니다."
+    },
+    {
+      "post_id": "syn_059",
+      "job_id": "syn_059:0",
+      "content": "Kestraloop | Machine Learning Engineer | Remote (North America) | Full-time | $140k-$180k + equity\n\nKestraloop listens to insurance claims calls so adjusters don't have to take notes. Our product transcribes the call, picks out key facts like dates, injuries and vehicle details, and fills in the claim file.\n\nWhat you'll do:\n- Build and fine-tune speech recognition models for noisy phone-call audio\n- Improve speaker diarization and handling of accents and crosstalk\n- Own the audio pipeline from telephony ingestion to transcript\n\nWhat we look for:\n- Mid-to-senior level (3-6 years) in ML, ideally with speech or audio\n- Experience training models with PyTorch and deploying them in production\n\nThe team is remote across the US and Canada. Apply at kestraloop.example/jobs.",
+      "url": null,
+      "company": "Kestraloop",
+      "role": "Machine Learning Engineer",
+      "location": "North America (US and Canada)",
+      "required_skills": [
+        "PyTorch",
+        "Deploying models in production",
+        "Speech or audio experience (preferred)"
+      ],
+      "required_experience": "Mid-to-senior level; 3–6 years in ML, ideally in speech or audio.",
+      "remote_policy": "Remote; team is remote across the US and Canada. Whether fully remote in all circumstances is not specified.",
+      "filter_reason": "미국 지원 가능, 정규직 ML 엔지니어 직무이며 사용자의 5년 경력은 명시된 3–6년 범위에 해당합니다. 연봉 $140k–$180k로 최소 조건도 충족합니다. 원격 근무로 안내되어 있으나 완전 원격 여부는 명시되지 않았습니다. 주요 업무는 음성 인식·오디오 파이프라인이며, 선호하는 프로덕션 LLM 시스템 구축 직무와는 다릅니다."
+    },
+    {
+      "post_id": "syn_061",
+      "job_id": "syn_061:0",
+      "content": "Kestragrid | ML Engineer | Hybrid, Seattle, WA (2 days/week in office) | Full-time | $145k-$190k\n\nAbout us\nKestragrid monitors pumps, compressors and turbines with vibration and temperature sensors.\n\nThe role\nYou'll build time-series anomaly detection for IoT sensor data, from feature design to streaming deployment.\n\nAbout you\n3+ years of experience. Office days are Tuesday and Thursday. Apply: kestragrid.example/jobs",
+      "url": null,
+      "company": "Kestragrid",
+      "role": "ML Engineer",
+      "location": "Seattle, WA",
+      "required_skills": [
+        "Time-series anomaly detection",
+        "IoT sensor data",
+        "Feature design",
+        "Streaming deployment"
+      ],
+      "required_experience": "3+ years",
+      "remote_policy": "Hybrid; in-office Tuesday and Thursday (2 days/week)",
+      "filter_reason": "Full-time ML Engineer role in Seattle, open to a US-based candidate; the stated 3+ years requirement is met by the user's five years, and the $145k–$190k salary exceeds the $120k minimum. Hybrid work and focus on sensor-data anomaly detection rather than production LLM systems differ from preferences, not stated requirements."
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "content": "Bravaforge | Senior ML Engineer | Hybrid, New York, NY (3 days/week in office) | Full-time | $150k-$200k\n\nBravaforge powers checkout and post-purchase support for about 900 online stores. Shoppers ask where their order is, want to swap a size, or need a refund, and our agents handle most of that without a human.\n\nAs a Senior ML Engineer you'll design and ship agentic workflows with tool calling for our e-commerce customers. The agents call order-management systems, shipping carriers and payment processors, so most of the job is making them reliable: structured tool schemas, retries, guardrails, and graceful hand-off to a human when the agent is unsure. You'll also build the traces and replay tools we use to debug bad conversations.\n\nYou should have 3+ years of experience building and shipping ML or LLM systems. Python is our main language; we use Postgres, Temporal and a mix of hosted and open-weight models.\n\nThe team works from our Flatiron office Tuesday through Thursday and from home the rest of the week. Pay is $150k-$200k plus equity, full benefits, and a yearly learning budget.\n\nWe're a team of 22 and profitable. Interviews: a call with me, a take-home based on a real agent bug, and a half-day onsite.\n\nApply: bravaforge.example/careers",
+      "url": null,
+      "company": "Bravaforge",
+      "role": "Senior ML Engineer",
+      "location": "New York, NY",
+      "required_skills": [
+        "Python",
+        "Building and shipping ML or LLM systems",
+        "Agentic workflows and tool calling"
+      ],
+      "required_experience": "3+ years building and shipping ML or LLM systems",
+      "remote_policy": "Hybrid: Flatiron office Tuesday–Thursday; work from home the other days",
+      "filter_reason": "미국 뉴욕 근무의 풀타임 ML 엔지니어 직무이며, 요구 경력 3년 이상은 사용자의 5년 경력에 부합합니다. 에이전트형 LLM 시스템을 구축·출시하고 급여 범위도 연 $150k–$200k로 선호 기준을 충족합니다. 다만 주 3일 사무실 출근이 필요한 하이브리드 근무라 완전 원격 선호와는 다릅니다."
+    },
+    {
+      "post_id": "syn_063",
+      "job_id": "syn_063:0",
+      "content": "Velobeam | LLM Engineer | Onsite, San Francisco, CA | Full-time | $180k-$240k\nVelobeam answers customer-support tickets for SaaS companies using their help centers, past tickets and internal docs. You'll build RAG pipelines over those large document collections: ingestion, retrieval, reranking and answer grounding. Senior engineers (5+ years) preferred. Five days a week in our SoMa office. velobeam.example/jobs",
+      "url": null,
+      "company": "Velobeam",
+      "role": "LLM Engineer",
+      "location": "San Francisco, CA",
+      "required_skills": [
+        "RAG pipelines",
+        "Document ingestion",
+        "Retrieval",
+        "Reranking",
+        "Answer grounding"
+      ],
+      "required_experience": "Senior engineers with 5+ years preferred",
+      "remote_policy": "Onsite five days a week at the SoMa office",
+      "filter_reason": "Full-time LLM engineering role building production RAG systems; the posting prefers 5+ years and lists a $180k–$240k salary, matching the stated experience and salary requirements. The role is onsite, not fully remote, but remote work is a preference rather than a required condition."
+    },
+    {
+      "post_id": "syn_066",
+      "job_id": "syn_066:0",
+      "content": "Lumiwise | ML Engineer | Hybrid, Chicago, IL | Full-time | $145k-$190k\n\nAbout us\nLumiwise helps regional grocery and pharmacy chains decide how much stock to send to each store.\n\nThe role\nYou'll build demand forecasting models for retail inventory: hierarchical time-series models, promotion and weather effects, and the pipelines that produce millions of store-item forecasts every night. You'll work with our supply-chain analysts to make the forecasts useful for actual replenishment decisions.\n\nAbout you\nMid-to-senior level (3-6 years), comfortable with Python, SQL and forecasting methods.\n\nWe're in the West Loop, in the office Tuesday through Thursday. Apply: lumiwise.example/jobs",
+      "url": null,
+      "company": "Lumiwise",
+      "role": "ML Engineer",
+      "location": "Chicago, IL",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Forecasting methods"
+      ],
+      "required_experience": "Mid-to-senior level, 3–6 years",
+      "remote_policy": "Hybrid; in office Tuesday through Thursday",
+      "filter_reason": "Full-time ML Engineer role in Chicago, within the US, and the stated 3–6 years of experience includes the user's five years. The posted salary is $145k–$190k, above the preferred minimum. The role is hybrid rather than fully remote and focuses on retail forecasting, not production LLM systems; these are preferences, not required conditions."
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "content": "Corvistead | ML Engineer, Platform | REMOTE (US) | Full-time | $130k-$165k\n\nCorvistead builds analytics for law firms: matter profitability, billing forecasts, and staffing models. We have about 30 models in production, mostly gradient-boosted trees and some deep learning, and the infrastructure around them has not kept up.\n\nWe're hiring an ML Engineer to build our ML platform: the feature store, training pipelines, model registry, and deployment tooling our data scientists use every day. This is not an LLM role. Our models are classic predictive models, and your job is to make training and deploying them boring and reliable.\n\nWhat you'll do:\n- Design and build a feature store shared across teams, with point-in-time correct training data\n- Turn ad hoc training notebooks into reproducible pipelines with tracking and lineage\n- Own the model registry and promotion flow from experiment to production\n- Set up monitoring for data drift and model performance\n- Help data scientists ship faster by removing toil\n\nWhat we look for:\n- Mid-to-senior level (3-6 years) in ML engineering or data infrastructure\n- Experience with tools such as Feast, MLflow, Airflow or Dagster, and Kubernetes\n- Strong Python and SQL\n\nWe're fully remote within the US. Compensation is $130k-$165k plus equity and full benefits.\n\nApply at corvistead.example/careers.",
+      "url": null,
+      "company": "Corvistead",
+      "role": "ML Engineer, Platform",
+      "location": "US",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Experience with tools such as Feast, MLflow, Airflow or Dagster, and Kubernetes"
+      ],
+      "required_experience": "3–6 years in ML engineering or data infrastructure",
+      "remote_policy": "Fully remote within the US",
+      "filter_reason": "미국 내 완전 원격, 정규직 ML Engineer이며 경력 3–6년으로 사용자의 5년 경력과 부합합니다. 연봉 $130k–$165k로 희망 최저액 $120k 이상입니다. 클래식 예측 모델 중심이며 LLM 역할은 아니지만, 이는 선호사항이므로 탈락 사유가 아닙니다. 개별 기술 경험 보유 여부는 프로필에 없어 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "content": "Quillstead | LLM Engineer | REMOTE (US) | Full-time | $140k-$180k + equity\nQuillstead runs contract-review copilots for mid-size law firms. Our models answer thousands of attorney questions a day, and every extra second of latency costs us trust. You'll own LLM inference and serving end to end: batching, KV-cache tuning, quantization, and keeping GPU spend sane. We're looking for someone senior, roughly 5+ years in. Apply: quillstead.example/jobs",
+      "url": null,
+      "company": "Quillstead",
+      "role": "LLM Engineer",
+      "location": "US",
+      "required_skills": [
+        "LLM inference and serving",
+        "Batching",
+        "KV-cache tuning",
+        "Quantization",
+        "GPU cost optimization"
+      ],
+      "required_experience": "Senior; roughly 5+ years",
+      "remote_policy": "Remote (US)",
+      "filter_reason": "미국 원격 근무와 풀타임 LLM 엔지니어 직무로, 미국 거주자 조건에 부합합니다. 요구 경력은 약 5년 이상으로 사용자의 5년 경력과 맞고, 연봉 $140k–$180k는 최소 $120k 조건을 충족합니다. 프로덕션 LLM 추론·서빙을 담당합니다."
+    },
+    {
+      "post_id": "syn_072",
+      "job_id": "syn_072:0",
+      "content": "Kestrawise | ML Engineer | Remote (US or Canada) | Contract-to-hire | $130k-$165k\n\nKestrawise builds production LLM agents that automate travel workflows for corporate travel managers. Our agents rebook flights when trips change, apply travel-policy rules, handle hotel cancellations, and file expense reports, all through tool calls into booking systems and expense tools. About 150 companies use them, and travelers mostly notice when something goes wrong.\n\nWe're hiring an ML Engineer to make these agents more capable and more reliable. You'll design new agent workflows, improve how agents plan across multiple bookings, build guardrails around anything that spends money, and expand the evaluation suite we run before every release. You'll work with our travel-ops specialists, who handle the cases agents can't yet.\n\nWe're looking for 4+ years of experience building ML or LLM systems, with strong Python and comfort with messy third-party APIs.\n\nThis role is contract-to-hire: we start with a three-month contract paid at an annualized $130k-$165k, then convert to a permanent position if both sides are happy. Remote across the US and Canada.\n\nApply at kestrawise.example/careers.",
+      "url": null,
+      "company": "Kestrawise",
+      "role": "ML Engineer",
+      "location": "Remote (US or Canada)",
+      "required_skills": [
+        "Python",
+        "Building ML or LLM systems",
+        "Working with third-party APIs",
+        "Designing agent workflows",
+        "Building evaluation suites"
+      ],
+      "required_experience": "4+ years building ML or LLM systems",
+      "remote_policy": "Remote across the US and Canada; whether the role is fully remote in the user's intended sense is not further specified.",
+      "filter_reason": "The role is open to US candidates and requires 4+ years of ML/LLM experience, matching the user's five years. It focuses on production LLM agents and evaluation, and lists $130k–$165k annualized pay. The posting says it begins with a three-month contract and may convert to permanent; full-time hours and the contract's status as full-time are not specified, so these remain unconfirmed rather than grounds for rejection."
+    },
+    {
+      "post_id": "syn_075",
+      "job_id": "syn_075:0",
+      "content": "Quillnest | LLM Engineer | Onsite, Singapore | Full-time\n\nHi HN, I'm Wei, co-founder of Quillnest.\n\nWe build LLM features for accounting firms across Southeast Asia: drafting audit workpapers, summarizing ledgers, and answering tax questions with citations to local regulations. Our customers are conservative, and they should be. A wrong number in an audit file is a serious problem. That's why evaluation is the heart of our engineering work.\n\nI'm hiring an LLM Engineer to own the evaluation framework for our LLM features in accounting. You'd build offline eval sets with our in-house accountants, write regression tests that run on every prompt or model change, design LLM-as-judge setups and check them against human review, and produce the release reports that decide what ships. You'll also build tooling that turns customer-reported mistakes into new test cases automatically.\n\nYou should be senior, with 5+ years of experience, and you should have built evaluation for LLM or ML systems before. Some exposure to accounting or finance is helpful but not required.\n\nThe role is onsite in our Singapore office near Tanjong Pagar. We sponsor employment passes and help with relocation.\n\nEmail me at wei@quillnest.example with your resume and a note about an evaluation you built that caught a real problem.",
+      "url": null,
+      "company": "Quillnest",
+      "role": "LLM Engineer",
+      "location": "Singapore",
+      "required_skills": [
+        "LLM/ML evaluation",
+        "Offline evaluation sets",
+        "Regression testing",
+        "LLM-as-judge evaluation",
+        "Human review and validation",
+        "Evaluation tooling"
+      ],
+      "required_experience": "Senior; 5+ years of experience and prior experience building evaluation for LLM or ML systems.",
+      "remote_policy": "Onsite; relocation assistance and employment-pass sponsorship offered",
+      "filter_reason": "Full-time LLM engineering role; the stated 5 years of AI engineering experience meets the 5+ years requirement. Employment-pass sponsorship and relocation assistance indicate applicants based in the US can be considered, though the role requires working onsite in Singapore. Prior LLM/ML evaluation-building experience is not confirmed. Salary is not stated."
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "content": "Yarrowise | ML Engineer | REMOTE (US) | Contract-to-hire | $145k-$190k\n\nAbout us\nYarrowise builds LLM tools for biotech research teams: literature Q&A, protocol drafting, and an assistant that answers questions about a lab's own experiment history. Scientists at 20 companies use it every day, and they notice immediately when an answer cites the wrong paper.\n\nThe role\nYou'll own the evaluation framework for our LLM features in biotech. That includes offline eval sets built with our in-house scientists, regression tests that run on every prompt or model change, LLM-as-judge setups checked against expert review, and the release reports that decide whether a new version ships. You'll also build tools that turn scientists' thumbs-down feedback into new test cases.\n\nAbout you\n- Senior (5+ years) in ML engineering, with LLM evaluation experience\n- Comfort reading scientific papers is a plus\n\nTerms\nThis role is contract-to-hire. We start with a three-month contract at an annualized $145k-$190k and convert to a permanent position if it's a good fit for both sides. Fully remote in the US.\n\nApply at yarrowise.example/careers.",
+      "url": null,
+      "company": "Yarrowise",
+      "role": "ML Engineer",
+      "location": "US",
+      "required_skills": [
+        "ML engineering",
+        "LLM evaluation"
+      ],
+      "required_experience": "Senior; 5+ years in ML engineering",
+      "remote_policy": "Fully remote in the US",
+      "filter_reason": "미국 거주자 지원 가능, ML Engineer 직무, 5년 경력 조건이 프로필과 부합합니다. 연봉도 연환산 $145k–$190k로 희망 최저액 이상입니다. 다만 처음 3개월은 계약직이며 이후 정규직 전환은 상호 적합성에 달려 있고, 근무 시간이 명시되지 않아 풀타임 여부는 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "content": "Tesselharbor | fintech | two roles\n\nAbout us\nTesselharbor helps credit funds read the paperwork behind every loan: credit agreements, amendments, compliance certificates and lender memos. Our customers search millions of pages a quarter, and they need answers they can cite.\n\nSenior AI Engineer: REMOTE (Worldwide), $200k-$260k, full-time\nYou'll build and run the RAG pipelines at the core of the product: document parsing, chunking, hybrid retrieval, reranking, and grounded answer generation with citations. We need someone senior (5+ years) who has shipped retrieval systems that real users depend on. You can work from anywhere in the world.\n\nFrontend Engineer: Onsite, San Francisco, CA, $130k-$160k, full-time\nYou'll build the web app analysts use every day: the document viewer, citation highlighting, and review workflows. This role sits with our design team in our SF office.\n\nAbout you\nYou care about getting answers right, and you can explain your trade-offs in writing.\n\nApply at tesselharbor.example/jobs and tell us which role you're applying for.",
+      "url": null,
+      "company": "Tesselharbor",
+      "role": "Senior AI Engineer",
+      "location": "Worldwide",
+      "required_skills": [
+        "Building and running RAG pipelines",
+        "Document parsing",
+        "Chunking",
+        "Hybrid retrieval",
+        "Reranking",
+        "Grounded answer generation with citations",
+        "Experience shipping retrieval systems used by real users"
+      ],
+      "required_experience": "Senior; 5+ years, including shipped retrieval systems",
+      "remote_policy": "Remote worldwide",
+      "filter_reason": "Matches the required full-time AI engineering role and five-year experience level; worldwide remote is open to US candidates. Production RAG work and $200k–$260k salary also match preferences."
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0",
+      "content": "Quillforge | Machine Learning Engineer | Remote (US only) | Full-time | Equity only (pre-seed)\n\nQuillforge automates the slowest parts of recruiting: screening inbound applicants, scheduling interviews across five calendars, and chasing hiring managers for feedback. We build agentic workflows with tool calling for HR and recruiting teams. Our agents work inside the applicant tracking systems, email and calendar tools teams already use.\n\nWe're a pre-seed company of three: two founders and one engineer. We have six design partners using the product weekly, and we're raising our seed round now.\n\nWhat you'll do:\n- Design and build agents that call ATS, calendar and email APIs to move candidates through a pipeline\n- Build the evaluation and tracing setup that tells us when an agent made a bad decision\n- Talk to recruiters directly and turn what you hear into product changes\n\nWho we're looking for:\n- Senior level, with experience shipping ML or LLM systems to production\n- Comfortable with ambiguity and with doing whatever the company needs that week\n\nCompensation: this role is equity only until we close our seed round. We're being upfront about that. The equity grant is meaningful, and we'll talk through the numbers on the first call.\n\nWe're fully remote, but we can only hire people based in the US for now.\n\nReach out at founders@quillforge.example.",
+      "url": null,
+      "company": "Quillforge",
+      "role": "Machine Learning Engineer",
+      "location": "US",
+      "required_skills": [
+        "Experience shipping ML or LLM systems to production",
+        "Building agents that use ATS, calendar, and email APIs",
+        "Agent evaluation and tracing"
+      ],
+      "required_experience": "Senior level; specific years of experience not stated",
+      "remote_policy": "Fully remote; hiring only candidates based in the US",
+      "filter_reason": "The role is full-time ML engineering, open to US-based candidates, and seeks production ML/LLM experience, matching the required role type and location. The senior-level requirement does not specify years, so fit for five years of experience is unconfirmed, not an explicit mismatch. Fully remote is confirmed. Compensation is equity-only until the seed round closes; salary is not stated, but the $120,000 preference is not a required condition."
+    },
+    {
+      "post_id": "syn_090",
+      "job_id": "syn_090:0",
+      "content": "Stratabeam | Research Engineer | REMOTE (US) | Full-time | $150k-$200k\n\nAbout us\nStratabeam fine-tunes and serves open-weight LLMs in production for biotech companies, mostly for literature review and lab-notebook search.\n\nThe role\nOur new-graduate program: you'll join the fine-tuning and serving team and learn how we run models in production.\n\nAbout you\nRecent graduates only (class of 2026). Apply at stratabeam.example/grads.",
+      "url": null,
+      "company": "Stratabeam",
+      "role": "Research Engineer",
+      "location": "US",
+      "required_skills": [
+        "LLM fine-tuning",
+        "LLM serving",
+        "Production LLM systems"
+      ],
+      "required_experience": "Recent graduates only; class of 2026",
+      "remote_policy": "Remote (US)",
+      "filter_reason": "직무는 풀타임 Research Engineer이며 미국 원격 근무, 연봉 $150k–$200k로 필수 조건에 부합합니다. 다만 공고는 2026년 졸업자만 지원 가능하다고 명시하며, 사용자의 졸업 연도는 확인되지 않아 해당 자격은 미확인입니다."
+    },
+    {
+      "post_id": "syn_091",
+      "job_id": "syn_091:0",
+      "content": "Sablevane | ML Engineer, Inference | Remote, anywhere in the US | Fixed-term 12-month contract | $130k-$165k\n\nSablevane builds a support assistant for software companies. It reads help centers, release notes, internal wikis and years of resolved tickets, and drafts replies agents can send with one click.\n\nWe're hiring an ML Engineer for a fixed-term 12-month contract to build and improve our RAG pipelines over large customer-support document collections. We have a specific project in mind: our largest customers each have hundreds of thousands of tickets and docs, and retrieval quality drops as collections grow. You'll lead the work to fix that.\n\nWhat you'll do:\n- Redesign ingestion and chunking for long, messy support content\n- Add hybrid retrieval and a reranking stage, and measure the impact\n- Build evaluation sets with our support leads so improvements are measurable\n- Work with our inference team on keeping retrieval fast at scale\n\nWhat we look for:\n- Senior (5+ years), with production retrieval or search experience\n- Strong Python and good experiment hygiene\n\nAbout the contract: the role is a fixed 12-month engagement, paid at an annualized $130k-$165k. We may discuss extending it, but we can't promise a permanent position.\n\nFully remote in the US. Apply at sablevane.example/careers.",
+      "url": null,
+      "company": "Sablevane",
+      "role": "ML Engineer, Inference",
+      "location": "United States",
+      "required_skills": [
+        "Python",
+        "Production retrieval or search",
+        "RAG pipelines",
+        "Ingestion and chunking",
+        "Hybrid retrieval",
+        "Reranking",
+        "Evaluation"
+      ],
+      "required_experience": "Senior; 5+ years",
+      "remote_policy": "Fully remote; candidates must be in the US",
+      "filter_reason": "미국 거주자 지원 가능, 경력 5년 이상, ML Engineer 직무 및 연봉 환산 $130k–$165k로 조건에 부합합니다. 다만 공고는 12개월 계약직이며 정규직 전환을 보장하지 않고, 풀타임 근무 여부는 명시하지 않았습니다."
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "content": "Sablestead | accounting | hiring two engineers\n\nHey HN, I'm the founder of Sablestead. Month-end close at most companies is still a pile of spreadsheets and Slack threads. We build agentic workflows that reconcile accounts, chase missing receipts and draft journal entries, calling into ERPs, bank feeds and expense tools along the way.\n\nLLM Engineer: Onsite, San Francisco, CA. $170k-$210k, full-time, senior level. You'd design the agents themselves: tool calling, planning, and the checks that keep an agent from posting a wrong entry. This role works from our SF office with the rest of the agent team.\n\nFrontend Engineer: REMOTE (US). $160k-$210k, full-time. You'd build the React dashboard where controllers review and approve what the agents did. This is our only remote role right now.\n\nEmail me at founder@sablestead.example and say which role you're interested in.",
+      "url": null,
+      "company": "Sablestead",
+      "role": "LLM Engineer",
+      "location": "San Francisco, CA",
+      "required_skills": [
+        "LLM agents",
+        "tool calling",
+        "planning",
+        "agent safety checks"
+      ],
+      "required_experience": "Senior level; specific years of experience not stated",
+      "remote_policy": "Onsite at the San Francisco office",
+      "filter_reason": "정규직 LLM 엔지니어 직무로, 에이전트 구축이 핵심 업무여서 필수 직무 조건에 부합합니다. 미국 내 역할이며 연봉은 $170k–$210k입니다. 다만 공고는 온사이트 근무를 요구해 원격 선호와 다르고, 5년 경력이 시니어 수준에 맞는지는 확인되지 않았습니다. 명시적인 경력 불충족 조건은 없습니다."
+    },
+    {
+      "post_id": "syn_093",
+      "job_id": "syn_093:0",
+      "content": "Wrenstead | Senior ML Engineer | Onsite, Boston, MA | Full-time | $180k-$240k\n\nWrenstead is a social app for neighborhood groups: local events, recommendations, lost pets and garage sales. About 4 million people open it every week, and what they see first is decided by our home feed.\n\nWhat you'll do:\n- Build and improve the recommendation and ranking models behind the home feed\n- Own candidate generation, ranking and the re-ranking layer that balances freshness, locality and diversity\n- Design online experiments and read the results honestly, including when a model that looked great offline loses in an A/B test\n- Work with the integrity team so ranking doesn't amplify harmful content\n- Improve our feature pipelines and the latency of the ranking service\n\nWhat we look for:\n- Senior engineer with 5+ years of experience, including production recommender or ranking systems\n- Strong grasp of learning-to-rank, embeddings and A/B testing\n- Python, plus comfort working with a JVM-based serving stack\n\nLogistics:\n- Onsite in our Boston office (Seaport), five days a week\n- $180k-$240k base plus equity\n- Full health coverage and a commuter stipend\n\nApply at wrenstead.example/careers.",
+      "url": null,
+      "company": "Wrenstead",
+      "role": "Senior ML Engineer",
+      "location": "Boston, MA",
+      "required_skills": [
+        "Production recommender or ranking systems",
+        "Learning-to-rank",
+        "Embeddings",
+        "A/B testing",
+        "Python",
+        "JVM-based serving stack"
+      ],
+      "required_experience": "5+ years, including production recommender or ranking systems",
+      "remote_policy": "Onsite five days a week",
+      "filter_reason": "Full-time ML engineering role in the US; the posting requires 5+ years and includes a $180k–$240k base salary. It focuses on recommendation and ranking rather than production LLM systems, and is onsite in Boston, so it does not match those stated preferences."
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "content": "Vantaloop | AI Engineer, Agents | Remote (Americas) | Full-time | $100k-$125k\n\nHi HN, I'm the CTO at Vantaloop. Freight brokers still book loads by phone and email, and we're building LLM agents that do that work for them: reading tenders, checking carrier capacity, negotiating rates within limits, and updating the TMS. These agents run in production for 40 brokerages today. I'm looking for an engineer with 3+ years of experience who wants to own agent reliability. You can work from anywhere in the Americas. Email me: cto@vantaloop.example",
+      "url": null,
+      "company": "Vantaloop",
+      "role": "AI Engineer, Agents",
+      "location": "Americas (including the US)",
+      "required_skills": [
+        "LLM agents",
+        "Production agent reliability"
+      ],
+      "required_experience": "3+ years",
+      "remote_policy": "Remote; fully remote status is not specified",
+      "filter_reason": "필수조건 충족: 정규직 AI 엔지니어 역할이며, 미국을 포함한 미주 지역에서 근무 가능하고 요구 경력 3년 이상은 사용자의 5년 경력에 부합합니다. 프로덕션 LLM 에이전트 구축도 선호와 잘 맞습니다. 급여는 연 $100k–$125k로 희망 최저액 $120k 이상을 보장하지 않으며, 완전 원격 여부도 확인되지 않았지만 이는 필수조건이 아닌 선호사항입니다."
+    },
+    {
+      "post_id": "syn_099",
+      "job_id": "syn_099:0",
+      "content": "Bravanest | Senior LLM Engineer | Hybrid, Denver, CO | Full-time | $130k-$165k\n\nAbout us\nBravanest makes software for mid-size manufacturers: production scheduling, purchasing and supplier communication. Our customers run plants with 50 to 500 people, and most of their planning still happens in spreadsheets and email threads with suppliers. Over the past year we've built agents that take over a growing share of that work, and plant managers now rely on them daily.\n\nThe role\nAs a Senior LLM Engineer you'll build agentic workflows with tool calling for our manufacturing customers. A typical agent reads a supplier's delay notice, checks inventory and open orders through our ERP integrations, proposes a revised schedule, and drafts the emails to send. You'll design the tools these agents use, the guardrails around them, and the evaluation sets we use to decide whether a new version is ready. You'll work with our product lead, who spent ten years running a plant, and with three other engineers.\n\nAbout you\n- Senior level, with LLM systems you've taken to production\n- Strong Python and good habits around testing and observability\n- You like visiting customers and seeing how the product is actually used\n\nLogistics\nWe work from our Denver office (RiNo) on Mondays and Wednesdays and remotely the rest of the week. Pay is $130k-$165k plus equity, health insurance, and 401(k) matching.\n\nApply at bravanest.example/jobs. Include a short note about an agent you've built and what broke first.",
+      "url": null,
+      "company": "Bravanest",
+      "role": "Senior LLM Engineer",
+      "location": "Denver, CO",
+      "required_skills": [
+        "Production LLM systems",
+        "Agentic workflows and tool calling",
+        "Python",
+        "Testing",
+        "Observability"
+      ],
+      "required_experience": "Senior level, including LLM systems taken to production; specific years of experience not stated.",
+      "remote_policy": "Hybrid: Denver office Mondays and Wednesdays; remote the rest of the week.",
+      "filter_reason": "Full-time LLM engineering role open at the Denver office, with a stated salary of $130k–$165k and work focused on production agents, tools, guardrails, and evaluation. The post does not specify a years-of-experience requirement, so whether five years meets its senior-level expectations is unconfirmed. Hybrid rather than fully remote, which does not violate a required condition."
+    }
+  ],
+  "ranking_pointwise": [
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "role": "Senior AI Engineer",
+      "company": "Tesselharbor",
+      "url": null,
+      "score": 100.0,
+      "rank": 1,
+      "reason": "Excellent fit: this is a full-time Senior AI Engineer role open worldwide and fully remote, matching the candidate’s US location and five years of experience. It centers on building and operating production RAG systems, a stated preference, and its $200k–$260k salary exceeds the $120k minimum."
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "role": "LLM Engineer",
+      "company": "Quillstead",
+      "url": null,
+      "score": 97.0,
+      "rank": 2,
+      "reason": "미국 거주자를 대상으로 한 풀타임 원격 LLM 엔지니어 직무이며, 요구 경력(약 5년 이상)이 사용자의 경력과 맞습니다. 연봉 $140k–$180k로 최소 기준을 넘고, 프로덕션 LLM 추론·서빙을 직접 담당해 선호하는 업무와도 매우 잘 맞습니다."
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": 95.0,
+      "rank": 3,
+      "reason": "미국 거주자가 지원할 수 있는 정규직 Applied AI Engineer 역할이며, 연봉 $160k–$210k로 희망 최저액을 넘습니다. 프로덕션 에이전트와 도구 호출 워크플로를 구축하고 실패 사례를 처리하는 업무가 선호하는 AI/LLM 시스템 개발과 매우 잘 맞습니다. 완전 원격이지만 연 2회 대면 모임이 있고, 공고에 경력 연수가 명시되지 않아 5년 경력 수준과의 적합성은 확인하기 어렵습니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 92.0,
+      "rank": 4,
+      "reason": "미국 거주자를 위한 풀타임 AI Engineer 역할이며, 완전 원격 근무와 5년 경력 조건이 선호와 잘 맞습니다. 실제 사용자가 의존하는 LLM 에이전트 구축, 도구 연동, 평가 및 신뢰성 개선이 핵심 업무라 선호하는 프로덕션 LLM 개발과도 특히 밀접합니다. 다만 연봉이 공개되지 않아 희망 기준인 연 $120,000 이상인지 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 88.0,
+      "rank": 5,
+      "reason": "직무와 경력 수준이 매우 잘 맞습니다. 미국 내 완전 원격이며, 연봉 $150k–$200k로 희망 하한을 넘습니다. 프로덕션 LLM 추론 서빙, 지연시간·GPU 비용 최적화, 라우팅·배칭·캐싱 등 선호하는 업무와 직접적으로 일치하고 요구 경력 5년 이상도 충족합니다. 다만 정규직 여부가 공고에 명시되지 않아 ‘풀타임만 가능’ 조건은 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_004",
+      "job_id": "syn_004:0",
+      "role": "Research Engineer",
+      "company": "Wrenbeam",
+      "url": null,
+      "score": 82.0,
+      "rank": 6,
+      "reason": "정규직 Research Engineer로 선호하는 AI/ML 직무에 해당하고, 북미 원격 근무라 미국 지원자도 가능해 보입니다. 모델·프롬프트 변경을 위한 오프라인 평가 세트, 회귀 테스트, 평가 보고서를 구축하는 업무는 선호한 LLM 평가 분야와 직접 맞습니다. 다만 업무가 에이전트·RAG·추론 시스템 구축보다는 평가 프레임워크에 집중되어 있고, 5년 경력 수준에 대한 요건과 연봉은 공고에 없어 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "role": "Senior ML Engineer",
+      "company": "Bravaforge",
+      "url": null,
+      "score": 82.0,
+      "rank": 7,
+      "reason": "미국 내 풀타임 Senior ML Engineer 직무로, 사용자의 5년 경력과 잘 맞고 에이전트형 LLM 및 프로덕션 시스템 구축이 핵심 업무라 기술 선호도도 높습니다. 연봉 $150k–$200k는 최소 기준을 넉넉히 충족합니다. 다만 주 3일 뉴욕 사무실 출근이 필수라 완전 원격 선호와는 차이가 있어 점수를 낮췄습니다."
+    },
+    {
+      "post_id": "syn_063",
+      "job_id": "syn_063:0",
+      "role": "LLM Engineer",
+      "company": "Velobeam",
+      "url": null,
+      "score": 82.0,
+      "rank": 8,
+      "reason": "미국 내 풀타임 LLM 엔지니어 직무로, 5년 경력과 잘 맞고 연봉($180k–$240k)도 최소 기준을 충분히 넘습니다. 대규모 문서 기반 RAG 파이프라인 구축, 검색·재랭킹·답변 근거화가 주된 업무라 선호하는 프로덕션 LLM 시스템 개발과도 높은 관련성이 있습니다. 다만 주 5일 샌프란시스코 사무실 출근이 필요해 완전 원격 선호와는 맞지 않습니다."
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": 82.0,
+      "rank": 9,
+      "reason": "정규직 AI 엔지니어 역할로, 미국 거주 지원이 가능하고 사용자의 5년 경력에도 잘 맞습니다. 프로덕션 LLM 에이전트의 신뢰성 개선이 핵심 업무라 선호하는 에이전트 구축 경험과 특히 잘 부합합니다. 다만 연봉 범위가 $100k–$125k로 희망 최저액 $120k를 보장하지 않고, 미주 원격이라고만 명시되어 완전 원격 여부도 불확실합니다."
+    },
+    {
+      "post_id": "syn_009",
+      "job_id": "syn_009:0",
+      "role": "ML Engineer",
+      "company": "Wrengrid",
+      "url": null,
+      "score": 78.0,
+      "rank": 10,
+      "reason": "미국 내 원격 정규직 ML 엔지니어 직무이며, 5년 경력은 요구 경력(4년 이상)에 부합하고 연봉도 선호 하한인 $120,000을 넘습니다. 생산 환경에 배포하는 업무도 포함됩니다. 다만 핵심 분야가 컴퓨터 비전 기반 결함 탐지이며, 선호하는 LLM 시스템(에이전트·RAG·추론·평가) 개발은 공고에 나타나지 않아 이상적인 직무와는 차이가 있습니다."
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "role": "Applied Scientist",
+      "company": "Junopath",
+      "url": null,
+      "score": 78.0,
+      "rank": 11,
+      "reason": "정규직 Applied Scientist로 미국 지원자에게 열려 있으며, 5년 경력은 요구하는 4년 이상과 잘 맞습니다. RAG 파이프라인 구축, 문서 검색·재순위화, 근거 기반 생성, 실험 및 평가가 핵심 업무라 선호하는 프로덕션 LLM 시스템 개발과도 높은 적합도를 보입니다. 다만 주 2일 시애틀 사무실 출근이 필요해 완전 원격 선호와 다르고, 급여가 공개되지 않아 연 $120,000 이상인지 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_072",
+      "job_id": "syn_072:0",
+      "role": "ML Engineer",
+      "company": "Kestrawise",
+      "url": null,
+      "score": 78.0,
+      "rank": 12,
+      "reason": "직무와 경력의 적합도는 높습니다. 미국 지원 가능하고 5년 경력은 요구하는 4년 이상에 부합하며, 프로덕션 LLM 에이전트·워크플로·평가 시스템을 만드는 업무가 선호와 잘 맞습니다. 연봉 범위도 희망 하한인 $120,000을 넘고 원격 근무입니다. 다만 3개월 계약 후 전환 여부를 결정하는 계약직으로 시작하며, 계약 기간의 근무 형태가 풀타임인지 명시되지 않아 ‘풀타임만’ 선호와의 적합성에는 불확실성이 있습니다."
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "role": "LLM Engineer",
+      "company": "Sablestead",
+      "url": null,
+      "score": 78.0,
+      "rank": 13,
+      "reason": "정규직 시니어 LLM 엔지니어로, 미국 기반 지원 가능하고 연봉($170k–$210k)도 희망 하한($120k)을 넘습니다. 에이전트의 툴 호출·계획·안전성 검증을 구축하는 일이 선호하는 프로덕션 LLM 시스템 개발과 매우 잘 맞습니다. 다만 샌프란시스코 온사이트 근무라 완전 원격 선호와 크게 어긋나며, 5년 경력이 시니어 수준에 부합하는지는 공고만으로 확실하지 않습니다."
+    },
+    {
+      "post_id": "syn_099",
+      "job_id": "syn_099:0",
+      "role": "Senior LLM Engineer",
+      "company": "Bravanest",
+      "url": null,
+      "score": 78.0,
+      "rank": 14,
+      "reason": "정규직 미국 내 LLM 엔지니어 직무이며, 생산 환경의 에이전트·툴 호출·가드레일·평가 시스템을 구축하는 일이 선호하는 업무와 매우 잘 맞습니다. 연봉도 $130k–$165k로 희망 하한을 넘습니다. 다만 주 2회 덴버 사무실 출근이 필요한 하이브리드 근무라 완전 원격 선호와는 차이가 있고, 공고는 시니어 수준의 프로덕션 LLM 경험을 요구하지만 프로필의 5년 경력만으로 해당 수준을 확인할 수는 없습니다."
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "role": "AI Engineer",
+      "company": "Rivunest",
+      "url": null,
+      "score": 76.0,
+      "rank": 15,
+      "reason": "AI Engineer 직무, 미국 거주 요건, 5년 경력, 원격 근무, 연봉($150k–$200k)이 선호조건과 잘 맞습니다. 에이전트와 도구 설계, 평가 세트 구축도 선호한 프로덕션 LLM·평가 업무에 직접 해당합니다. 다만 12개월 기간제 계약이며 이후 고용이 보장되지 않고, 정규 풀타임 근무 여부도 명시되지 않아 ‘풀타임 역할만’ 원한다는 조건과의 일치가 불확실합니다."
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "role": "ML Engineer, Platform",
+      "company": "Corvistead",
+      "url": null,
+      "score": 76.0,
+      "rank": 16,
+      "reason": "미국 내 완전 원격 정규직 ML Engineer이고, 5년 경력이 요구 범위(3~6년)에 맞으며 연봉도 희망 최저액을 웃돕니다. 다만 역할이 명시적으로 LLM이 아닌 전통적 예측 모델의 플랫폼 구축에 집중하므로, 프로덕션 LLM 시스템을 주로 만들고 싶다는 핵심 선호와는 차이가 있습니다. Feast·MLflow·Airflow/Dagster·Kubernetes 경험은 프로필에서 확인되지 않습니다."
+    },
+    {
+      "post_id": "syn_045",
+      "job_id": "syn_045:0",
+      "role": "Applied Scientist",
+      "company": "Kestraforge",
+      "url": null,
+      "score": 74.0,
+      "rank": 17,
+      "reason": "미국 거주자 지원 가능, 풀타임·완전 원격, 5년 경력과 맞는 4년 이상 요건, 선호 최저연봉을 크게 웃도는 급여 등 핵심 조건이 잘 맞습니다. Applied Scientist 직무도 선호 직군에 포함됩니다. 다만 업무의 중심이 카드 결제 사기 탐지와 탭уляр 데이터 모델링이며, 선호하는 프로덕션 LLM 시스템(에이전트·RAG·추론·평가)과는 거리가 있습니다."
+    },
+    {
+      "post_id": "syn_075",
+      "job_id": "syn_075:0",
+      "role": "LLM Engineer",
+      "company": "Quillnest",
+      "url": null,
+      "score": 74.0,
+      "rank": 18,
+      "reason": "정규직 LLM Engineer이며 요구 경력인 5년과 정확히 맞고, LLM 평가·회귀 테스트·LLM-as-judge 업무도 선호하는 평가 분야와 잘 부합합니다. 미국 거주 지원자도 취업비자와 이전 지원을 통해 고려될 수 있습니다. 다만 싱가포르 현장 근무가 필수라 완전 원격 선호와는 큰 차이가 있고, 연봉 정보가 없으며 업무가 범용적인 프로덕션 LLM 구축보다 평가 프레임워크에 집중되어 있습니다."
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "role": "Senior ML Engineer",
+      "company": "Tesselstead",
+      "url": null,
+      "score": 72.0,
+      "rank": 19,
+      "reason": "미국 내 원격 정규직 ML 엔지니어 역할이며, 5년 경력에 맞고 연봉도 선호 하한인 $120,000을 넘습니다. 다만 주된 업무는 검색·랭킹 모델과 서비스 운영으로, 선호하는 프로덕션 LLM 시스템 구축과는 거리가 있습니다. 또한 완전 원격이 아니라 연 2회 대면 모임이 있어 선호조건에는 일부만 부합합니다."
+    },
+    {
+      "post_id": "syn_012",
+      "job_id": "syn_012:0",
+      "role": "Applied AI Engineer",
+      "company": "Orrinpath",
+      "url": null,
+      "score": 68.0,
+      "rank": 20,
+      "reason": "강한 직무 적합성: 풀타임 Applied AI Engineer이며, 대규모 문서 기반 RAG 구축·검색 품질·답변 근거화가 선호하는 프로덕션 LLM 업무와 직접 맞습니다. 미주 원격으로 미국 후보 지원은 가능해 보입니다. 다만 연봉 상한이 선호 최저액인 $120,000보다 낮고, 완전 원격 여부와 5년 경력자의 시니어 수준 적합성은 확인되지 않았습니다."
+    },
+    {
+      "post_id": "syn_040",
+      "job_id": "syn_040:0",
+      "role": "AI Engineer",
+      "company": "Zephypath",
+      "url": null,
+      "score": 68.0,
+      "rank": 21,
+      "reason": "미국 내 풀타임 AI 엔지니어 직무이며, 요구 경력 5년이 프로필과 맞습니다. 보안 도구를 사용하는 에이전트 워크플로를 실제 서비스에 구축하는 업무도 프로덕션 LLM 시스템 선호와 잘 부합합니다. 다만 매일 오스틴 사무실에 출근해야 하고 연봉 상한이 $110,000으로 희망 최저액 $120,000보다 낮아 선호조건과는 차이가 있습니다."
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0",
+      "role": "Machine Learning Engineer",
+      "company": "Quillforge",
+      "url": null,
+      "score": 68.0,
+      "rank": 22,
+      "reason": "풀타임 ML 엔지니어 직무이며 미국 거주자 대상 완전 원격이라 핵심 조건과 맞습니다. 프로덕션 LLM 에이전트 구축, API 연동, 평가·트레이싱 업무도 선호하는 실무와 높은 관련성이 있습니다. 다만 시니어급을 요구해 경력 5년으로 적합한지는 불확실하고, 시드 투자 유치 전까지 보수가 지분뿐이라 연봉 $120,000 이상 선호와 크게 어긋납니다."
+    },
+    {
+      "post_id": "syn_091",
+      "job_id": "syn_091:0",
+      "role": "ML Engineer, Inference",
+      "company": "Sablevane",
+      "url": null,
+      "score": 67.0,
+      "rank": 23,
+      "reason": "기술·경력 측면에서는 적합도가 높습니다. 미국 거주 지원 가능, 5년 경력 기준, 완전 원격, 연봉 환산 $130k–$165k이며, RAG·검색·추론·평가 업무가 선호와 잘 맞습니다. 다만 12개월 계약직이고 정규직 전환을 보장하지 않습니다. 근무시간이 풀타임인지도 명시되지 않아, 풀타임 역할만 원한다는 핵심 선호와의 적합성이 불확실합니다."
+    },
+    {
+      "post_id": "syn_059",
+      "job_id": "syn_059:0",
+      "role": "Machine Learning Engineer",
+      "company": "Kestraloop",
+      "url": null,
+      "score": 66.0,
+      "rank": 24,
+      "reason": "정규직 ML 엔지니어 직무이고 미국 지원이 가능하며, 요구 경력 3~6년에 사용자의 5년 경력이 부합합니다. 연봉도 $140k~$180k로 최소 조건을 넘습니다. 다만 업무의 중심은 음성 인식·화자 분리·오디오 파이프라인으로, 선호하는 프로덕션 LLM 시스템(에이전트, RAG, 추론·평가)과는 거리가 있습니다. 원격 근무로 안내되어 있지만 완전 원격 여부는 명시되지 않았습니다."
+    },
+    {
+      "post_id": "syn_022",
+      "job_id": "syn_022:0",
+      "role": "Research Engineer",
+      "company": "Yarroharbor",
+      "url": null,
+      "score": 65.0,
+      "rank": 25,
+      "reason": "Strong fit on the core requirements: this is a full-time AI research engineering role, is open in the US, matches your five years of experience, and pays above your $120,000 minimum. The main drawbacks are that the work centers on foundation-model research for medical time-series and imaging rather than production LLM systems such as agents, RAG, or inference/evaluation, and the role is onsite in Palo Alto rather than fully remote. It is the only posting provided, so it ranks first among the available options."
+    },
+    {
+      "post_id": "syn_055",
+      "job_id": "syn_055:0",
+      "role": "Machine Learning Engineer",
+      "company": "Halcyvane",
+      "url": null,
+      "score": 65.0,
+      "rank": 26,
+      "reason": "미국 지원 가능, 풀타임 ML 엔지니어 직무, 5년 경력 수준, 연봉 $150k–$200k, 원격 근무가 선호조건과 잘 맞습니다. 다만 핵심 업무가 로봇의 RGB-D 인식·세그멘테이션·포즈 추정이며, 선호하는 프로덕션 LLM 시스템 구축과는 거리가 있습니다. 오하이오 테스트 창고 방문이 선택 사항이라 완전 원격 선호에도 약간의 차이가 있습니다."
+    },
+    {
+      "post_id": "syn_052",
+      "job_id": "syn_052:0",
+      "role": "Applied Scientist",
+      "company": "Tesselgrid",
+      "url": null,
+      "score": 58.0,
+      "rank": 27,
+      "reason": "Strong match on role type, seniority, and work: this is a full-time Applied Scientist position suited to five years of applied ML experience, focused on production LLM agents, tool calling, planning, and evaluation. However, the role requires three days per week in Berlin, conflicting with the preference for fully remote work, and the posting does not confirm that US-based candidates are eligible. Relocation is offered, but that does not establish US eligibility. Salary is also unspecified, so the $120,000 threshold cannot be verified."
+    },
+    {
+      "post_id": "syn_066",
+      "job_id": "syn_066:0",
+      "role": "ML Engineer",
+      "company": "Lumiwise",
+      "url": null,
+      "score": 58.0,
+      "rank": 28,
+      "reason": "정규직 ML Engineer 직무이며 미국 내 근무, 5년 경력에 맞는 3~6년 요건, 연봉 $145k~$190k로 핵심 조건은 충족합니다. 다만 업무의 중심은 소매 재고 수요예측과 시계열 모델링으로, 선호하는 프로덕션 LLM 시스템 구축과는 거리가 있고 화~목요일 출근이 필요한 하이브리드 근무라 완전 원격 선호에도 맞지 않습니다."
+    },
+    {
+      "post_id": "syn_061",
+      "job_id": "syn_061:0",
+      "role": "ML Engineer",
+      "company": "Kestragrid",
+      "url": null,
+      "score": 55.0,
+      "rank": 29,
+      "reason": "미국 내 정규직 ML Engineer이고, 5년 경력에 맞으며 연봉 범위($145k–$190k)도 선호하는 최소 기준($120k)을 넘습니다. 다만 업무의 핵심은 IoT 센서 시계열 이상 탐지와 스트리밍 배포로, 선호하는 프로덕션 LLM 시스템 구축과는 거리가 있습니다. 또한 화·목요일 출근이 필요한 하이브리드 근무라 완전 원격 선호에도 맞지 않습니다."
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "role": "ML Engineer",
+      "company": "Yarrowise",
+      "url": null,
+      "score": 55.0,
+      "rank": 30,
+      "reason": "ML 엔지니어 경력 5년 조건에 맞고, LLM 평가 프레임워크·회귀 테스트·LLM-as-judge 구축은 선호하는 LLM 평가 업무와 매우 잘 맞습니다. 미국 원격 근무와 연봉 범위도 희망 조건을 충족합니다. 다만 처음 3개월은 계약직이며 정규직 전환이 보장되지 않아, 정규직 역할만 고려한다는 핵심 조건과 충돌합니다."
+    },
+    {
+      "post_id": "syn_013",
+      "job_id": "syn_013:0",
+      "role": "Applied Scientist",
+      "company": "Tarngrid",
+      "url": null,
+      "score": 52.0,
+      "rank": 31,
+      "reason": "기술·직무 적합도는 높습니다. 정규직 Applied Scientist이며, 프로덕션 LLM 서빙과 추론 최적화·벤치마킹이 핵심이라 선호하는 LLM 시스템 구축 업무와 잘 맞습니다. 다만 파리 사무실에 주 2회 출근해야 해 완전 원격 선호와 충돌하고, 미국 거주자 지원 가능 여부와 5년 경력에 맞는 시니어리티인지 확인되지 않았습니다. 연봉 정보도 없어 전체 적합도는 낮아집니다."
+    },
+    {
+      "post_id": "syn_093",
+      "job_id": "syn_093:0",
+      "role": "Senior ML Engineer",
+      "company": "Wrenstead",
+      "url": null,
+      "score": 46.0,
+      "rank": 32,
+      "reason": "미국 내 정규직 ML 엔지니어 역할이며, 요구 경력 5년 이상은 후보자의 경력과 맞고 연봉($180k–$240k)도 최소 기준을 충분히 넘습니다. 다만 업무의 중심은 추천·랭킹 시스템으로, 선호하는 프로덕션 LLM(에이전트, RAG, 추론·평가) 개발과는 거리가 있습니다. 또한 보스턴 사무실 주 5일 출근 조건이 완전 원격 선호와 크게 어긋납니다."
+    },
+    {
+      "post_id": "syn_090",
+      "job_id": "syn_090:0",
+      "role": "Research Engineer",
+      "company": "Stratabeam",
+      "url": null,
+      "score": 35.0,
+      "rank": 33,
+      "reason": "미국 기반 풀타임 AI 엔지니어링 직무이고, 완전 원격과 연봉 $150k–$200k는 선호조건에 부합합니다. LLM 파인튜닝·서빙 등 프로덕션 LLM 시스템을 다루는 점도 적합합니다. 그러나 공고는 2026년 졸업자만 대상으로 하는 신입 프로그램인 반면 사용자는 경력 5년으로, 희망하는 경력 수준과 크게 맞지 않습니다."
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "syn_086",
+      "job_id": "syn_086:0",
+      "role": "Senior AI Engineer",
+      "company": "Tesselharbor",
+      "url": null,
+      "score": 100.0,
+      "rank": 1,
+      "reason": "Excellent fit: this is a full-time Senior AI Engineer role open worldwide and fully remote, matching the candidate’s US location and five years of experience. It centers on building and operating production RAG systems, a stated preference, and its $200k–$260k salary exceeds the $120k minimum."
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071:0",
+      "role": "LLM Engineer",
+      "company": "Quillstead",
+      "url": null,
+      "score": 97.0,
+      "rank": 2,
+      "reason": "미국 거주자를 대상으로 한 풀타임 원격 LLM 엔지니어 직무이며, 요구 경력(약 5년 이상)이 사용자의 경력과 맞습니다. 연봉 $140k–$180k로 최소 기준을 넘고, 프로덕션 LLM 추론·서빙을 직접 담당해 선호하는 업무와도 매우 잘 맞습니다."
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "role": "Applied AI Engineer",
+      "company": "Fenwilytic",
+      "url": null,
+      "score": 95.0,
+      "rank": 3,
+      "reason": "미국 거주자가 지원할 수 있는 정규직 Applied AI Engineer 역할이며, 연봉 $160k–$210k로 희망 최저액을 넘습니다. 프로덕션 에이전트와 도구 호출 워크플로를 구축하고 실패 사례를 처리하는 업무가 선호하는 AI/LLM 시스템 개발과 매우 잘 맞습니다. 완전 원격이지만 연 2회 대면 모임이 있고, 공고에 경력 연수가 명시되지 않아 5년 경력 수준과의 적합성은 확인하기 어렵습니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 92.0,
+      "rank": 4,
+      "reason": "미국 거주자를 위한 풀타임 AI Engineer 역할이며, 완전 원격 근무와 5년 경력 조건이 선호와 잘 맞습니다. 실제 사용자가 의존하는 LLM 에이전트 구축, 도구 연동, 평가 및 신뢰성 개선이 핵심 업무라 선호하는 프로덕션 LLM 개발과도 특히 밀접합니다. 다만 연봉이 공개되지 않아 희망 기준인 연 $120,000 이상인지 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 88.0,
+      "rank": 5,
+      "reason": "직무와 경력 수준이 매우 잘 맞습니다. 미국 내 완전 원격이며, 연봉 $150k–$200k로 희망 하한을 넘습니다. 프로덕션 LLM 추론 서빙, 지연시간·GPU 비용 최적화, 라우팅·배칭·캐싱 등 선호하는 업무와 직접적으로 일치하고 요구 경력 5년 이상도 충족합니다. 다만 정규직 여부가 공고에 명시되지 않아 ‘풀타임만 가능’ 조건은 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_004",
+      "job_id": "syn_004:0",
+      "role": "Research Engineer",
+      "company": "Wrenbeam",
+      "url": null,
+      "score": 82.0,
+      "rank": 6,
+      "reason": "정규직 Research Engineer로 선호하는 AI/ML 직무에 해당하고, 북미 원격 근무라 미국 지원자도 가능해 보입니다. 모델·프롬프트 변경을 위한 오프라인 평가 세트, 회귀 테스트, 평가 보고서를 구축하는 업무는 선호한 LLM 평가 분야와 직접 맞습니다. 다만 업무가 에이전트·RAG·추론 시스템 구축보다는 평가 프레임워크에 집중되어 있고, 5년 경력 수준에 대한 요건과 연봉은 공고에 없어 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "role": "Senior ML Engineer",
+      "company": "Bravaforge",
+      "url": null,
+      "score": 82.0,
+      "rank": 7,
+      "reason": "미국 내 풀타임 Senior ML Engineer 직무로, 사용자의 5년 경력과 잘 맞고 에이전트형 LLM 및 프로덕션 시스템 구축이 핵심 업무라 기술 선호도도 높습니다. 연봉 $150k–$200k는 최소 기준을 넉넉히 충족합니다. 다만 주 3일 뉴욕 사무실 출근이 필수라 완전 원격 선호와는 차이가 있어 점수를 낮췄습니다."
+    },
+    {
+      "post_id": "syn_063",
+      "job_id": "syn_063:0",
+      "role": "LLM Engineer",
+      "company": "Velobeam",
+      "url": null,
+      "score": 82.0,
+      "rank": 8,
+      "reason": "미국 내 풀타임 LLM 엔지니어 직무로, 5년 경력과 잘 맞고 연봉($180k–$240k)도 최소 기준을 충분히 넘습니다. 대규모 문서 기반 RAG 파이프라인 구축, 검색·재랭킹·답변 근거화가 주된 업무라 선호하는 프로덕션 LLM 시스템 개발과도 높은 관련성이 있습니다. 다만 주 5일 샌프란시스코 사무실 출근이 필요해 완전 원격 선호와는 맞지 않습니다."
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "role": "AI Engineer, Agents",
+      "company": "Vantaloop",
+      "url": null,
+      "score": 82.0,
+      "rank": 9,
+      "reason": "정규직 AI 엔지니어 역할로, 미국 거주 지원이 가능하고 사용자의 5년 경력에도 잘 맞습니다. 프로덕션 LLM 에이전트의 신뢰성 개선이 핵심 업무라 선호하는 에이전트 구축 경험과 특히 잘 부합합니다. 다만 연봉 범위가 $100k–$125k로 희망 최저액 $120k를 보장하지 않고, 미주 원격이라고만 명시되어 완전 원격 여부도 불확실합니다."
+    },
+    {
+      "post_id": "syn_009",
+      "job_id": "syn_009:0",
+      "role": "ML Engineer",
+      "company": "Wrengrid",
+      "url": null,
+      "score": 78.0,
+      "rank": 10,
+      "reason": "미국 내 원격 정규직 ML 엔지니어 직무이며, 5년 경력은 요구 경력(4년 이상)에 부합하고 연봉도 선호 하한인 $120,000을 넘습니다. 생산 환경에 배포하는 업무도 포함됩니다. 다만 핵심 분야가 컴퓨터 비전 기반 결함 탐지이며, 선호하는 LLM 시스템(에이전트·RAG·추론·평가) 개발은 공고에 나타나지 않아 이상적인 직무와는 차이가 있습니다."
+    }
+  ]
+}

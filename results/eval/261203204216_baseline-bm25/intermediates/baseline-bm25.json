@@ -1,0 +1,306 @@
+{
+  "baseline_bm25": [
+    {
+      "post_id": "49528405",
+      "job_id": "49528405",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 60.31988689001664,
+      "rank": 1,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49598799",
+      "job_id": "49598799",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 48.73837109289792,
+      "rank": 2,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49609343",
+      "job_id": "49609343",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 46.481322460050684,
+      "rank": 3,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 43.47061753396087,
+      "rank": 4,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49546647",
+      "job_id": "49546647",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 43.3371205236046,
+      "rank": 5,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 41.25104202437138,
+      "rank": 6,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "50004401",
+      "job_id": "50004401",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 40.366310243958274,
+      "rank": 7,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 39.93216974620774,
+      "rank": 8,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49543040",
+      "job_id": "49543040",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 39.11843945136063,
+      "rank": 9,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49935210",
+      "job_id": "49935210",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 38.39316453476886,
+      "rank": 10,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49523558",
+      "job_id": "49523558",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 38.35156171035072,
+      "rank": 11,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49926511",
+      "job_id": "49926511",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 37.97414410875234,
+      "rank": 12,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49550509",
+      "job_id": "49550509",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 37.35159125633159,
+      "rank": 13,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49926811",
+      "job_id": "49926811",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 35.857377254507135,
+      "rank": 14,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49540773",
+      "job_id": "49540773",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 34.81216003853536,
+      "rank": 15,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49525399",
+      "job_id": "49525399",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 34.437344613762974,
+      "rank": 16,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49923010",
+      "job_id": "49923010",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 33.573187755085414,
+      "rank": 17,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49524406",
+      "job_id": "49524406",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 33.57012039421822,
+      "rank": 18,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49931740",
+      "job_id": "49931740",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 33.151287615957436,
+      "rank": 19,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49527646",
+      "job_id": "49527646",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 32.902967366850675,
+      "rank": 20,
+      "reason": "BM25 관련도 점수"
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "49528405",
+      "job_id": "49528405",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 60.31988689001664,
+      "rank": 1,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49598799",
+      "job_id": "49598799",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 48.73837109289792,
+      "rank": 2,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49609343",
+      "job_id": "49609343",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 46.481322460050684,
+      "rank": 3,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 43.47061753396087,
+      "rank": 4,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49546647",
+      "job_id": "49546647",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 43.3371205236046,
+      "rank": 5,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 41.25104202437138,
+      "rank": 6,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "50004401",
+      "job_id": "50004401",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 40.366310243958274,
+      "rank": 7,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 39.93216974620774,
+      "rank": 8,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49543040",
+      "job_id": "49543040",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 39.11843945136063,
+      "rank": 9,
+      "reason": "BM25 관련도 점수"
+    },
+    {
+      "post_id": "49935210",
+      "job_id": "49935210",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 38.39316453476886,
+      "rank": 10,
+      "reason": "BM25 관련도 점수"
+    }
+  ]
+}

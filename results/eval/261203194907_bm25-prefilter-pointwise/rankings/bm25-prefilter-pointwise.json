@@ -1,0 +1,102 @@
+[
+  {
+    "post_id": "49928334",
+    "job_id": "49928334:0",
+    "role": "Applied AI Engineer",
+    "company": "Kaavio",
+    "url": null,
+    "score": 95.0,
+    "rank": 1,
+    "reason": "미국 거주 지원 가능, 정규직 Applied AI Engineer로 선호하는 AI 엔지니어링 직무에 직접 부합합니다. 공고의 핵심 업무인 에이전트, 대규모 카탈로그 RAG, 구조화 데이터 추출, 프로덕션 AI 평가가 선호하는 프로덕션 LLM 시스템 구축과 잘 맞고, 원격 근무와 연봉 $180k–$220k도 조건을 충족합니다. 다만 경력 요건이 명시되지 않아 5년 경력 수준에 맞는지는 확인이 필요합니다."
+  },
+  {
+    "post_id": "49528837",
+    "job_id": "49528837:0",
+    "role": "Founding Full Stack / Applied AI Engineer",
+    "company": "Cora AI",
+    "url": null,
+    "score": 94.0,
+    "rank": 2,
+    "reason": "미국 거주자를 대상으로 하는 정규직 완전 원격 Applied AI 엔지니어 역할이며, 연봉 $190k–$250k로 희망 최저액을 크게 웃돕니다. 프로덕션 LLM 시스템(에이전트·RAG·평가) 구축과 고객-facing 기능의 처음부터 출시까지의 소유권이 핵심 요구사항이라 선호와 잘 맞습니다. 5년 경력에 맞는 구체적인 연차 기준은 없고, 높은 자율성을 요구하는 founding 역할이므로 실제 책임 범위와 경력 수준의 적합성에는 약간의 불확실성이 있습니다."
+  },
+  {
+    "post_id": "49555567",
+    "job_id": "49555567:0",
+    "role": "Senior Inference Engineer",
+    "company": "vCluster Labs",
+    "url": null,
+    "score": 88.0,
+    "rank": 3,
+    "reason": "선호도와의 전반적 일치도가 높습니다. 미국 지원 가능, 정규직, 완전 원격이며, 프로덕션 LLM 추론 시스템을 구축하는 역할이라 선호한 AI/ML 엔지니어링과 특히 잘 맞습니다. 회사 공고의 연봉 범위($140k~$220k USD)는 희망 최저액인 $120k를 넘지만, 이 직무에 적용되는 구체적 연봉은 명시되지 않았습니다. ‘Senior’ 직급은 5년 경력과 맞을 가능성이 있으나, vLLM·SGLang·TensorRT-LLM 실무 및 추론 최적화 경험이 프로필에 제시되지 않아 완전한 기술 적합성은 확인할 수 없습니다."
+  },
+  {
+    "post_id": "49929798",
+    "job_id": "49929798:0",
+    "role": "Founding Engineer",
+    "company": "Tahoma AI",
+    "url": null,
+    "score": 86.0,
+    "rank": 4,
+    "reason": "미국 거주자 대상 정규직이며 원격 근무가 가능하고, 프로덕션에서 운영 중인 LLM 에이전트와 결정론적 오케스트레이션을 구축하는 업무라 선호하는 AI 엔지니어링 분야와 잘 맞습니다. 다만 5년 경력에 적합한지 명시되어 있지 않고, 연봉 정보도 없어 최소 $120,000 조건 충족 여부를 확인할 수 없습니다. 오스틴·시애틀 현장 근무는 선택 사항입니다."
+  },
+  {
+    "post_id": "49524943",
+    "job_id": "49524943:0",
+    "role": "AI Engineer",
+    "company": "GovStar",
+    "url": null,
+    "score": 82.0,
+    "rank": 5,
+    "reason": "AI Engineer 직무이며 Python, LLM, RAG, 벡터 검색, 오케스트레이션, 평가 및 가드레일 등 선호하는 프로덕션 LLM 업무와 직접 맞습니다. 미국 내 원격 근무도 가능해 지역 조건에 부합하지만, 근무지가 동부·중부 시간대로 제한됩니다. 정규직 여부와 연봉은 명시되지 않아 각각 선호 조건 충족 여부를 확인해야 하며, 미국 시민권 및 보안 인가 취득 가능 여부도 사용자 프로필에서 확인되지 않습니다."
+  },
+  {
+    "post_id": "49523985",
+    "job_id": "49523985:0",
+    "role": "Senior AI Engineer",
+    "company": "Starbridge",
+    "url": null,
+    "score": 78.0,
+    "rank": 6,
+    "reason": "풀타임 Senior AI Engineer로, 사용자의 AI/ML 직무 선호와 잘 맞습니다. OpenAI·Anthropic·Gemini 기반 LLM 기능을 구축·평가·배포하고, 문서 분석·대화형 기능, ML 시스템 설계, 실험, 프로덕션 신뢰성을 다루므로 핵심 업무 적합도도 높습니다. 경력 연수는 명시되지 않았지만 시니어급 공고라 5년 경력과 맞을 가능성이 있습니다. NYC 또는 원격 지원이 가능하다고 되어 있어 미국 거주자 지원에는 열려 있으나, 원격 근무가 완전 원격인지와 연봉이 연 $120,000 이상인지는 확인되지 않았습니다."
+  },
+  {
+    "post_id": "49541388",
+    "job_id": "49541388:0",
+    "role": "Senior Software Engineer I (Agentic Engineering)",
+    "company": "Coder",
+    "url": null,
+    "score": 74.0,
+    "rank": 7,
+    "reason": "Strong match: this is a full-time, US-open, fully remote engineering role focused on agentic engineering, which aligns with your AI/LLM engineering interests and preference for building agent systems. Senior Software Engineer I could suit your five years of experience, though the posting doesn’t specify experience expectations or confirm hands-on production LLM work. Salary is also unstated, so the $120,000 minimum cannot be verified."
+  },
+  {
+    "post_id": "50063001",
+    "job_id": "50063001:0",
+    "role": "AI Application Engineer",
+    "company": "Typify.dev",
+    "url": null,
+    "score": 72.0,
+    "rank": 8,
+    "reason": "AI Application Engineer는 사용자의 ML/AI 직무 선호와 잘 맞고, RAG·에이전트·프롬프트 및 컨텍스트 엔지니어링·툴 오케스트레이션 등 프로덕션 LLM 시스템 구축이 핵심 업무입니다. 미드~시니어 수준도 5년 경력과 대체로 부합하며 원격 근무가 가능하다고 안내되어 있습니다. 다만 원격 근무가 미국 거주자에게 허용되는지와 정규직 여부는 명시되지 않았고, 연봉 범위가 $80K~$120K 협의라 최소 $120K를 보장하지 않습니다."
+  },
+  {
+    "post_id": "49923454",
+    "job_id": "49923454:0",
+    "role": "GenAI Tooling & DevEx",
+    "company": "Shield AI",
+    "url": null,
+    "score": 70.0,
+    "rank": 9,
+    "reason": "정규직이며 AI 엔지니어링 직무로, AI 에이전트와 GenAI 도구를 구축한다는 점이 선호하는 LLM·에이전트 중심 업무와 잘 맞습니다. 미국 내 워싱턴 DC 온사이트 근무이므로 미국 지원 가능성은 부합하지만, 완전 원격 선호와는 차이가 있습니다. 공고에 경력 요건과 급여가 명시되지 않아 5년 경력 수준 및 연봉 12만 달러 이상 여부는 확인할 수 없습니다."
+  },
+  {
+    "post_id": "49524520",
+    "job_id": "49524520:0",
+    "role": "AI/ML Engineer",
+    "company": "Sumble",
+    "url": null,
+    "score": 68.0,
+    "rank": 10,
+    "reason": "AI/ML Engineer 직무이며 미국 원격 정규직이라 핵심 직무·근무 조건에 잘 맞습니다. 다만 공고에 요구 경력이나 급여가 없어 5년 경력 적합성과 연봉 $120,000 이상 여부를 확인할 수 없습니다. 웹 데이터 기반 지식 그래프 구축은 관련성이 있지만, 에이전트·RAG·LLM 추론 및 평가 등 선호하는 프로덕션 LLM 시스템을 주로 다루는지는 명시되지 않았습니다."
+  }
+]

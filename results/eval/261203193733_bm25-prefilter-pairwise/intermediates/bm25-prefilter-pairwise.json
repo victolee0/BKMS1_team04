@@ -1,0 +1,2287 @@
+{
+  "bm25_prefilter": [
+    "49528405",
+    "49598799",
+    "49609343",
+    "49528837",
+    "49546647",
+    "49935587",
+    "50004401",
+    "49523985",
+    "49543040",
+    "49935210",
+    "49523558",
+    "49926511",
+    "49550509",
+    "49926811",
+    "49540773",
+    "49525399",
+    "49923010",
+    "49524406",
+    "49931740",
+    "49527646",
+    "49522949",
+    "49523956",
+    "49524943",
+    "49555567",
+    "49532898",
+    "49524520",
+    "49962303",
+    "49923454",
+    "49946276",
+    "49527113",
+    "49922899",
+    "49530057",
+    "49537584",
+    "49524502",
+    "50063001",
+    "49965012",
+    "50003866",
+    "49541388",
+    "49541233",
+    "49928334",
+    "49966852",
+    "49928396",
+    "49528364",
+    "49595476",
+    "49929798",
+    "49523797",
+    "49922769",
+    "49933038",
+    "49531439",
+    "49661611"
+  ],
+  "sem_job_filter_decisions": {
+    "required_conditions": "I'm a US-based AI engineer with five years of experience, and I'm only interested in full-time ML/AI engineering roles, such as ML engineer, AI engineer, LLM engineer, applied scientist, or research engineer. The role must be open to candidates in the US and suit someone at my experience level. Ideally, I'd mainly work on building production LLM systems such as agents, RAG, or LLM inference and evaluation, the job would be fully remote, and the salary would be at least $120,000 a year. Please rank the matching postings from best to worst fit.",
+    "decisions": [
+      {
+        "post_id": "49528405",
+        "job_id": "49528405:0",
+        "company": "Snowflake",
+        "role": "Senior Forward Deployed Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 내 AI 엔지니어링 직무이며 프로덕션 AI 구축이 중심이라 필수 직무 조건에 부합합니다. 5년 경력의 적합성 및 정규직 여부는 공고에 명시되지 않았습니다. 온사이트 근무는 원격 선호와 다르지만 필수조건은 아니며, 급여도 미기재입니다."
+      },
+      {
+        "post_id": "49528405",
+        "job_id": "49528405:1",
+        "company": "Snowflake",
+        "role": "Forward Deployed Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무는 AI 엔지니어링에 해당하지만 근무지가 Warsaw, Poland로만 기재되어 있고 온사이트 근무를 요구합니다. 미국에서 근무 가능한 역할이어야 한다는 필수조건과 맞지 않습니다. 경력 연수와 급여는 미기재입니다."
+      },
+      {
+        "post_id": "49528405",
+        "job_id": "49528405:2",
+        "company": "Snowflake",
+        "role": "Staff Product Manager",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Product Manager 직무로, ML/AI 엔지니어링 직무만 원한다는 필수조건에 해당하지 않습니다. 근무지도 London, UK로 기재되어 있습니다. 세부 기술 요건과 경력 연수는 미기재입니다."
+      },
+      {
+        "post_id": "49598799",
+        "job_id": "49598799:0",
+        "company": null,
+        "role": "Software Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 거주자 대상이며 풀타임, 완전 원격이고 요구 경력 5년 이상으로 조건에 부합합니다. 다만 ML/AI 엔지니어링 역할인지 공고에서 확인되지 않습니다. 연봉은 $90,000–$110,000으로 희망 기준인 $120,000보다 낮지만, 이는 선호사항이므로 탈락 사유로 보지 않았습니다."
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:0",
+        "company": "Langfuse (part of ClickHouse)",
+        "role": "Product Manager",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post says Product roles are US-fully remote, but Product Manager is not one of the required ML/AI engineering role types."
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:1",
+        "company": "Langfuse (part of ClickHouse)",
+        "role": "Product Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post locates Engineering roles in Berlin or the EU, which does not meet the requirement that the role be open to a US-based candidate."
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:2",
+        "company": "Langfuse (part of ClickHouse)",
+        "role": "Backend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post locates Engineering roles in Berlin or the EU, which does not meet the requirement that the role be open to a US-based candidate."
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:3",
+        "company": "Langfuse (part of ClickHouse)",
+        "role": "Product Marketing Manager",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post says Marketing roles are US-fully remote, but Product Marketing Manager is not one of the required ML/AI engineering role types."
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:4",
+        "company": "Langfuse (part of ClickHouse)",
+        "role": "Developer Relations Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post locates Engineering roles in Berlin or the EU, which does not meet the requirement that the role be open to a US-based candidate."
+      },
+      {
+        "post_id": "49528837",
+        "job_id": "49528837:0",
+        "company": "Cora AI",
+        "role": "Founding Full Stack / Applied AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "The role is full-time, US-based, and focused on applied AI; it asks for production LLM experience and pays $190,000–$250,000, above the $120,000 minimum. Five years of experience is not specified as a requirement, and the posting does not confirm whether the work would mainly focus on production LLM systems."
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:0",
+        "company": "Prophet Town LLC",
+        "role": "Back-end Software Engineer — Tier 3",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time, US-based, and the stated experience and compensation ranges fit. However, the advertised role is back-end software engineering, not explicitly an ML/AI engineering role; AI-focused project work is mentioned but not defined as a separate role."
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:1",
+        "company": "Prophet Town LLC",
+        "role": "Front-end Software Engineer — Tier 3",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time, US-based, and the stated experience and compensation ranges fit. However, the advertised role is front-end software engineering, not explicitly an ML/AI engineering role; AI-focused project work is mentioned but not defined as a separate role."
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:2",
+        "company": "Prophet Town LLC",
+        "role": "Full-Stack Software Engineer — Tier 3",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time, US-based, and the stated experience and compensation ranges fit. However, the advertised role is full-stack software engineering, not explicitly an ML/AI engineering role; AI-focused project work is mentioned but not defined as a separate role."
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:3",
+        "company": "Prophet Town LLC",
+        "role": "Back-end Software Engineer — Tier 4",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting specifies 11–20 years of experience, beyond the user's five years, and advertises back-end software engineering rather than an ML/AI engineering role."
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:4",
+        "company": "Prophet Town LLC",
+        "role": "Front-end Software Engineer — Tier 4",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting specifies 11–20 years of experience, beyond the user's five years, and advertises front-end software engineering rather than an ML/AI engineering role."
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:5",
+        "company": "Prophet Town LLC",
+        "role": "Full-Stack Software Engineer — Tier 4",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting specifies 11–20 years of experience, beyond the user's five years, and advertises full-stack software engineering rather than an ML/AI engineering role."
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:0",
+        "company": "Wipro",
+        "role": "AI",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Best match: an AI role is explicitly listed, and the stated hiring regions include the US. Full-time status, fit for five years of experience, exact duties, remote availability, and salary are unconfirmed."
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:1",
+        "company": "Wipro",
+        "role": "Software",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "The post lists Software roles and includes the US, but does not say whether any are ML/AI engineering roles. Full-time status, experience fit, remote availability, and salary are unconfirmed."
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:2",
+        "company": "Wipro",
+        "role": "FDE",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "FDE roles are listed and the stated hiring regions include the US, but the post does not clarify whether these are ML/AI engineering roles. Full-time status, experience fit, remote availability, and salary are unconfirmed."
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:3",
+        "company": "Wipro",
+        "role": "Cloud",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Cloud roles are listed and the stated hiring regions include the US, but the post does not clarify whether any involve ML/AI engineering. Full-time status, experience fit, remote availability, and salary are unconfirmed."
+      },
+      {
+        "post_id": "50004401",
+        "job_id": "50004401:0",
+        "company": "Ojin",
+        "role": "Lead Platform Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is a platform engineering role, not an ML/AI engineering role. The posting limits remote candidates to CET ±2 hours and says applications outside its criteria will not be progressed; a US-based candidate is outside that stated location range."
+      },
+      {
+        "post_id": "49523985",
+        "job_id": "49523985:0",
+        "company": "Starbridge",
+        "role": "Senior AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "풀타임 AI 엔지니어 직무이며, LLM 기능을 만들고 평가·배포하는 업무가 필수조건에 부합합니다. 미국 지원 가능 여부는 NYC 또는 원격 근무 가능으로 확인되지만 원격 근무의 지역 범위는 명시되지 않았습니다. 5년 경력과의 구체적인 부합 여부 및 급여는 확인 불가하며, 연봉 $120,000 이상인지는 공고에 없습니다."
+      },
+      {
+        "post_id": "49523985",
+        "job_id": "49523985:1",
+        "company": "Starbridge",
+        "role": "Senior Product Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고상 사용자 대상 프론트엔드 제품 개발 직무이며, 사용자의 필수조건인 풀타임 ML/AI 엔지니어링 직무에 해당하지 않습니다."
+      },
+      {
+        "post_id": "49543040",
+        "job_id": "49543040:0",
+        "company": "Tecuity",
+        "role": "Senior Software Engineer I",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is a general .NET software engineering position, not an ML/AI engineering role, which is a required condition. It also asks for 6+ years in C#/.NET and SQL Server; the profile states five years overall, so meeting that specific experience requirement is unconfirmed."
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:0",
+        "company": "ML6",
+        "role": "Senior AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time AI engineering role matches the required role type. However, the listed locations are in the EU and the role is on-site/hybrid, so the posting does not offer a US-based option. Salary and exact experience requirements are not stated."
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:1",
+        "company": "ML6",
+        "role": "Senior Software Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting lists EU locations and on-site/hybrid work, with no US-based option. Also, the title does not establish that this is an ML/AI engineering role. Salary and exact experience requirements are not stated."
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:2",
+        "company": "ML6",
+        "role": "Medior AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time AI engineering role matches the required role type, and the posting does not specify years that would rule out five years of experience. However, the listed locations are in the EU and the role is on-site/hybrid, so the posting does not offer a US-based option. Salary is not stated."
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:3",
+        "company": "ML6",
+        "role": "Squad Lead GenAI",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "GenAI is relevant to the required ML/AI role area, but the listed locations are in the EU and the role is on-site/hybrid, with no US-based option stated. Specific experience requirements and salary are not stated."
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:0",
+        "company": "Stpkr Technologies",
+        "role": "Systems Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is an OS-layer systems role, not a full-time ML/AI engineering role. The post requires in-office work in Noida and says applicants must be able to relocate/work from the office, so it does not fit a US-based candidate seeking a role open to US candidates."
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:1",
+        "company": "Stpkr Technologies",
+        "role": "Hardware Engineer - Bring-up/Debug/Integration",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is a hardware engineering role, not a full-time ML/AI engineering role. The post requires in-office work in Noida and says applicants must be able to relocate/work from the office, so it does not fit a US-based candidate seeking a role open to US candidates."
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:2",
+        "company": "Stpkr Technologies",
+        "role": "Hardware Engineer - Power/RF/Wireless",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is a hardware engineering role, not a full-time ML/AI engineering role. The post requires in-office work in Noida and says applicants must be able to relocate/work from the office, so it does not fit a US-based candidate seeking a role open to US candidates."
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:3",
+        "company": "Stpkr Technologies",
+        "role": "Founder's Office",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is a founder’s-office management and administration role, not a full-time ML/AI engineering role. The post requires in-office work in Noida and says applicants must be able to relocate/work from the office, so it does not fit a US-based candidate seeking a role open to US candidates."
+      },
+      {
+        "post_id": "49926511",
+        "job_id": "49926511:0",
+        "company": "Mozilla / Thunderbird",
+        "role": "Staff Product Engineer, Enterprise AI",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Full-time, remote in the US, and the listed US salary ($185K–$220K) meets the stated conditions. The role involves hands-on AI product engineering, but it requires 10+ years of experience at Staff scope; the user's five years do not meet this explicit requirement."
+      },
+      {
+        "post_id": "49550509",
+        "job_id": "49550509:0",
+        "company": null,
+        "role": "Senior Software Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting describes a general Senior Software Engineer role and lists AI/ML as one of several alternative skill areas; it does not identify the position as an ML/AI engineering role, which is a required condition. US-based candidates are preferred and the 5+ year requirement matches. Full-time status is not specified."
+      },
+      {
+        "post_id": "49926811",
+        "job_id": "49926811:0",
+        "company": "KSC Trading",
+        "role": "Senior Backend Software Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is full-time and remote, but the role is Senior Backend Software Engineer, not an ML/AI engineering role, which is a required condition. US candidate eligibility is not specified."
+      },
+      {
+        "post_id": "49540773",
+        "job_id": "49540773:0",
+        "company": "Klassif.ai",
+        "role": "ML/AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 Leuven 하이브리드 근무(주 3일 원격)이며 EU 시민 또는 벨기에 취업 허가 보유자만 지원 가능하다고 명시합니다. 미국 거주자도 지원 가능한 역할이라는 필수 조건과 맞지 않습니다. 정규직 여부와 연봉은 공고에서 확인되지 않습니다."
+      },
+      {
+        "post_id": "49525399",
+        "job_id": "49525399:0",
+        "company": "Factory",
+        "role": "Security Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "명시된 직무는 Security Engineer이며, 필수조건인 ML/AI 엔지니어링 직무가 아닙니다. 정규직이며 샌프란시스코 현장 근무로 안내됐지만, 경력 요건은 확인되지 않습니다."
+      },
+      {
+        "post_id": "49923010",
+        "job_id": "49923010:0",
+        "company": "River",
+        "role": "Staff Software Engineer (Elixir)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "풀타임이며 미국 원격 근무가 가능하지만, 공고의 직무는 Elixir 기반 Staff Software Engineer입니다. ML/AI 엔지니어 직무가 아니므로 필수 직무 조건에 맞지 않습니다. 경력 요건은 공고에 명시되지 않았습니다."
+      },
+      {
+        "post_id": "49524406",
+        "job_id": "49524406:0",
+        "company": "Enrollment123",
+        "role": "Staff Platform Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is for a full-time Staff Platform Engineer focused on platform infrastructure and operations, not an ML/AI engineering role as required. The role is remote in the US; it also requires candidates to work without visa sponsorship, which cannot be confirmed from the profile."
+      },
+      {
+        "post_id": "49931740",
+        "job_id": "49931740:0",
+        "company": "Lokker.com",
+        "role": "Data Scientist, Classification and Scoring",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "전일제이고 생산 환경의 ML 모델 개발을 포함하지만, 공고 직무는 Data Scientist이며 사용자의 필수조건인 ML/AI 엔지니어링 직무로 명시되어 있지 않습니다. 미국 지원 가능 여부는 UTC−8~UTC+2 시간대 제한에 따라 달라지며, 급여는 확인되지 않습니다. 5년 경력은 요구 범위(2~4년)와 다르지만 상한 초과가 명시적 탈락 조건은 아닙니다."
+      },
+      {
+        "post_id": "49527646",
+        "job_id": "49527646:0",
+        "company": "Paramark",
+        "role": "Software Engineer (L4), full-stack",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 full-time이며 미국 원격 근무와 연봉 $199K–$249K를 제시하지만, 직무는 ML/AI 엔지니어링이 아닌 full-stack Software Engineer이고 통계·실험 경험은 우대 사항입니다. 또한 8년 이상을 요구해 사용자의 5년 경력과 명시적으로 맞지 않습니다."
+      },
+      {
+        "post_id": "49522949",
+        "job_id": "49522949:0",
+        "company": "Origamics",
+        "role": "Founding Researcher",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "AI/ML research role involving models and production hardware, which is not explicitly outside the stated role types. The post does not specify full-time status or confirm US-candidate eligibility; remote scope and salary are also unconfirmed. Building production LLM systems is not stated, but that is a preference, not a required condition."
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:0",
+        "company": "Spade",
+        "role": "Senior Platform Security Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고상 플랫폼 보안 엔지니어 직무로, 필수조건인 ML/AI 엔지니어링 직무와 다릅니다. 정규직 여부와 이 직무의 원격 가능 여부는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:1",
+        "company": "Spade",
+        "role": "Backend Engineer (Mid Level)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고상 백엔드 엔지니어 직무로, ML/AI 엔지니어링 직무라는 근거가 없습니다. 정규직 여부와 이 직무의 원격 가능 여부는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:2",
+        "company": "Spade",
+        "role": "Data Scientist - AI/ML (Mid & Sr Levels)",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "AI/ML 데이터 사이언스 직무이며, 공고는 mid·senior 레벨을 제시합니다. 다만 실제 업무가 ML/AI 엔지니어링에 해당하는지, 정규직인지, 5년 경력에 적합한지 및 직무별 원격·급여 조건은 확인되지 않았습니다. 게시물의 급여 범위는 $170–240K + 지분이나 직무별 적용 여부는 불명확합니다."
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:3",
+        "company": "Spade",
+        "role": "Product Performance Analyst",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고상 제품 성과 분석 직무로, 필수조건인 ML/AI 엔지니어링 직무와 다릅니다. 정규직 여부와 이 직무의 원격 가능 여부는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:4",
+        "company": "Spade",
+        "role": "Account Executive - Enterprise",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고상 엔터프라이즈 영업 직무로, 필수조건인 ML/AI 엔지니어링 직무와 다릅니다. 정규직 여부와 이 직무의 원격 가능 여부는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:5",
+        "company": "Spade",
+        "role": "Account Manager - Enterprise",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고상 엔터프라이즈 계정 관리 직무로, 필수조건인 ML/AI 엔지니어링 직무와 다릅니다. 정규직 여부와 이 직무의 원격 가능 여부는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:0",
+        "company": "GovStar",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "AI/ML 엔지니어링 직무로 사용자의 필수 직무 조건에 부합합니다. 미국 원격이며 경력 연수는 명시되지 않았습니다. 다만 정규직 여부, 연봉 $120,000 이상 여부, 시민권, 동부/중부 시간대 거주 및 보안 인가 취득 가능 여부는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:1",
+        "company": "GovStar",
+        "role": "Full Stack AI Developer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "AI 애플리케이션 개발을 포함하는 직무로 사용자의 AI 엔지니어링 관심 범위에 부합할 수 있습니다. 다만 공고는 ML/LLM 시스템 구축을 구체적으로 명시하지 않았습니다. 정규직 여부, 연봉, 시민권, 동부/중부 시간대 거주 및 보안 인가 취득 가능 여부도 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:2",
+        "company": "GovStar",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "주요 업무가 프런트엔드 인터페이스 개발이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무와 다릅니다."
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:3",
+        "company": "GovStar",
+        "role": "SRE Platform Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "주요 업무가 SRE·플랫폼 신뢰성 및 DevSecOps이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무와 다릅니다."
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:4",
+        "company": "GovStar",
+        "role": "Cloud Automation Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "주요 업무가 클라우드·인프라 자동화이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무와 다릅니다."
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:0",
+        "company": "vCluster Labs",
+        "role": "Senior/Staff Backend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "이 직무는 Kubernetes 플랫폼 백엔드 개발이며, 사용자가 필수로 찾는 ML/AI 엔지니어링 직무가 아닙니다."
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:1",
+        "company": "vCluster Labs",
+        "role": "Senior Inference Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "프로덕션 LLM 추론 엔지니어링 직무이며 미국 지원 가능, 정규직, 완전 원격입니다. 연봉은 공고 상단 기준 미국 달러 $140k–$220k로 최소 조건을 충족합니다. 5년 경력과 요구 경력 연수의 정확한 부합 여부는 공고에 명시되지 않았습니다."
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:2",
+        "company": "vCluster Labs",
+        "role": "Senior Application Security Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무가 애플리케이션 보안 엔지니어링이며, 사용자가 필수로 찾는 ML/AI 엔지니어링 직무가 아닙니다."
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:3",
+        "company": "vCluster Labs",
+        "role": "vNode Engineering Tech Lead",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무가 격리 컨테이너 런타임 및 Kubernetes 노드 기술 리드 역할이며, 사용자가 필수로 찾는 ML/AI 엔지니어링 직무가 아닙니다."
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:0",
+        "company": "NetBird",
+        "role": "Engineering Manager",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is an engineering management role, not a full-time ML/AI engineering role. Remote eligibility for US-based candidates is unconfirmed."
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:1",
+        "company": "NetBird",
+        "role": "Senior/Staff Backend Engineer (Golang)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is a backend engineering role focused on networking and access control, not a full-time ML/AI engineering role. Remote eligibility for US-based candidates is unconfirmed."
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:2",
+        "company": "NetBird",
+        "role": "Network / Client Engineer (Golang)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is a networking and client engineering role, not a full-time ML/AI engineering role. Remote eligibility for US-based candidates is unconfirmed."
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:3",
+        "company": "NetBird",
+        "role": "Solutions Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "This is a customer-facing solutions role, not a full-time ML/AI engineering role. Remote eligibility for US-based candidates is unconfirmed."
+      },
+      {
+        "post_id": "49524520",
+        "job_id": "49524520:0",
+        "company": "Sumble",
+        "role": "AI/ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "직무가 AI/ML 엔지니어이고 공고에 Remote (US), Full-time으로 명시되어 필수 조건에 부합합니다. 경력 요건은 확인되지 않아 5년 경력 수준에 맞는지는 미확인입니다. 프로덕션 LLM 시스템 중심의 업무인지와 급여도 공고에서 확인되지 않습니다."
+      },
+      {
+        "post_id": "49524520",
+        "job_id": "49524520:1",
+        "company": "Sumble",
+        "role": "Full Stack Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고에 Full Stack Engineer로 명시되어 있으며, 필수 조건인 AI/ML 엔지니어링 직무가 아닙니다."
+      },
+      {
+        "post_id": "49524520",
+        "job_id": "49524520:2",
+        "company": "Sumble",
+        "role": "Growth/Marketing",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고에 Growth/Marketing 직무로 명시되어 있으며, 필수 조건인 AI/ML 엔지니어링 직무가 아닙니다."
+      },
+      {
+        "post_id": "49962303",
+        "job_id": "49962303:0",
+        "company": "Elman (Deep Science Ventures)",
+        "role": "Co-founder & CTO",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "The posting describes a full-time, hands-on technical co-founder role building an AI platform and production LLM systems, which fits the required full-time ML/AI engineering focus. US eligibility, experience expectations, and salary are not specified; none is an explicit disqualifier."
+      },
+      {
+        "post_id": "49923454",
+        "job_id": "49923454:0",
+        "company": "Shield AI",
+        "role": "GenAI Tooling & DevEx",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "풀타임이며 AI 에이전트용 툴링을 구축하는 직무로 필수적인 AI 엔지니어링 관심사에 부합합니다. 미국 내 근무 가능성은 확인되지만, 요구 경력과 급여는 공고에 없어 미확인입니다. 온사이트 근무는 선호하는 완전 원격 조건과 다르지만 필수조건은 아닙니다."
+      },
+      {
+        "post_id": "49946276",
+        "job_id": "49946276:0",
+        "company": "Mattermost",
+        "role": "Senior Full Stack Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 풀스택 플랫폼 엔지니어 직무이며, 사용자의 필수조건인 ML/AI 엔지니어링 직무가 아닙니다. 미국 원격 및 풀타임은 명시되어 있지만, 이 직무 불일치로 제외합니다."
+      },
+      {
+        "post_id": "49946276",
+        "job_id": "49946276:1",
+        "company": "Mattermost",
+        "role": "Staff Full Stack Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 플랫폼 아키텍처와 기술 방향을 이끄는 Staff 풀스택 엔지니어 직무이며, 사용자의 필수조건인 ML/AI 엔지니어링 직무가 아닙니다. 미국 원격 및 풀타임은 명시되어 있지만, 이 직무 불일치로 제외합니다."
+      },
+      {
+        "post_id": "49527113",
+        "job_id": "49527113:0",
+        "company": "Pathos AI",
+        "role": "Senior Software/AI Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "프로덕션 LLM 시스템 구축 업무는 필수 직무 범위와 맞고, 급여는 $180K~$200K로 희망 기준을 충족합니다. 하지만 공고는 약 6~8년 이상을 요구하며 사용자는 경력 5년으로 명시된 경력 기준에 미달합니다. NYC 온사이트 주 3~4일은 원격 근무 선호와 다르지만 필수조건은 아닙니다."
+      },
+      {
+        "post_id": "49527113",
+        "job_id": "49527113:1",
+        "company": "Pathos AI",
+        "role": "DevSecOps Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "이 직무는 ML/AI 엔지니어링이 아니라 AI 인프라 보안·DevSecOps 역할이므로 사용자의 필수 직무 범위와 맞지 않습니다. 공고는 보안 엔지니어링 경력 약 6년 이상도 요구합니다."
+      },
+      {
+        "post_id": "49922899",
+        "job_id": "49922899:0",
+        "company": "Mainmatter",
+        "role": "Lead Rust Engineering Consultant",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 EU 거주를 필수로 명시해 미국 거주자는 지원 조건에 맞지 않습니다. 또한 직무는 Rust 엔지니어링 컨설팅이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무가 아닙니다."
+      },
+      {
+        "post_id": "49530057",
+        "job_id": "49530057:0",
+        "company": "DrSwarm",
+        "role": "CTO Cofounder",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 CTO 공동창업자 직무로, 사용자가 원하는 ML/AI 엔지니어 직무만의 조건에 부합하지 않습니다. AI 에이전트 구축 업무는 포함되지만 직무 자체는 CTO 공동창업자입니다. 원격 가능 여부와 연봉 액수는 확인되지 않습니다."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:0",
+        "company": "Prior Labs",
+        "role": "ML Engineer, Cloud Platform",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time ML engineering role building the backend that serves and fine-tunes models; the NYC office makes it open to US-based candidates. No experience minimum is stated. Onsite work differs from your remote preference, which is not a required condition."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:1",
+        "company": "Prior Labs",
+        "role": "Research Engineer, Foundation Model",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time foundation-model engineering role involving training and evaluation infrastructure, closely matching your ML/AI engineering interests. NYC is an available office; no experience minimum is stated. Onsite work differs from your remote preference."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:2",
+        "company": "Prior Labs",
+        "role": "Forward Deployed ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Listed as an ML engineering role, and the NYC office makes it open to US-based candidates. The post gives no specific duties or experience requirements, so fit for your production-systems focus and five years' experience is unconfirmed. Onsite work differs from your remote preference."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:3",
+        "company": "Prior Labs",
+        "role": "Applied Scientist",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Applied Scientist is a full-time ML/AI role within the hiring post, and NYC is an available office. Duties and experience requirements are not specified, so fit for your production-systems focus and experience level is unconfirmed. Onsite work differs from your remote preference."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:4",
+        "company": "Prior Labs",
+        "role": "Senior ML Infrastructure Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time ML infrastructure engineering role, with responsibility for GPU infrastructure and training performance; NYC is an available office. The post specifies seniority but no years-of-experience threshold, so fit for five years is unconfirmed. Onsite work differs from your remote preference."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:5",
+        "company": "Prior Labs",
+        "role": "Full Stack Engineer, ML Platform",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time engineering role building an ML platform product, and NYC is an available office. No experience minimum is stated. Its full-stack focus is less directly aligned with your stated production-ML interests; onsite work differs from your remote preference."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:6",
+        "company": "Prior Labs",
+        "role": "Research Scientist, Foundation Model",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time foundation-model research role; NYC is an available office. The post requires a PhD and top-venue publications or equivalent, but your profile does not say whether you meet that requirement. Onsite work differs from your remote preference."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:7",
+        "company": "Prior Labs",
+        "role": "Research Scientist, Foundational Data Science",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Listed as a research scientist role at an AI lab, and NYC is an available office. The post gives no role-specific duties or experience requirements, so fit for your background is unconfirmed. Onsite work differs from your remote preference."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:8",
+        "company": "Prior Labs",
+        "role": "PhD Research Intern",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post identifies this as an internship, which does not match your required full-time role condition."
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:9",
+        "company": "Prior Labs",
+        "role": "GTM and Operations roles",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post describes these as GTM and operations roles, not full-time ML/AI engineering roles."
+      },
+      {
+        "post_id": "49524502",
+        "job_id": "49524502:0",
+        "company": "Aeolus",
+        "role": "DevOps Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is for an onsite DevOps Engineer role focused on cloud infrastructure and deployment systems, not a full-time ML/AI engineering role as required. Salary is not stated."
+      },
+      {
+        "post_id": "50063001",
+        "job_id": "50063001:0",
+        "company": "Typify.dev",
+        "role": "AI Application Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Matches the required AI engineering role type, and the posting offers San Francisco or remote work. Your five-year experience level is not explicitly ruled out. Salary is listed as $80–120K USD (negotiable), so a $120K offer is not guaranteed; full-time status and whether remote work is fully remote are also unconfirmed. These unknowns are not explicit disqualifiers."
+      },
+      {
+        "post_id": "50063001",
+        "job_id": "50063001:1",
+        "company": "Typify.dev",
+        "role": "Product Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting describes an end-to-end Product Engineer role, not an ML/AI engineering role, which does not meet your required role type."
+      },
+      {
+        "post_id": "49965012",
+        "job_id": "49965012:0",
+        "company": "Tenki Cloud by Luxor Tech",
+        "role": "Founding Sales",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 풀사이클 영업을 맡는 Founding Sales 직무로, 필수조건인 풀타임 ML/AI 엔지니어링 직무가 아닙니다. 경력 요건은 명시되지 않았습니다."
+      },
+      {
+        "post_id": "50003866",
+        "job_id": "50003866:0",
+        "company": "ChainSecurity",
+        "role": "Blockchain Security Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting describes a blockchain security engineering role, not a required full-time ML/AI engineering role. Whether candidates based in the US are eligible and what experience level is expected are not specified; it lists full-time and hybrid/remote."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:0",
+        "company": "Coder",
+        "role": "Senior Software Engineer I (Agentic Engineering)",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time, US-based, fully remote, and agentic engineering is relevant to AI engineering. The post does not specify experience requirements, salary, or whether the work focuses on production LLM systems, so fit on those points is unconfirmed."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:1",
+        "company": "Coder",
+        "role": "Staff Software Engineer (AI Governance)",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Full-time, US-based, fully remote, and an AI-focused software engineering role. The post does not specify experience requirements, salary, or whether duties involve building production LLM systems, so fit on those points is unconfirmed."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:2",
+        "company": "Coder",
+        "role": "Senior Software Engineer II (Enterprise Experience)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is open in the US and full-time, but its stated focus is Enterprise Experience, not ML/AI engineering; the post provides no indication that it is an AI engineering role."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:3",
+        "company": "Coder",
+        "role": "Senior Customer Support Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The listed locations do not include the US, and the role is customer support rather than ML/AI engineering."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:4",
+        "company": "Coder",
+        "role": "Senior Software Engineer I (Agentic Engineering)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is relevant to AI engineering, but its listed locations do not include the US."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:5",
+        "company": "Coder",
+        "role": "Software Engineering Manager (Agentic Engineering)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The listed locations do not include the US, and the role is a management position rather than an ML/AI engineering role."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:6",
+        "company": "Coder",
+        "role": "Software Engineering Manager (Core Workspaces)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Although open in the US and full-time, this is a Core Workspaces management role, not an ML/AI engineering role."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:7",
+        "company": "Coder",
+        "role": "Staff Software Engineer (Agentic Engineering)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is relevant to AI engineering, but its listed locations do not include the US."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:8",
+        "company": "Coder",
+        "role": "Senior Product Manager (Agent Harness/Experience)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The listed locations do not include the US, and this is a product management role rather than an ML/AI engineering role."
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:9",
+        "company": "Coder",
+        "role": "Technical Project Manager",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Although open in the US and full-time, this is a project management role rather than an ML/AI engineering role."
+      },
+      {
+        "post_id": "49541233",
+        "job_id": "49541233:0",
+        "company": "VLM Run",
+        "role": "Founding Infrastructure Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "The role owns infrastructure for serving VLMs and appears relevant to production ML/AI engineering. No explicit conflict with the US-candidate or five-year-experience requirements is stated. Full-time status, US hiring eligibility, experience expectations, remote policy, and salary are not specified; Docker, Kubernetes, and GPU projects are highlighted."
+      },
+      {
+        "post_id": "49928334",
+        "job_id": "49928334:0",
+        "company": "Kaavio",
+        "role": "Applied AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 지원 가능, 정규직이며 AI 엔지니어 직무로 필수 조건에 부합합니다. 공고는 에이전트·RAG·평가를 포함한 프로덕션 AI 작업과 연봉 $180k–$220k를 명시합니다. 경력 요건은 미확인입니다."
+      },
+      {
+        "post_id": "49928334",
+        "job_id": "49928334:1",
+        "company": "Kaavio",
+        "role": "Data Engineer / Backend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능, 정규직, 연봉 $180k–$220k 및 원격 근무 조건은 부합합니다. 다만 공고상 직무는 Data Engineer / Backend Engineer이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무가 아닙니다. 경력 요건은 미확인입니다."
+      },
+      {
+        "post_id": "49966852",
+        "job_id": "49966852:0",
+        "company": "MaFi Games",
+        "role": "Senior Software Engineer / Game Developer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is software/game development, not a full-time ML/AI engineering role. The post does describe long-term full-time collaboration and fully remote work, but US eligibility is unconfirmed."
+      },
+      {
+        "post_id": "49966852",
+        "job_id": "49966852:1",
+        "company": "MaFi Games",
+        "role": "2D Game Asset Artist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post mentions hiring 2D game asset artists, which is not a full-time ML/AI engineering role. Other role details, including work arrangement and US eligibility, are not provided."
+      },
+      {
+        "post_id": "49966852",
+        "job_id": "49966852:2",
+        "company": "MaFi Games",
+        "role": "3D Game Asset Artist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The post mentions hiring 3D game asset artists, which is not a full-time ML/AI engineering role. Other role details, including work arrangement and US eligibility, are not provided."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:0",
+        "company": "Artificial Analysis",
+        "role": "Forward Deployed Engineer (FDE), Language Models",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직이며 LLM 벤치마킹 스택을 운영하고 AI 연구소와 협업하는 직무로, 사용자의 LLM 엔지니어링 관심사와 부합합니다. 샌프란시스코 근무지가 있어 미국 내 근무 선택지는 명시되어 있지만, 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:1",
+        "company": "Artificial Analysis",
+        "role": "MTS, Inference",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직이며 추론 제공자의 성능을 벤치마킹하는 AI 기술 직무로, 사용자의 LLM 추론 관심사와 부합합니다. 샌프란시스코 근무지가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:2",
+        "company": "Artificial Analysis",
+        "role": "MTS, Language Model Evaluations",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직으로 프런티어 모델 평가용 데이터셋·하네스·벤치마크를 구축하며, 사용자의 LLM 평가 관심사와 부합합니다. 샌프란시스코 근무지가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:3",
+        "company": "Artificial Analysis",
+        "role": "ML Engineering",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "ML 엔지니어링 채용이 있다고 명시되어 있어 필수 직무 분야에 해당합니다. 구체적인 업무·경력 수준·급여는 확인되지 않았고, 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:4",
+        "company": "Artificial Analysis",
+        "role": "MTS, Speech",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직 AI 기술 직무이며 TTS·STT·음성 간 변환 평가를 담당합니다. 샌프란시스코 근무지가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:5",
+        "company": "Artificial Analysis",
+        "role": "Media Generation",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미디어 생성 분야 채용은 언급되어 있지만 구체적인 직무와 요구 기술은 확인되지 않았습니다. 정규직 채용 전체에 해당하는 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다. 경력 수준과 급여도 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:6",
+        "company": "Artificial Analysis",
+        "role": "MTS, Hardware",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직 기술 직무로 GPU·TPU·맞춤형 실리콘을 벤치마킹합니다. 미국 근무지로 샌프란시스코가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:7",
+        "company": "Artificial Analysis",
+        "role": "Robotics",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "로보틱스 채용은 언급되어 있으나 구체적인 직무와 ML/AI 엔지니어링 업무 여부는 확인되지 않았습니다. 해당 여부를 판정할 명시적 불충족 근거는 없습니다. 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다. 경력 수준과 급여도 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:8",
+        "company": "Artificial Analysis",
+        "role": "Full Stack",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "풀스택 채용은 언급되어 있으나 구체적인 업무와 ML/AI 엔지니어링 직무인지 여부는 확인되지 않았습니다. 해당 여부를 판정할 명시적 불충족 근거는 없습니다. 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다. 경력 수준과 급여도 확인되지 않았습니다."
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:9",
+        "company": "Artificial Analysis",
+        "role": "Product roles",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 제품 직무를 언급하며, 사용자가 필수로 제시한 ML/AI 엔지니어링 직무와 구분됩니다. 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다."
+      },
+      {
+        "post_id": "49528364",
+        "job_id": "49528364:0",
+        "company": "Product Genius",
+        "role": "Backend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 직무를 Backend Engineer로 명시하고 생산용 백엔드 시스템 구축을 중심으로 설명해, 필수조건인 ML/AI 엔지니어링 직무에 해당한다고 보기 어렵습니다. 미국 원격 및 풀타임이고 급여는 $165k–$190k로 조건에 맞으며, 경력은 5년 이상을 요구합니다."
+      },
+      {
+        "post_id": "49595476",
+        "job_id": "49595476:0",
+        "company": "Lucia",
+        "role": "Director, Corporate Development",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무는 Corporate Development이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무가 아닙니다."
+      },
+      {
+        "post_id": "49595476",
+        "job_id": "49595476:1",
+        "company": "Lucia",
+        "role": "Product Marketing Associate",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무는 제품 마케팅이며, 사용자가 필수로 원하는 ML/AI 엔지니어링 직무가 아닙니다. 데이터 사이언스 배경은 강한 선호사항으로 기재되어 있습니다."
+      },
+      {
+        "post_id": "49595476",
+        "job_id": "49595476:2",
+        "company": "Lucia",
+        "role": "MLOps Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "ML/AI 엔지니어링 직무이며, 공고의 연봉 $140K–$200K는 최소 기준 $120K를 충족합니다. NYC/SEA 원격 옵션이 있어 미국 지원 가능성이 있지만, 정확한 지원 가능 국가 범위는 명시되지 않았습니다. 정규직 여부와 요구 경력도 확인되지 않았으므로 미확인입니다."
+      },
+      {
+        "post_id": "49929798",
+        "job_id": "49929798:0",
+        "company": "Tahoma AI",
+        "role": "Founding Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "풀타임이며 미국 내 원격 근무가 가능하고, 프로덕션 AI 에이전트와 핵심 플랫폼을 구축하는 역할이라 AI 엔지니어링 조건에 부합합니다. 요구 경력은 명시되지 않아 5년 경력과의 적합성은 확인할 수 없고, 급여 정보도 없습니다."
+      },
+      {
+        "post_id": "49523797",
+        "job_id": "49523797:0",
+        "company": "Klara Inc.",
+        "role": "Senior OpenZFS Developer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting seeks an OpenZFS developer, not a required full-time ML/AI engineering role. It specifies 4+ years and remote work, but does not clarify US candidate eligibility."
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:0",
+        "company": "Checkly",
+        "role": "Senior Product Engineer (DevTools & AI reliability)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 DevTools 및 AI reliability 분야의 Senior Product Engineer이며, ML/AI 엔지니어링 직무라고 명시하지 않습니다. 또한 제시된 UTC-3~UTC+3 원격 범위는 미국 동부 시간대와 맞지 않습니다. 경력 연수는 확인되지 않습니다."
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:1",
+        "company": "Checkly",
+        "role": "Product Manager (DevTools & AI Reliability)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Product Manager 직무로, 필수 조건인 ML/AI 엔지니어링 역할이 아닙니다. 제시된 UTC-3~UTC+3 원격 범위도 미국 동부 시간대와 맞지 않습니다. 경력 연수는 확인되지 않습니다."
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:2",
+        "company": "Checkly",
+        "role": "Senior Sales Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Sales Engineer 직무로, 필수 조건인 ML/AI 엔지니어링 역할이 아닙니다. 공고의 원격 근무 범위도 유럽 UTC+1~UTC+2로 제한되어 있어 미국 지원 대상이 아닙니다. 경력 연수는 확인되지 않습니다."
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:3",
+        "company": "Checkly",
+        "role": "Sales Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 동부 원격 근무는 가능하지만, Sales Engineer 직무는 필수 조건인 ML/AI 엔지니어링 역할이 아닙니다. 경력 연수는 확인되지 않습니다."
+      },
+      {
+        "post_id": "49933038",
+        "job_id": "49933038:0",
+        "company": "Avision GmbH",
+        "role": "Full Stack Developer (Java + Angular/React)",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The role is full-time but is a Java/Angular/React full-stack position, not an ML/AI engineering role. The posting limits remote work to Germany, so it does not meet the requirement to be open to US-based candidates. Salary is not specified."
+      },
+      {
+        "post_id": "49531439",
+        "job_id": "49531439:0",
+        "company": "FitMate",
+        "role": "Junior Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting is for a junior frontend role using React Native, Expo, Astro, and Svelte—not a full-time ML/AI engineering role. It targets someone starting out, so it does not suit the required five years of experience. US-based applicants are accepted; salary is $80,000–$120,000 plus bonus."
+      },
+      {
+        "post_id": "49661611",
+        "job_id": "49661611:0",
+        "company": "Obi9",
+        "role": "Full-Stack Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "The posting offers full-time or contract work and is open to US time zones, and its 5+ years requirement matches your experience. However, it is explicitly a Full-Stack Engineer role focused on end-to-end product development, not a full-time ML/AI engineering role. Salary is not stated."
+      }
+    ]
+  },
+  "sem_job_filter": [
+    {
+      "post_id": "49528405",
+      "job_id": "49528405:0",
+      "content": "Snowflake | Forward Deployed Engineer, Product Manager | Menlo Park, CA | Warsaw, Poland | London, UK | ONSITE\nI’m part of Snowflake’s Applied AI / Forward Deployed Engineering team, and we’re hiring for multiple roles on the team.\nWe work directly with strategic customers to design, build, deploy, and improve production AI systems on Snowflake. That includes LLM applications, RAG and agentic workflows, evaluation frameworks, guardrails, observability, and production iteration using Snowpark, Cortex, and Snowflake’s native AI capabilities.\nFor the FDE role, we’re looking for strong engineers who can build and ship customer-facing AI systems end to end, especially if you’ve worked on LLM apps and care deeply about evals and quality. For the Senior role, we’re looking for someone who can lead multi-engineer AI engagements, mentor other engineers, and still be hands-on in architecture and implementation. The roles are customer-facing and involve travel, including at least 25% onsite time with strategic customers.\nIf you like working in ambiguity, building real AI systems instead of demos, and partnering closely with customers to get things into production, these roles are a good fit.\n* Senior Forward Deployed Engineer, Menlo Park, CA: https://careers.snowflake.com/us/en/job/SNCOUSA253CD7A2E6945...\n* Forward Deployed Engineer, Warsaw, Poland: https://careers.snowflake.com/us/en/job/SNCOUS7EFCFE1247594E...\n* Staff Product Manager, London, UK:  https://careers.snowflake.com/us/en/job/SNCOUSCACA807AEC0548...",
+      "url": null,
+      "company": "Snowflake",
+      "role": "Senior Forward Deployed Engineer",
+      "location": "Menlo Park, CA",
+      "required_skills": [
+        "Build and ship customer-facing AI systems end to end",
+        "LLM applications",
+        "Evaluation and quality",
+        "Lead multi-engineer AI engagements",
+        "Mentor engineers",
+        "Hands-on architecture and implementation"
+      ],
+      "required_experience": "Years not specified; senior scope includes leading multi-engineer engagements and mentoring.",
+      "remote_policy": "Onsite; includes at least 25% onsite time with strategic customers and travel",
+      "filter_reason": "미국 내 AI 엔지니어링 직무이며 프로덕션 AI 구축이 중심이라 필수 직무 조건에 부합합니다. 5년 경력의 적합성 및 정규직 여부는 공고에 명시되지 않았습니다. 온사이트 근무는 원격 선호와 다르지만 필수조건은 아니며, 급여도 미기재입니다."
+    },
+    {
+      "post_id": "49598799",
+      "job_id": "49598799:0",
+      "content": "Software Engineer — Remote (US Only)\nExperience: 5+ years\nLocation: United States only\nWork Type: Remote\nCompensation: $90,000–$110,000/year\nEmployment: Full-time\nWe’re looking for an experienced Software Engineer with 5+ years of professional experience to join our team in a fully remote role.\nRequirements\n* 5+ years of professional software engineering experience\n* Strong problem-solving and communication skills\n* Experience developing, testing, and maintaining production software\n* Ability to work independently in a remote environment\nLocation Requirement: Applicants must currently be based in the United States.\nInterested candidates can apply at hassanonewaytech@gmail.com",
+      "url": null,
+      "company": null,
+      "role": "Software Engineer",
+      "location": "United States only",
+      "required_skills": [
+        "문제 해결 및 의사소통",
+        "프로덕션 소프트웨어 개발·테스트·유지보수",
+        "원격 환경에서 독립적으로 근무"
+      ],
+      "required_experience": "전문 소프트웨어 엔지니어링 경력 5년 이상",
+      "remote_policy": "완전 원격",
+      "filter_reason": "미국 거주자 대상이며 풀타임, 완전 원격이고 요구 경력 5년 이상으로 조건에 부합합니다. 다만 ML/AI 엔지니어링 역할인지 공고에서 확인되지 않습니다. 연봉은 $90,000–$110,000으로 희망 기준인 $120,000보다 낮지만, 이는 선호사항이므로 탈락 사유로 보지 않았습니다."
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837:0",
+      "content": "Cora AI | Founding Full Stack / Applied AI Engineer | REMOTE (US ONLY, LA/SF preferred) | Full-time | $190–250k + early equity\nWe build customer success agents and account intelligence that do the actual manual work — so CS teams can focus on the relationship-driven work that drives growth.\nWhat we're looking for:\n- You build with AI IDEs (Cursor, Claude Code) as a force multiplier — not occasionally, as your default\n- You've shipped something with LLMs in production (agents, RAG, evals — not just wrappers)\n- Comfortable owning a customer-facing feature from idea to production without a lot of hand-holding\n- Based in the US — SF Bay Area or LA strongly preferred.\nWhy Cora:\n- Work on cutting-edge applied AI: voice agents, knowledge graphs, multi-agent systems, evals, simulations, and more\n- Real users, real impact, high autonomy\n- Fast, fair interview loop — no BS\n- Fully covered healthcare for you and your dependents\n- 401(k) plan\n- Flexible time off\nLearn more: https://www.cora.ai/\nInterested? Email careers [at] cora.ai — these go straight to me, and I read every one.",
+      "url": null,
+      "company": "Cora AI",
+      "role": "Founding Full Stack / Applied AI Engineer",
+      "location": "United States; San Francisco Bay Area or Los Angeles preferred",
+      "required_skills": [
+        "Production LLM systems, such as agents, RAG, or evaluations",
+        "Using AI IDEs such as Cursor or Claude Code as a default workflow",
+        "Owning customer-facing features from idea to production"
+      ],
+      "required_experience": null,
+      "remote_policy": "Fully remote; candidates must be based in the US",
+      "filter_reason": "The role is full-time, US-based, and focused on applied AI; it asks for production LLM experience and pays $190,000–$250,000, above the $120,000 minimum. Five years of experience is not specified as a requirement, and the posting does not confirm whether the work would mainly focus on production LLM systems."
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:0",
+      "content": "Wipro.com | Multiple roles - Software - AI - FDE - Cloud | Global (US/CAN/EU/India) | on-site and remote\nMy company is hiring for multiple roles, and I'd like to offer internal referrals to qualified candidates from this community. I'm doing this purely because we need great talent—I don't benefit personally from referrals. If you're interested, feel free to send a brief introduction to contact info in my profile. I'll follow up with my company email to discuss the opportunity further.\nCheck out the open roles here: https://careers.wipro.com/",
+      "url": null,
+      "company": "Wipro",
+      "role": "AI",
+      "location": "Global (US, Canada, EU, India); role-specific location not stated",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site and remote options mentioned; availability for this role is unclear",
+      "filter_reason": "Best match: an AI role is explicitly listed, and the stated hiring regions include the US. Full-time status, fit for five years of experience, exact duties, remote availability, and salary are unconfirmed."
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:1",
+      "content": "Wipro.com | Multiple roles - Software - AI - FDE - Cloud | Global (US/CAN/EU/India) | on-site and remote\nMy company is hiring for multiple roles, and I'd like to offer internal referrals to qualified candidates from this community. I'm doing this purely because we need great talent—I don't benefit personally from referrals. If you're interested, feel free to send a brief introduction to contact info in my profile. I'll follow up with my company email to discuss the opportunity further.\nCheck out the open roles here: https://careers.wipro.com/",
+      "url": null,
+      "company": "Wipro",
+      "role": "Software",
+      "location": "Global (US, Canada, EU, India); role-specific location not stated",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site and remote options mentioned; availability for this role is unclear",
+      "filter_reason": "The post lists Software roles and includes the US, but does not say whether any are ML/AI engineering roles. Full-time status, experience fit, remote availability, and salary are unconfirmed."
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:2",
+      "content": "Wipro.com | Multiple roles - Software - AI - FDE - Cloud | Global (US/CAN/EU/India) | on-site and remote\nMy company is hiring for multiple roles, and I'd like to offer internal referrals to qualified candidates from this community. I'm doing this purely because we need great talent—I don't benefit personally from referrals. If you're interested, feel free to send a brief introduction to contact info in my profile. I'll follow up with my company email to discuss the opportunity further.\nCheck out the open roles here: https://careers.wipro.com/",
+      "url": null,
+      "company": "Wipro",
+      "role": "FDE",
+      "location": "Global (US, Canada, EU, India); role-specific location not stated",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site and remote options mentioned; availability for this role is unclear",
+      "filter_reason": "FDE roles are listed and the stated hiring regions include the US, but the post does not clarify whether these are ML/AI engineering roles. Full-time status, experience fit, remote availability, and salary are unconfirmed."
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:3",
+      "content": "Wipro.com | Multiple roles - Software - AI - FDE - Cloud | Global (US/CAN/EU/India) | on-site and remote\nMy company is hiring for multiple roles, and I'd like to offer internal referrals to qualified candidates from this community. I'm doing this purely because we need great talent—I don't benefit personally from referrals. If you're interested, feel free to send a brief introduction to contact info in my profile. I'll follow up with my company email to discuss the opportunity further.\nCheck out the open roles here: https://careers.wipro.com/",
+      "url": null,
+      "company": "Wipro",
+      "role": "Cloud",
+      "location": "Global (US, Canada, EU, India); role-specific location not stated",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site and remote options mentioned; availability for this role is unclear",
+      "filter_reason": "Cloud roles are listed and the stated hiring regions include the US, but the post does not clarify whether any involve ML/AI engineering. Full-time status, experience fit, remote availability, and salary are unconfirmed."
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985:0",
+      "content": "Starbridge | Senior AI Engineer and Senior Product Engineer | NYC or Remote | Full-time |\nhttps://starbridge.ai/\nStarbridge is building an AI platform that turns large-scale public and enterprise data into reliable sales insights. We are early, moving fast, and building from zero to one, so this role will have huge ownership and product impact.\nAI Engineer: Applied AI plus strong software engineering. You will build, evaluate, and deploy LLM-driven features like deep document analysis and interactive chat, working with models from OpenAI, Anthropic, and Gemini. Expect hands-on Python, ML system design, experimentation, and production reliability. Bonus for RAG depth and frameworks like LangChain, LlamaIndex, or Hugging Face.\nProduct Engineer: (React/Typescript) who would work closely with product and design to build user-facing parts of the platform. You will craft performant, stable frontends that explain technical concepts to non-technical users and help us iterate fast based on customer feedback.\nWe're looking to build our in-person team in NYC but also open to remote!\nApply: https://starbridge.ai/careers and mention HackerNews or email recruiting@starbridge.ai with your resume.",
+      "url": null,
+      "company": "Starbridge",
+      "role": "Senior AI Engineer",
+      "location": "NYC or Remote",
+      "required_skills": [
+        "Python",
+        "Applied AI",
+        "Strong software engineering",
+        "LLM feature development",
+        "ML system design",
+        "Experimentation",
+        "Production reliability"
+      ],
+      "required_experience": "Senior-level; specific years of experience not stated.",
+      "remote_policy": "Remote is open; the company is also building an in-person team in NYC.",
+      "filter_reason": "풀타임 AI 엔지니어 직무이며, LLM 기능을 만들고 평가·배포하는 업무가 필수조건에 부합합니다. 미국 지원 가능 여부는 NYC 또는 원격 근무 가능으로 확인되지만 원격 근무의 지역 범위는 명시되지 않았습니다. 5년 경력과의 구체적인 부합 여부 및 급여는 확인 불가하며, 연봉 $120,000 이상인지는 공고에 없습니다."
+    },
+    {
+      "post_id": "49522949",
+      "job_id": "49522949:0",
+      "content": "ORIGAMICS | Founding Researcher | San Francisco | ONSITE/REMOTE\nOrigamics is building AI models that reason about electronics and help turn schematics into production-ready boards.\nWe’re looking for a Founding Researcher to work directly with the founders on physics-informed models for Electronics design — physical behavior, simulation, and scientific ML. You’ll tackle open-ended research problems, push models from experiments to production and real hardware, and have the opportunity to publish novel research along the way.\nYou’ll likely be a good fit if you have strong ML/research fundamentals, enjoy 0→1 problems, and have experience with scientific ML, geometric deep learning, numerical methods, simulation, EE, or applied physics. PhD is a plus, not a requirement.\nApply: https://www.origamics.ai/join-us?ashby_jid=7acf3a2d-46a5-420...\n(Mention HN when applying.)",
+      "url": null,
+      "company": "Origamics",
+      "role": "Founding Researcher",
+      "location": "San Francisco",
+      "required_skills": [
+        "Strong ML and research fundamentals",
+        "Scientific ML",
+        "Geometric deep learning",
+        "Numerical methods",
+        "Simulation",
+        "Electrical engineering",
+        "Applied physics"
+      ],
+      "required_experience": "PhD is a plus, not a requirement; no years-of-experience requirement stated.",
+      "remote_policy": "ONSITE/REMOTE (the post does not specify the remote-work scope)",
+      "filter_reason": "AI/ML research role involving models and production hardware, which is not explicitly outside the stated role types. The post does not specify full-time status or confirm US-candidate eligibility; remote scope and salary are also unconfirmed. Building production LLM systems is not stated, but that is a preference, not a required condition."
+    },
+    {
+      "post_id": "49523956",
+      "job_id": "49523956:2",
+      "content": "Spade | Multiple Engineering, AI/ML Data Science, and Revenue Roles | ONSITE NYC or REMOTE (US/Can) | $170-240K + equity\nSpade is the data and AI platform for modern finance. We take messy transaction data and turn it into structured, verified records — with a platform, models, and tooling that help our customers use it everywhere it matters.\nWe're looking for extraordinary builders to play a foundational role in a company designed for scale:\n  - Senior Platform Security Engineer\n\n  - Backend Engineer (Mid Level)\n\n  - Data Scientist - AI/ML (Mid & Sr Levels)\n\n  - Product Performance Analyst \n\n  - Account Executive - Enterprise\n\n  - Account Manager - Enterprise\n\nWe're well-funded by top investors (YC/a16z/OAK), and known for building intentional, inclusive culture. We offer competitive compensation (salary + equity) and comprehensive benefits.\nIf interested, please apply here (https://spade.com/careers/) and mention this post.",
+      "url": null,
+      "company": "Spade",
+      "role": "Data Scientist - AI/ML (Mid & Sr Levels)",
+      "location": "NYC onsite or remote (US/Canada)",
+      "required_skills": [
+        "AI/ML"
+      ],
+      "required_experience": "Mid or senior level",
+      "remote_policy": "Onsite in NYC or remote (US/Canada); role-specific availability is not specified.",
+      "filter_reason": "AI/ML 데이터 사이언스 직무이며, 공고는 mid·senior 레벨을 제시합니다. 다만 실제 업무가 ML/AI 엔지니어링에 해당하는지, 정규직인지, 5년 경력에 적합한지 및 직무별 원격·급여 조건은 확인되지 않았습니다. 게시물의 급여 범위는 $170–240K + 지분이나 직무별 적용 여부는 불명확합니다."
+    },
+    {
+      "post_id": "49524943",
+      "job_id": "49524943:0",
+      "content": "GovStar | https://www.govstar.us | Remote (U.S. — Eastern/Central Time) | AI, Full Stack, Frontend, SRE & Cloud Automation | U.S. Citizens\nGovStar is hiring 5 engineers to help build secure, production-grade AI and advanced analytics capabilities supporting U.S. national security missions.\n• AI Engineer — AI/ML engineering; Python, LLMs, RAG, embeddings/vector retrieval, orchestration, evaluation, guardrails, Azure AI/OpenAI.\n• Full Stack AI Developer — Python + React/TypeScript; secure APIs, AI-enabled applications, enterprise data integrations, Azure, CI/CD.\n• Frontend Engineer — React + TypeScript; accessible, responsive interfaces for enterprise AI applications and secure backend/AI integrations.\n• SRE Platform Engineer — Azure, Terraform, observability, CI/CD, containers/Kubernetes, incident response, platform reliability, and DevSecOps.\n• Cloud Automation Engineer — Azure + Terraform; infrastructure automation, CI/CD, Docker/Kubernetes, GitHub Enterprise, deployment, and operational automation.\nRequired for all roles:\nU.S. citizenship • Currently residing in the U.S. • Eastern or Central Time Zone • Ability to obtain and maintain a government clearance.\nCompensation will vary based on role, experience, and qualifications. We’re happy to discuss compensation expectations early in the process so neither side wastes time.\nGovStar benefits include medical, dental, and vision coverage; 401(k) matching; paid time off; and an employee shares program.\nTo apply, email your resume and GitHub profile to nicholas.hanson@govstar.us\nPlease mention “Hacker News” in the subject line.",
+      "url": null,
+      "company": "GovStar",
+      "role": "AI Engineer",
+      "location": "U.S.; Eastern or Central Time Zone required",
+      "required_skills": [
+        "Python",
+        "LLMs",
+        "RAG",
+        "embeddings/vector retrieval",
+        "orchestration",
+        "evaluation",
+        "guardrails",
+        "Azure AI/OpenAI"
+      ],
+      "required_experience": null,
+      "remote_policy": "Remote within the U.S.; Eastern or Central Time Zone required",
+      "filter_reason": "AI/ML 엔지니어링 직무로 사용자의 필수 직무 조건에 부합합니다. 미국 원격이며 경력 연수는 명시되지 않았습니다. 다만 정규직 여부, 연봉 $120,000 이상 여부, 시민권, 동부/중부 시간대 거주 및 보안 인가 취득 가능 여부는 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49524943",
+      "job_id": "49524943:1",
+      "content": "GovStar | https://www.govstar.us | Remote (U.S. — Eastern/Central Time) | AI, Full Stack, Frontend, SRE & Cloud Automation | U.S. Citizens\nGovStar is hiring 5 engineers to help build secure, production-grade AI and advanced analytics capabilities supporting U.S. national security missions.\n• AI Engineer — AI/ML engineering; Python, LLMs, RAG, embeddings/vector retrieval, orchestration, evaluation, guardrails, Azure AI/OpenAI.\n• Full Stack AI Developer — Python + React/TypeScript; secure APIs, AI-enabled applications, enterprise data integrations, Azure, CI/CD.\n• Frontend Engineer — React + TypeScript; accessible, responsive interfaces for enterprise AI applications and secure backend/AI integrations.\n• SRE Platform Engineer — Azure, Terraform, observability, CI/CD, containers/Kubernetes, incident response, platform reliability, and DevSecOps.\n• Cloud Automation Engineer — Azure + Terraform; infrastructure automation, CI/CD, Docker/Kubernetes, GitHub Enterprise, deployment, and operational automation.\nRequired for all roles:\nU.S. citizenship • Currently residing in the U.S. • Eastern or Central Time Zone • Ability to obtain and maintain a government clearance.\nCompensation will vary based on role, experience, and qualifications. We’re happy to discuss compensation expectations early in the process so neither side wastes time.\nGovStar benefits include medical, dental, and vision coverage; 401(k) matching; paid time off; and an employee shares program.\nTo apply, email your resume and GitHub profile to nicholas.hanson@govstar.us\nPlease mention “Hacker News” in the subject line.",
+      "url": null,
+      "company": "GovStar",
+      "role": "Full Stack AI Developer",
+      "location": "U.S.; Eastern or Central Time Zone required",
+      "required_skills": [
+        "Python",
+        "React",
+        "TypeScript",
+        "secure APIs",
+        "AI-enabled applications",
+        "enterprise data integrations",
+        "Azure",
+        "CI/CD"
+      ],
+      "required_experience": null,
+      "remote_policy": "Remote within the U.S.; Eastern or Central Time Zone required",
+      "filter_reason": "AI 애플리케이션 개발을 포함하는 직무로 사용자의 AI 엔지니어링 관심 범위에 부합할 수 있습니다. 다만 공고는 ML/LLM 시스템 구축을 구체적으로 명시하지 않았습니다. 정규직 여부, 연봉, 시민권, 동부/중부 시간대 거주 및 보안 인가 취득 가능 여부도 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49555567",
+      "job_id": "49555567:1",
+      "content": "vCluster Labs | Multiple Engineering Roles | REMOTE (US, Canada, Europe) | Full-time | $140k-$220k USD | $140k-220k CAD | €80K – €145K + Equity\nvCluster Labs builds the software layer that turns hardware into a cloud. One platform to turn raw compute into every kind of cluster, for the teams building AI infrastructure and the customers they serve. We're a VC-backed startup in hyper-growth and fully remote.\nWe have several open roles, here are a few to highlight:\nSenior/Staff Backend Engineer — Build controllers and operators at the core of the platform. Strong fit if you've authored Kubernetes controllers/operators from scratch using kubebuilder, controller-runtime, or client-go. Apply: https://www.vcluster.com/careers?ashby_jid=516c8859-83be-453... or https://www.vcluster.com/careers?ashby_jid=7a0a3f38-e7bf-407...\nSenior Inference Engineer — Our first dedicated inference hire. Production deployment/serving experience with vLLM, SGLang, or TensorRT-LLM, hands-on inference optimization (quantization, batching, caching, routing), strong Python or Go.\nSenior Application Security Engineer — Kubernetes internals from an exploitation/attack-surface perspective, hands-on container breakout and privilege escalation experience, real code-level security review, and threat modeling. Apply: https://www.vcluster.com/careers?ashby_jid=83c81a73-973f-406...\nvNode Engineering Tech Lead — Build vNode, our tenant-isolation container runtime (Linux user namespaces and seccomp, no VM, no virtual kubelet). Container runtime internals (containerd, CRI-O, runc), Kubernetes node-level depth (kubelet, CRI layer), Linux isolation primitives (seccomp, user namespaces, cgroups). Apply: https://www.vcluster.com/careers?ashby_jid=c6a9423d-5f1f-4f4...\nFull list of open roles: https://www.vcluster.com/careers\nFeel free to reply here with any questions.",
+      "url": null,
+      "company": "vCluster Labs",
+      "role": "Senior Inference Engineer",
+      "location": "US, Canada, Europe",
+      "required_skills": [
+        "vLLM, SGLang, 또는 TensorRT-LLM을 이용한 프로덕션 추론 배포·서빙",
+        "추론 최적화(양자화, 배칭, 캐싱, 라우팅)",
+        "Python 또는 Go"
+      ],
+      "required_experience": "Senior level; years not specified",
+      "remote_policy": "Fully remote",
+      "filter_reason": "프로덕션 LLM 추론 엔지니어링 직무이며 미국 지원 가능, 정규직, 완전 원격입니다. 연봉은 공고 상단 기준 미국 달러 $140k–$220k로 최소 조건을 충족합니다. 5년 경력과 요구 경력 연수의 정확한 부합 여부는 공고에 명시되지 않았습니다."
+    },
+    {
+      "post_id": "49524520",
+      "job_id": "49524520:0",
+      "content": "Sumble | Multiple Roles | Remote (US)| Full-time\nSumble is the newco from the founders of Kaggle. We are hiring full stack engineers, ai/ml engineers and growth/marketing. Can view our roles and apply here: https://sumble-inc.workable.com/\nWe are building a knowledge graph from web data with a first focus on data for go-to-market teams.\nWe use web data to identify things like org structure, tech stack, and key projects (e.g., GenAI initiatives, cloud migrations). Our product already has strong product-market fit, early revenue, and happy customers — and now we’re ready to accelerate.\nOur long-term vision is to become the world's best data vendor. Try the product at sumble.com.\nWe are a team of 25 with experience at companies such as Google, Meta, Stack Overflow, Rippling, Snowflake, Confluent and Kaggle.\nWe raised $38.5MM from Coatue, Canaan, Square Peg Capital https://techcrunch.com/2025/10/22/sumble-emerges-from-stealt...",
+      "url": null,
+      "company": "Sumble",
+      "role": "AI/ML Engineer",
+      "location": "US",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "Remote (US)",
+      "filter_reason": "직무가 AI/ML 엔지니어이고 공고에 Remote (US), Full-time으로 명시되어 필수 조건에 부합합니다. 경력 요건은 확인되지 않아 5년 경력 수준에 맞는지는 미확인입니다. 프로덕션 LLM 시스템 중심의 업무인지와 급여도 공고에서 확인되지 않습니다."
+    },
+    {
+      "post_id": "49962303",
+      "job_id": "49962303:0",
+      "content": "Elman (Deep Science Ventures) | Co-founder & CTO | London, UK-based preferred / REMOTE considered | Full-time | Pre-seed\nWe're building AI to predict clinical trial and drug development outcomes, and quantify how much confidence those predictions deserve. By linking the evidence available at a decision to the judgement made and what happened next, we aim to learn which experimental findings predict outcomes in which therapeutic settings. The platform is already running, with work from an Allen Institute collaboration described in this preprint https://elman.ai/preprint.\nWe want a hands-on technical co-founder to lead development, build the evaluation programme and hire the first technical team once funded. Benchmark design, applied statistics and production LLM systems. The modelling approach is open. Biology experience useful, not required.\nFounder equity.\nRole and application: https://elman.ai/hn",
+      "url": null,
+      "company": "Elman (Deep Science Ventures)",
+      "role": "Co-founder & CTO",
+      "location": "London, UK preferred; remote considered",
+      "required_skills": [
+        "Production LLM systems",
+        "Benchmark design",
+        "Applied statistics",
+        "Technical leadership and development"
+      ],
+      "required_experience": null,
+      "remote_policy": "Remote considered; whether US-based candidates are eligible is not specified.",
+      "filter_reason": "The posting describes a full-time, hands-on technical co-founder role building an AI platform and production LLM systems, which fits the required full-time ML/AI engineering focus. US eligibility, experience expectations, and salary are not specified; none is an explicit disqualifier."
+    },
+    {
+      "post_id": "49923454",
+      "job_id": "49923454:0",
+      "content": "Shield AI | GenAI Tooling & DevEx | Full Time | ONSITE Washington DC\nShield AI's mission is to protect service members and civilians by creating intelligent systems.\nCome build AI tooling with me! Working with AI Agents alongside export controlled data is really difficult, so we are building completely custom solutions to meet our teams needs. You must be fluent with GenAI assisted development.\nhttps://jobs.lever.co/shieldai/e74514eb-0abd-4bae-b794-6ad1f...\nContact info on my profile if you have any questions I'm happy to chat!",
+      "url": null,
+      "company": "Shield AI",
+      "role": "GenAI Tooling & DevEx",
+      "location": "Washington, DC",
+      "required_skills": [
+        "GenAI 보조 개발에 능숙함",
+        "AI 에이전트 및 AI 툴링 개발"
+      ],
+      "required_experience": null,
+      "remote_policy": "온사이트",
+      "filter_reason": "풀타임이며 AI 에이전트용 툴링을 구축하는 직무로 필수적인 AI 엔지니어링 관심사에 부합합니다. 미국 내 근무 가능성은 확인되지만, 요구 경력과 급여는 공고에 없어 미확인입니다. 온사이트 근무는 선호하는 완전 원격 조건과 다르지만 필수조건은 아닙니다."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:0",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "ML Engineer, Cloud Platform",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "required_experience": null,
+      "remote_policy": "Onsite",
+      "filter_reason": "Full-time ML engineering role building the backend that serves and fine-tunes models; the NYC office makes it open to US-based candidates. No experience minimum is stated. Onsite work differs from your remote preference, which is not a required condition."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:1",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "Research Engineer, Foundation Model",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [
+        "Experiment design",
+        "Training infrastructure",
+        "Evaluation infrastructure"
+      ],
+      "required_experience": null,
+      "remote_policy": "Onsite",
+      "filter_reason": "Full-time foundation-model engineering role involving training and evaluation infrastructure, closely matching your ML/AI engineering interests. NYC is an available office; no experience minimum is stated. Onsite work differs from your remote preference."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:2",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "Forward Deployed ML Engineer",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "Onsite",
+      "filter_reason": "Listed as an ML engineering role, and the NYC office makes it open to US-based candidates. The post gives no specific duties or experience requirements, so fit for your production-systems focus and five years' experience is unconfirmed. Onsite work differs from your remote preference."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:3",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "Applied Scientist",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "Onsite",
+      "filter_reason": "Applied Scientist is a full-time ML/AI role within the hiring post, and NYC is an available office. Duties and experience requirements are not specified, so fit for your production-systems focus and experience level is unconfirmed. Onsite work differs from your remote preference."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:4",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "Senior ML Infrastructure Engineer",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [
+        "Multi-cluster GPU infrastructure",
+        "Slurm",
+        "GCP"
+      ],
+      "required_experience": "Senior level; no specific years stated",
+      "remote_policy": "Onsite",
+      "filter_reason": "Full-time ML infrastructure engineering role, with responsibility for GPU infrastructure and training performance; NYC is an available office. The post specifies seniority but no years-of-experience threshold, so fit for five years is unconfirmed. Onsite work differs from your remote preference."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:5",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "Full Stack Engineer, ML Platform",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [
+        "TypeScript",
+        "Python",
+        "React",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "required_experience": null,
+      "remote_policy": "Onsite",
+      "filter_reason": "Full-time engineering role building an ML platform product, and NYC is an available office. No experience minimum is stated. Its full-stack focus is less directly aligned with your stated production-ML interests; onsite work differs from your remote preference."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:6",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "Research Scientist, Foundation Model",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [
+        "Foundation-model research",
+        "Novel architectures",
+        "Scaling research",
+        "Multimodal and causal research"
+      ],
+      "required_experience": "PhD plus top-venue publications, or equivalent",
+      "remote_policy": "Onsite",
+      "filter_reason": "Full-time foundation-model research role; NYC is an available office. The post requires a PhD and top-venue publications or equivalent, but your profile does not say whether you meet that requirement. Onsite work differs from your remote preference."
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:7",
+      "content": "Prior Labs | Berlin, Freiburg, NYC | ONSITE | Full-time | ML Infra, Research Scientist/Engineer, Backend, Full Stack\nWe build foundation models for tabular data. Deep learning transformed text and images but mostly skipped tables, which are still the data behind most clinical trials, financial models and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don't transfer.\nOur approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. The whole dataset goes in as context, predictions come out in one forward pass. No per-dataset training, no hyperparameter tuning, seconds instead of hours. TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, in production from liquid biopsy to rail maintenance. Code: https://github.com/PriorLabs/TabPFN\nSince July we're an independent lab inside SAP, with more than EUR 1B committed over four years. Models stay open, research stays public, same team and offices.\nRoles (most can sit in any of the three offices):\n- Senior ML Infrastructure Engineer: own multi-cluster GPU infra (Slurm on GCP today, multi-provider next), training performance and the tooling layer. We spend tens of millions per year on compute; you own that budget.\n- Research Scientist, Foundation Model: drive the model agenda - novel architectures, scaling from 10K to 1M+ samples, multimodal and causal directions. PhD plus top-venue publications, or equivalent.\n- Research Engineer, Foundation Model: same agenda from the engineering side. You design experiments, write the training and eval infra, and co-author the papers.\n- ML Engineer, Cloud Platform: design and scale the backend that serves and finetunes the models. Python/FastAPI, Terraform, K8s.\n- Full Stack Engineer, ML Platform: build the product end to end. TypeScript + Python, React/FastAPI/Postgres.\nAlso hiring: Applied Scientist, Forward Deployed ML Engineer, Research Scientist (Foundational Data Science), PhD research interns, plus GTM and ops roles.\n~40 people with backgrounds from Google, DeepMind, Jane Street, Goldman, G-Research, CERN. Led by Frank Hutter, advised by Bernhard Schölkopf and Yann LeCun. Comp competitive with top AI labs.\nAll roles and applications: https://jobs.ashbyhq.com/prior-labs\nQuestions welcome in the replies here.",
+      "url": null,
+      "company": "Prior Labs",
+      "role": "Research Scientist, Foundational Data Science",
+      "location": "Berlin, Freiburg, or NYC (most roles can be based at any of the three offices)",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "Onsite",
+      "filter_reason": "Listed as a research scientist role at an AI lab, and NYC is an available office. The post gives no role-specific duties or experience requirements, so fit for your background is unconfirmed. Onsite work differs from your remote preference."
+    },
+    {
+      "post_id": "50063001",
+      "job_id": "50063001:0",
+      "content": "Typify.dev (https://typify.dev) | AI Application Engineer + Product Engineer | San Francisco (hybrid / remote available) | VISA | $80-120K USD (Negotiable) | galen@typify.dev\nWe're Typify, an education company for engineers that teaches functional programming and system design before pairing them with projects & job prospects. We're hiring for two roles: Both mid-senior, Angular + NestJS + Postgres.\nAI Application Engineer. Forward-deployed, ship LLM features close to real users, iterate on real usage, design guardrails and evals. RAG, agents, prompt and context engineering, tool orchestration. Bonus: conversational/voice AI, fine-tuning, healthcare AI, MCP.\nProduct Engineer. Own features end to end, scope, build, ship, measure, iterate. Strong product sense, UX obsession for a sensitive health product. Bonus: consumer or health product experience, early-stage startup time.\nTo apply: goto https://typify.dev/jobs/view/189 or https://typify.dev/jobs/view/188. Just need your github and resume.\nMore on how we think: github.com/TypifyDev, r/haskell (u/_lazyLambda), @SimpleHaskell on YouTube.",
+      "url": null,
+      "company": "Typify.dev",
+      "role": "AI Application Engineer",
+      "location": "San Francisco; remote available",
+      "required_skills": [
+        "Angular",
+        "NestJS",
+        "Postgres",
+        "LLM features",
+        "RAG",
+        "Agents",
+        "Prompt and context engineering",
+        "Tool orchestration"
+      ],
+      "required_experience": "Mid-senior; specific years of experience not stated.",
+      "remote_policy": "Hybrid or remote available; fully remote status is not specified.",
+      "filter_reason": "Matches the required AI engineering role type, and the posting offers San Francisco or remote work. Your five-year experience level is not explicitly ruled out. Salary is listed as $80–120K USD (negotiable), so a $120K offer is not guaranteed; full-time status and whether remote work is fully remote are also unconfirmed. These unknowns are not explicit disqualifiers."
+    },
+    {
+      "post_id": "49541388",
+      "job_id": "49541388:0",
+      "content": "Coder | https://coder.com/ | Multiple roles | Multiple locations | Full-time\nCoder is an AI software development company leading the future of autonomous coding. We empower teams to build software faster, more securely, and at scale through the collaboration of AI coding agents and human developers. Our mission is to make agentic AI a safe, trusted, and integral part of every software development lifecycle.\nCoder’s self-hosted Agentic Development Environment (ADE) is the foundation for deploying agentic AI in the enterprise. It provides a secure, standardized, and governed workspace to deploy autonomous coding agents alongside human developers, accelerating innovation while maintaining control and compliance. Coder's isolated, policy-driven environments improve productivity, cut cloud costs, and reduce data risks. Developers transition to AI at their own pace using their own tools. Platform and security teams can govern, audit, and manage a great developer experience at scale.\nCheck out our OSS product with 100k+ stars on GitHub! https://github.com/coder\nAll positions are fully remote in the countries listed unless otherwise specified.\nEngineering\n[1]Senior Customer Support Engineer - Australia/Singapore\n[2]Senior Software Engineer I (Agentic Engineering) - US\n[3]Senior Software Engineer I (Agentic Engineering) - UK/Ireland/Poland\n[4]Senior Software Engineer II (Enterprise Experience) - US/Canda/UK/Ireland/Poland\n[5]Software Engineering Manager (Agentic Engineering) - UK/Ireland/Poland\n[6]Software Engineering Manager (Core Workspaces) - US/Canada\n[7]Staff Software Engineer (Agentic Engineering) - UK/Ireland/Poland\n[8]Staff Software Engineer (AI Governance) - US\n[9]Senior Product Manager (Agent Harness/Experience) - UK/Ireland/Poland\n[10]Technical Project Manager - US/Canada/Europe",
+      "url": null,
+      "company": "Coder",
+      "role": "Senior Software Engineer I (Agentic Engineering)",
+      "location": "US",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "Fully remote in listed countries",
+      "filter_reason": "Full-time, US-based, fully remote, and agentic engineering is relevant to AI engineering. The post does not specify experience requirements, salary, or whether the work focuses on production LLM systems, so fit on those points is unconfirmed."
+    },
+    {
+      "post_id": "49541388",
+      "job_id": "49541388:1",
+      "content": "Coder | https://coder.com/ | Multiple roles | Multiple locations | Full-time\nCoder is an AI software development company leading the future of autonomous coding. We empower teams to build software faster, more securely, and at scale through the collaboration of AI coding agents and human developers. Our mission is to make agentic AI a safe, trusted, and integral part of every software development lifecycle.\nCoder’s self-hosted Agentic Development Environment (ADE) is the foundation for deploying agentic AI in the enterprise. It provides a secure, standardized, and governed workspace to deploy autonomous coding agents alongside human developers, accelerating innovation while maintaining control and compliance. Coder's isolated, policy-driven environments improve productivity, cut cloud costs, and reduce data risks. Developers transition to AI at their own pace using their own tools. Platform and security teams can govern, audit, and manage a great developer experience at scale.\nCheck out our OSS product with 100k+ stars on GitHub! https://github.com/coder\nAll positions are fully remote in the countries listed unless otherwise specified.\nEngineering\n[1]Senior Customer Support Engineer - Australia/Singapore\n[2]Senior Software Engineer I (Agentic Engineering) - US\n[3]Senior Software Engineer I (Agentic Engineering) - UK/Ireland/Poland\n[4]Senior Software Engineer II (Enterprise Experience) - US/Canda/UK/Ireland/Poland\n[5]Software Engineering Manager (Agentic Engineering) - UK/Ireland/Poland\n[6]Software Engineering Manager (Core Workspaces) - US/Canada\n[7]Staff Software Engineer (Agentic Engineering) - UK/Ireland/Poland\n[8]Staff Software Engineer (AI Governance) - US\n[9]Senior Product Manager (Agent Harness/Experience) - UK/Ireland/Poland\n[10]Technical Project Manager - US/Canada/Europe",
+      "url": null,
+      "company": "Coder",
+      "role": "Staff Software Engineer (AI Governance)",
+      "location": "US",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "Fully remote in listed countries",
+      "filter_reason": "Full-time, US-based, fully remote, and an AI-focused software engineering role. The post does not specify experience requirements, salary, or whether duties involve building production LLM systems, so fit on those points is unconfirmed."
+    },
+    {
+      "post_id": "49541233",
+      "job_id": "49541233:0",
+      "content": "VLM Run (https://vlm.run) | 1x Founding Infrastructure Engineer\nWe’re building the inference platform for visual intelligence. We’re a deeply technical team of veteran AI / computer-vision engineers (20+ years combined, MIT/CMU PhDs) who’ve shipped production ML infrastructure across autonomous driving and LLMs.\nWe just launched the VLM Run Gateway (https://vlm.run/gateway), a unified API that serves open-weight VLMs, embodied VLAs, ViTs, served across a fleet of GPUs and clouds. That's exactly the infrastructure problem this role will own.\nIf you’re interested, email us at hiring@vlm.run with your GitHub profile and link to projects you’ve recently built - especially with docker, k8s, GPUs.",
+      "url": null,
+      "company": "VLM Run",
+      "role": "Founding Infrastructure Engineer",
+      "location": null,
+      "required_skills": [
+        "Docker",
+        "Kubernetes",
+        "GPUs",
+        "ML inference infrastructure"
+      ],
+      "required_experience": null,
+      "remote_policy": null,
+      "filter_reason": "The role owns infrastructure for serving VLMs and appears relevant to production ML/AI engineering. No explicit conflict with the US-candidate or five-year-experience requirements is stated. Full-time status, US hiring eligibility, experience expectations, remote policy, and salary are not specified; Docker, Kubernetes, and GPU projects are highlighted."
+    },
+    {
+      "post_id": "49928334",
+      "job_id": "49928334:0",
+      "content": "Kaavio | https://kaavio.ai | REMOTE (US or Canada) | Full Time\nKaavio builds AI-powered tools that help people buy and sell complex physical products. We work with industrial and science distributors managing massive catalogs (millions of SKUs, each with detailed specs and docs), extracting images, descriptions, and structured data for 10k+ products in days instead of months.\nHiring engineering positions 2 and 3:\nApplied AI Engineer: work on research agents, RAG over large catalogs, structured extraction, and the eval work that makes AI trustworthy in production.\nData Engineer / Backend Engineer: work on the data platform, durable workflows, APIs, and infrastructure that keep a data-intensive AI app fast, reliable, and affordable.\n$180k–$220k base, 0.25%–0.75% equity, depending on experience\nMore role info and application instructions here: https://github.com/KaavioAI/jobs",
+      "url": null,
+      "company": "Kaavio",
+      "role": "Applied AI Engineer",
+      "location": "US or Canada",
+      "required_skills": [
+        "Research agents",
+        "RAG",
+        "Structured extraction",
+        "AI evaluation"
+      ],
+      "required_experience": null,
+      "remote_policy": "Remote (US or Canada)",
+      "filter_reason": "미국 지원 가능, 정규직이며 AI 엔지니어 직무로 필수 조건에 부합합니다. 공고는 에이전트·RAG·평가를 포함한 프로덕션 AI 작업과 연봉 $180k–$220k를 명시합니다. 경력 요건은 미확인입니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:0",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "Forward Deployed Engineer (FDE), Language Models",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [
+        "LLM benchmarking"
+      ],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "정규직이며 LLM 벤치마킹 스택을 운영하고 AI 연구소와 협업하는 직무로, 사용자의 LLM 엔지니어링 관심사와 부합합니다. 샌프란시스코 근무지가 있어 미국 내 근무 선택지는 명시되어 있지만, 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:1",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "MTS, Inference",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [
+        "Inference benchmarking",
+        "Speed, quality, and price benchmarking"
+      ],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "정규직이며 추론 제공자의 성능을 벤치마킹하는 AI 기술 직무로, 사용자의 LLM 추론 관심사와 부합합니다. 샌프란시스코 근무지가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:2",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "MTS, Language Model Evaluations",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [
+        "Frontier model evaluations",
+        "Datasets",
+        "Evaluation harnesses",
+        "Benchmarks"
+      ],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "정규직으로 프런티어 모델 평가용 데이터셋·하네스·벤치마크를 구축하며, 사용자의 LLM 평가 관심사와 부합합니다. 샌프란시스코 근무지가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:3",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "ML Engineering",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "ML 엔지니어링 채용이 있다고 명시되어 있어 필수 직무 분야에 해당합니다. 구체적인 업무·경력 수준·급여는 확인되지 않았고, 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:4",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "MTS, Speech",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [
+        "TTS evaluation",
+        "STT evaluation",
+        "Speech-to-speech evaluation"
+      ],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "정규직 AI 기술 직무이며 TTS·STT·음성 간 변환 평가를 담당합니다. 샌프란시스코 근무지가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:5",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "Media Generation",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "미디어 생성 분야 채용은 언급되어 있지만 구체적인 직무와 요구 기술은 확인되지 않았습니다. 정규직 채용 전체에 해당하는 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다. 경력 수준과 급여도 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:6",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "MTS, Hardware",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [
+        "GPU benchmarking",
+        "TPU benchmarking",
+        "Custom silicon benchmarking"
+      ],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "정규직 기술 직무로 GPU·TPU·맞춤형 실리콘을 벤치마킹합니다. 미국 근무지로 샌프란시스코가 명시되어 있으나 원격 근무는 아닙니다. 경력 수준과 급여는 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:7",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "Robotics",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "로보틱스 채용은 언급되어 있으나 구체적인 직무와 ML/AI 엔지니어링 업무 여부는 확인되지 않았습니다. 해당 여부를 판정할 명시적 불충족 근거는 없습니다. 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다. 경력 수준과 급여도 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:8",
+      "content": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | https://artificialanalysis.ai/careers\nWe're an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image/video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.\nThe people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.\nMain hiring needs:\n* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs\n* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)\n* MTS, Inference: benchmark speed, quality and price across serverless inference providers\n* MTS, Hardware: benchmark GPUs, TPUs and custom silicon\n* MTS, Speech: own our TTS, STT and speech-to-speech evals\nAlso hiring for media generation, full stack, ML engineering, robotics and product roles.\nApply at https://artificialanalysis.ai/careers.",
+      "url": null,
+      "company": "Artificial Analysis",
+      "role": "Full Stack",
+      "location": "San Francisco, CA, or Melbourne, Australia",
+      "required_skills": [],
+      "required_experience": null,
+      "remote_policy": "On-site: 5 days/week in San Francisco or 3 days/week in Melbourne",
+      "filter_reason": "풀스택 채용은 언급되어 있으나 구체적인 업무와 ML/AI 엔지니어링 직무인지 여부는 확인되지 않았습니다. 해당 여부를 판정할 명시적 불충족 근거는 없습니다. 근무지는 샌프란시스코 또는 멜버른이며 원격 근무는 아닙니다. 경력 수준과 급여도 확인되지 않았습니다."
+    },
+    {
+      "post_id": "49595476",
+      "job_id": "49595476:2",
+      "content": "Lucia | Director of Corp Dev · Product Marketing Associate · MLOps Engineer | Remote (NYC / SEA / global overlap) | $140K–$200K + meaningful equity\nDistribution is one of the last durable moats left; models are commoditizing, but knowing how attention and demand actually move through a system still compounds. That's what we're building: a growth control plane that turns distribution into something you can model and act on with certainty. Get this right and the outcome isn't in question.\nWe're hiring across three roles:\nDirector, Corporate Development: own strategic partnerships, fundraising support, and M&A/inorganic growth. For someone who can operate at the intersection of deal-making and narrative, and help steer where this company goes next.\nProduct Marketing Associate: translate a technically deep product into sharp positioning and demand. For someone who can make causal modeling and world models land with real buyers. Experience with working with social media and influencers, Reddit strongly preferred. Data Science Background heavily preferred.\nMLOps Engineer: own the infra behind our modeling; production pipelines and serving for causal graph inference, state space models, and world models (JEPA-I, JEPA-II style). Creating certainty in distribution, in production, not just in notebooks. Stack: Python, PyTorch, some Rust; GCP; Ray for distributed training.\nInterview process: intro call, screen, virtual onsite, decision.\nApply: with an email with your CV to emily.thompson@luciaprotocol.com mention HN SEPT2026 in subject",
+      "url": null,
+      "company": "Lucia",
+      "role": "MLOps Engineer",
+      "location": "Remote (NYC / SEA / global overlap)",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "Rust",
+        "GCP",
+        "Ray",
+        "프로덕션 파이프라인 및 서빙",
+        "인과 그래프 추론",
+        "상태공간 모델",
+        "월드 모델"
+      ],
+      "required_experience": null,
+      "remote_policy": "Remote; NYC / SEA / global overlap",
+      "filter_reason": "ML/AI 엔지니어링 직무이며, 공고의 연봉 $140K–$200K는 최소 기준 $120K를 충족합니다. NYC/SEA 원격 옵션이 있어 미국 지원 가능성이 있지만, 정확한 지원 가능 국가 범위는 명시되지 않았습니다. 정규직 여부와 요구 경력도 확인되지 않았으므로 미확인입니다."
+    },
+    {
+      "post_id": "49929798",
+      "job_id": "49929798:0",
+      "content": "Tahoma AI | tahoma.io | Austin, TX or Seattle, WA (ONSITE optional) | REMOTE (US) | Full-time | Founding Engineer\nTahoma builds AI agents that automate healthcare Revenue Cycle Management (RCM): eligibility, claim status, claim submission, denials, and payment posting. We're live in production with paying enterprise customers.\nOur agents operate payer portals behind MFA, green-screen terminals over SSH, and Windows desktop software, where some actions are irreversible. They run on a deterministic orchestration layer we built in-house, with model calls as bounded steps, not the control loop.\nStack: TypeScript/Node.js, Playwright, computer-use agents, Claude, Postgres, Azure, K8s.\nYou'll get to own the core platform end to end and make the real architecture calls: resilience to portal changes, exactly-once guarantees, observability, and cost per run.\nTeam: Founder from AWS, the former UnitedHealthcare CIO,  advisors from Microsoft Research and Shopify's AI team, and a remote engineering team in-flight.\nPlease write us at careers@tahoma.io with your resume and one thing you've shipped. You can see more at https://www.tahoma.io/careers\nThanks!",
+      "url": null,
+      "company": "Tahoma AI",
+      "role": "Founding Engineer",
+      "location": "Austin, TX or Seattle, WA; remote within the US",
+      "required_skills": [
+        "TypeScript/Node.js",
+        "Playwright",
+        "Computer-use agents",
+        "Claude",
+        "Postgres",
+        "Azure",
+        "Kubernetes"
+      ],
+      "required_experience": null,
+      "remote_policy": "Remote (US); onsite optional",
+      "filter_reason": "풀타임이며 미국 내 원격 근무가 가능하고, 프로덕션 AI 에이전트와 핵심 플랫폼을 구축하는 역할이라 AI 엔지니어링 조건에 부합합니다. 요구 경력은 명시되지 않아 5년 경력과의 적합성은 확인할 수 없고, 급여 정보도 없습니다."
+    }
+  ],
+  "ranking_pairwise": [
+    {
+      "post_id": "49928334",
+      "job_id": "49928334:0",
+      "role": "Applied AI Engineer",
+      "company": "Kaavio",
+      "url": null,
+      "score": null,
+      "rank": 1,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49555567",
+      "job_id": "49555567:1",
+      "role": "Senior Inference Engineer",
+      "company": "vCluster Labs",
+      "url": null,
+      "score": null,
+      "rank": 2,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837:0",
+      "role": "Founding Full Stack / Applied AI Engineer",
+      "company": "Cora AI",
+      "url": null,
+      "score": null,
+      "rank": 3,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49929798",
+      "job_id": "49929798:0",
+      "role": "Founding Engineer",
+      "company": "Tahoma AI",
+      "url": null,
+      "score": null,
+      "rank": 4,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985:0",
+      "role": "Senior AI Engineer",
+      "company": "Starbridge",
+      "url": null,
+      "score": null,
+      "rank": 5,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49524520",
+      "job_id": "49524520:0",
+      "role": "AI/ML Engineer",
+      "company": "Sumble",
+      "url": null,
+      "score": null,
+      "rank": 6,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49524943",
+      "job_id": "49524943:0",
+      "role": "AI Engineer",
+      "company": "GovStar",
+      "url": null,
+      "score": null,
+      "rank": 7,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49528405",
+      "job_id": "49528405:0",
+      "role": "Senior Forward Deployed Engineer",
+      "company": "Snowflake",
+      "url": null,
+      "score": null,
+      "rank": 8,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49541388",
+      "job_id": "49541388:0",
+      "role": "Senior Software Engineer I (Agentic Engineering)",
+      "company": "Coder",
+      "url": null,
+      "score": null,
+      "rank": 9,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49595476",
+      "job_id": "49595476:2",
+      "role": "MLOps Engineer",
+      "company": "Lucia",
+      "url": null,
+      "score": null,
+      "rank": 10,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "50063001",
+      "job_id": "50063001:0",
+      "role": "AI Application Engineer",
+      "company": "Typify.dev",
+      "url": null,
+      "score": null,
+      "rank": 11,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49923454",
+      "job_id": "49923454:0",
+      "role": "GenAI Tooling & DevEx",
+      "company": "Shield AI",
+      "url": null,
+      "score": null,
+      "rank": 12,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:0",
+      "role": "ML Engineer, Cloud Platform",
+      "company": "Prior Labs",
+      "url": null,
+      "score": null,
+      "rank": 13,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:0",
+      "role": "Forward Deployed Engineer (FDE), Language Models",
+      "company": "Artificial Analysis",
+      "url": null,
+      "score": null,
+      "rank": 14,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49962303",
+      "job_id": "49962303:0",
+      "role": "Co-founder & CTO",
+      "company": "Elman (Deep Science Ventures)",
+      "url": null,
+      "score": null,
+      "rank": 15,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49541233",
+      "job_id": "49541233:0",
+      "role": "Founding Infrastructure Engineer",
+      "company": "VLM Run",
+      "url": null,
+      "score": null,
+      "rank": 16,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49523956",
+      "job_id": "49523956:2",
+      "role": "Data Scientist - AI/ML (Mid & Sr Levels)",
+      "company": "Spade",
+      "url": null,
+      "score": null,
+      "rank": 17,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49522949",
+      "job_id": "49522949:0",
+      "role": "Founding Researcher",
+      "company": "Origamics",
+      "url": null,
+      "score": null,
+      "rank": 18,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:0",
+      "role": "AI",
+      "company": "Wipro",
+      "url": null,
+      "score": null,
+      "rank": 19,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49598799",
+      "job_id": "49598799:0",
+      "role": "Software Engineer",
+      "company": null,
+      "url": null,
+      "score": null,
+      "rank": 20,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "49928334",
+      "job_id": "49928334:0",
+      "role": "Applied AI Engineer",
+      "company": "Kaavio",
+      "url": null,
+      "score": null,
+      "rank": 1,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49555567",
+      "job_id": "49555567:1",
+      "role": "Senior Inference Engineer",
+      "company": "vCluster Labs",
+      "url": null,
+      "score": null,
+      "rank": 2,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837:0",
+      "role": "Founding Full Stack / Applied AI Engineer",
+      "company": "Cora AI",
+      "url": null,
+      "score": null,
+      "rank": 3,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49929798",
+      "job_id": "49929798:0",
+      "role": "Founding Engineer",
+      "company": "Tahoma AI",
+      "url": null,
+      "score": null,
+      "rank": 4,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985:0",
+      "role": "Senior AI Engineer",
+      "company": "Starbridge",
+      "url": null,
+      "score": null,
+      "rank": 5,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49524520",
+      "job_id": "49524520:0",
+      "role": "AI/ML Engineer",
+      "company": "Sumble",
+      "url": null,
+      "score": null,
+      "rank": 6,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49524943",
+      "job_id": "49524943:0",
+      "role": "AI Engineer",
+      "company": "GovStar",
+      "url": null,
+      "score": null,
+      "rank": 7,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49528405",
+      "job_id": "49528405:0",
+      "role": "Senior Forward Deployed Engineer",
+      "company": "Snowflake",
+      "url": null,
+      "score": null,
+      "rank": 8,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49541388",
+      "job_id": "49541388:0",
+      "role": "Senior Software Engineer I (Agentic Engineering)",
+      "company": "Coder",
+      "url": null,
+      "score": null,
+      "rank": 9,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    },
+    {
+      "post_id": "49595476",
+      "job_id": "49595476:2",
+      "role": "MLOps Engineer",
+      "company": "Lucia",
+      "url": null,
+      "score": null,
+      "rank": 10,
+      "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+    }
+  ]
+}

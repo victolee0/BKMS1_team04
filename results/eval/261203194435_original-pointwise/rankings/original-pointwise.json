@@ -1,0 +1,102 @@
+[
+  {
+    "post_id": "49928334",
+    "job_id": "49928334:0",
+    "role": "Applied AI Engineer",
+    "company": "Kaavio",
+    "url": null,
+    "score": 97.0,
+    "rank": 1,
+    "reason": "매우 높은 적합도입니다. 미국 거주 지원이 가능한 정규직 Applied AI Engineer이며, 업무의 핵심인 에이전트, 대규모 카탈로그 RAG, 구조화 추출, 프로덕션 AI 평가가 선호하는 프로덕션 LLM 시스템 구축과 직접 맞닿아 있습니다. 완전 원격이고 기본급 $180k–$220k로 희망 하한인 $120k를 넘습니다. 5년 경력에 대한 명시적 요구사항은 없어 경력 수준의 일치는 확인할 수 없지만, 전체 조건은 거의 모두 충족합니다."
+  },
+  {
+    "post_id": "49570095",
+    "job_id": "49570095:0",
+    "role": "Software Engineer, Agents",
+    "company": "LiveKit",
+    "url": null,
+    "score": 88.0,
+    "rank": 2,
+    "reason": "미국 지원 가능 지역인 NAMER의 원격 정규직이며, Software Engineer, Agents 직무는 사용자가 선호하는 AI/ML 엔지니어링 및 프로덕션 에이전트 개발과 매우 잘 맞습니다. 5년 경력과의 구체적인 적합성은 상세 공고에서 확인할 수 없고, 연봉 정보도 없어 $120,000 기준 충족 여부는 불확실합니다."
+  },
+  {
+    "post_id": "49929798",
+    "job_id": "49929798:0",
+    "role": "Founding Engineer",
+    "company": "Tahoma AI",
+    "url": null,
+    "score": 88.0,
+    "rank": 3,
+    "reason": "미국 내 원격 근무가 가능하고 정규직이며, 실제 고객이 사용하는 의료 RCM 에이전트와 오케스트레이션 플랫폼을 구축하므로 선호하는 프로덕션 LLM·에이전트 업무와 높은 관련성이 있습니다. Founding Engineer 역할이라 5년 경력자에게 적합할 수 있지만, 요구 경력 수준은 명시되지 않았습니다. 또한 연봉 정보가 없어 최소 $120,000 조건 충족 여부는 확인할 수 없습니다. 업무가 LLM 개발에만 국한되지 않고 플랫폼·복원성·운영 아키텍처까지 포함한다는 점도 고려했습니다."
+  },
+  {
+    "post_id": "49997244",
+    "job_id": "49997244:0",
+    "role": "Software Engineer, Agents",
+    "company": "LiveKit",
+    "url": null,
+    "score": 88.0,
+    "rank": 4,
+    "reason": "미국 지원이 가능한 NAMER 대상의 정규직 원격 소프트웨어 엔지니어 직무이며, Agents 역할은 선호하는 프로덕션 AI 에이전트 개발과 직접적으로 맞닿아 있습니다. 다만 공고 요약에 구체적인 ML/LLM 업무 범위와 5년 경력 적합성, 급여가 없어 LLM 시스템 구축 비중과 연봉 $120,000 이상 여부는 확인이 필요합니다."
+  },
+  {
+    "post_id": "49528837",
+    "job_id": "49528837:0",
+    "role": "Founding Full Stack / Applied AI Engineer",
+    "company": "Cora AI",
+    "url": null,
+    "score": 86.0,
+    "rank": 5,
+    "reason": "미국 거주자 대상 정규직 AI 엔지니어 역할이며, 완전 원격과 연봉 $190k–$250k가 선호조건을 충족합니다. 에이전트·RAG·평가 등 프로덕션 LLM 시스템을 직접 만드는 일이 핵심이라 선호하는 업무와도 매우 잘 맞습니다. 다만 창업 초기의 높은 자율성과 고객 기능을 처음부터 출시하는 책임이 요구되며, AI IDE를 기본 워크플로로 쓰거나 해당 기능을 독립적으로 출시한 경험은 프로필에서 확인되지 않습니다."
+  },
+  {
+    "post_id": "49555567",
+    "job_id": "49555567:0",
+    "role": "Senior Inference Engineer",
+    "company": "vCluster Labs",
+    "url": null,
+    "score": 85.0,
+    "rank": 6,
+    "reason": "미국 지원 가능, 정규직, 완전 원격, 연봉 $140k–$220k로 선호조건에 부합합니다. Senior Inference Engineer는 ML/AI 직무이며 프로덕션 LLM 추론 시스템 구축과 최적화에 직접 맞닿아 있어 관심 분야와도 잘 맞습니다. 5년 경력은 시니어 역할에 대체로 부합할 수 있지만, 공고가 vLLM·SGLang·TensorRT-LLM 실무 경험과 양자화·배칭·캐싱·라우팅 역량을 요구하며 후보자의 해당 기술 경험은 제공되지 않아 만점은 어렵습니다."
+  },
+  {
+    "post_id": "49525600",
+    "job_id": "49525600:2",
+    "role": "AI Engineer",
+    "company": "Balerion AI",
+    "url": null,
+    "score": 84.0,
+    "rank": 7,
+    "reason": "정규직 AI 엔지니어 직무이며 미국 내 근무가 가능하고, 경력 요건이 명시되지 않아 5년 경력과도 부합합니다. 에이전트형 AI, 프로덕션 시스템, 평가 인프라 개발이 주요 업무라 선호하는 LLM 엔지니어링과 특히 잘 맞고, 연봉 $250k+도 희망 기준인 $120k를 크게 넘습니다. 다만 샌프란시스코 온사이트 근무로, 완전 원격을 선호하는 조건과는 차이가 있습니다."
+  },
+  {
+    "post_id": "49524822",
+    "job_id": "49524822:0",
+    "role": "Senior Agentic Engineer",
+    "company": "Trustible",
+    "url": null,
+    "score": 82.0,
+    "rank": 8,
+    "reason": "정규직 미국 내 AI 엔지니어링 직무로, 에이전트 기능 개발이 핵심이라 선호하는 프로덕션 LLM 시스템 구축과 잘 맞습니다. 연봉 $145k–$165k는 희망 최저액을 넘고, 5년 경력에도 적합할 가능성이 높습니다. 다만 주 2–3일 출근하는 하이브리드 근무라 완전 원격 선호와는 차이가 있습니다."
+  },
+  {
+    "post_id": "49541388",
+    "job_id": "49541388:1",
+    "role": "Senior Software Engineer I (Agentic Engineering)",
+    "company": "Coder",
+    "url": null,
+    "score": 82.0,
+    "rank": 9,
+    "reason": "미국 지원 가능, 풀타임, 완전 원격 조건이 맞고, Agentic Engineering은 선호하는 프로덕션 LLM 에이전트 개발과 밀접하게 관련됩니다. Senior Software Engineer I라는 직급도 경력 5년과 대체로 부합할 수 있습니다. 다만 실제 업무가 모델·LLM 시스템 구현에 얼마나 집중되는지는 공고에 구체적으로 나와 있지 않고, 연봉도 공개되지 않아 최소 12만 달러 조건을 확인할 수 없습니다."
+  },
+  {
+    "post_id": "49924239",
+    "job_id": "49924239:0",
+    "role": "Founding Engineer",
+    "company": "Hedge (YC)",
+    "url": null,
+    "score": 82.0,
+    "rank": 10,
+    "reason": "Strong match for the full-time AI engineering preference: the role builds and operates production AI agents, with ownership of evaluations, data pipelines, integrations, and reliability. It is open to US candidates, has no stated experience-level mismatch, and pays $150K–$250K, above the minimum. The main drawback is that it requires onsite work in San Francisco rather than the preferred fully remote arrangement."
+  }
+]

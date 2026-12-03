@@ -1,0 +1,2121 @@
+{
+  "sem_profile_extract": {
+    "required_conditions": [
+      "Full-time role in ML/AI engineering, such as ML engineer, AI engineer, LLM engineer, applied scientist, or research engineer.",
+      "Open to candidates in the US.",
+      "Suitable for a candidate with five years of experience."
+    ],
+    "preferences": [
+      "Primarily building production LLM systems, such as agents, RAG, or LLM inference and evaluation.",
+      "Fully remote.",
+      "Annual salary of at least $120,000."
+    ],
+    "filter_rules": {
+      "allowed_locations": [
+        "US"
+      ],
+      "remote_policy": null,
+      "max_experience_years": null,
+      "min_salary_usd": null
+    }
+  },
+  "bm25_prefilter": [
+    "syn_027",
+    "syn_031",
+    "syn_058",
+    "syn_056",
+    "syn_037",
+    "syn_075",
+    "syn_068",
+    "syn_032",
+    "syn_014",
+    "syn_010",
+    "syn_057",
+    "syn_098",
+    "syn_095",
+    "syn_035",
+    "syn_078",
+    "syn_042",
+    "syn_081",
+    "syn_092",
+    "syn_018",
+    "syn_094",
+    "syn_008",
+    "syn_060",
+    "syn_089",
+    "syn_084",
+    "syn_045",
+    "syn_011",
+    "syn_017",
+    "syn_036",
+    "syn_006",
+    "syn_070",
+    "syn_026",
+    "syn_007",
+    "syn_023",
+    "syn_002",
+    "syn_028",
+    "syn_074",
+    "syn_053",
+    "syn_034",
+    "syn_030",
+    "syn_080",
+    "syn_047",
+    "syn_033",
+    "syn_062",
+    "syn_067",
+    "syn_064",
+    "syn_050",
+    "syn_076",
+    "syn_005",
+    "syn_085",
+    "syn_049"
+  ],
+  "sem_job_extract": [
+    {
+      "post_id": "syn_027",
+      "job_id": "syn_027:0",
+      "content": "Sablewise | AI Engineer | Remote, anywhere in the US | Contract-to-hire | $200k-$260k\n\nHi HN, I'm Elena, co-founder of Sablewise.\n\nWe build LLM features for freight and warehouse operators: shipment exception summaries, carrier email triage, and a copilot that answers dispatchers' questions about rates and contracts. Our customers move a lot of freight, and a wrong answer means a missed pickup or a billing dispute. So we've learned to treat evaluation as the most important engineering work we do.\n\nI'm hiring an AI Engineer to own our evaluation framework for LLM features in logistics. You'd build offline eval sets with our ops experts, write regression tests that run on every prompt or model change, calibrate LLM-as-judge setups against human review, and produce the release reports that decide what ships. You'd also build tooling that turns production failures into new test cases automatically.\n\nYou should be senior, with 5+ years of experience, and you should have built evaluation for LLM or ML systems before.\n\nOne important detail: this role starts as a contract-to-hire engagement. We're a small company, and we'd like to work together for about three months before converting to a permanent position. During the contract period you'd be paid at an annualized rate in the $200k-$260k range.\n\nWe're fully remote in the US. Email me at elena@sablewise.example with your resume and a note about an eval that caught something important.",
+      "url": null,
+      "company": "Sablewise",
+      "role": "AI Engineer",
+      "location": "United States",
+      "required_skills": [
+        "LLM or ML system evaluation"
+      ],
+      "required_experience": "Senior; 5+ years of experience and prior experience building evaluation for LLM or ML systems",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 200000.0,
+      "salary_max_usd": 260000.0
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "content": "Bravavane | AI Engineer | REMOTE (US) | Full-time\n\nHi HN, I'm Dana, co-founder and CTO of Bravavane.\n\nA real estate transaction involves an absurd amount of busywork: chasing signatures, ordering inspections, reconciling disclosure packets, reminding everyone about deadlines. Brokerages pay coordinators to do it by hand. We build LLM agents that do it for them, and they run in production for a few hundred agents across four states today.\n\nI'm hiring an AI Engineer to help build those agents. Concretely, you'd design agent loops that read incoming documents and emails, decide what needs to happen next, call our integrations (e-signature, MLS, calendars, title companies) and know when to stop and ask a human. A lot of the work is reliability: evaluating agent runs, finding where they go wrong, and fixing the prompts, tools or code behind them.\n\nYou should have 5+ years building ML systems, and you should have shipped something with LLMs that real users depend on. Experience with tool calling, structured outputs and tracing would help a lot.\n\nWe're a small team, fully remote across the US, and we keep meetings to a minimum. We write things down, review each other's code quickly, and ship most days.\n\nIf this sounds interesting, email me at dana@bravavane.example with a link to something you've built. I read every email myself.",
+      "url": null,
+      "company": "Bravavane",
+      "role": "AI Engineer",
+      "location": "US",
+      "required_skills": [
+        "Building ML systems",
+        "LLMs"
+      ],
+      "required_experience": "5+ years building ML systems; shipped an LLM product used by real users",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_058",
+      "job_id": "syn_058:0",
+      "content": "Sablenest | Junior ML Engineer, Inference | Remote (US only) | Full-time | $150k-$200k\n\nHi HN, I'm Ana, head of ML at Sablenest. We build LLM tools for real-estate brokerages: listing descriptions, buyer Q&A, and an assistant that reads inspection reports and disclosures.\n\nI'm hiring a junior engineer (1-2 years of experience) to help own the evaluation framework for our LLM features. You'd build and maintain offline eval sets with our brokers, write regression tests that run whenever we change a prompt or model, and help put together the release reports that decide what ships. Over time, you'd also work on inference performance for the same features, which is why the role is on our inference team.\n\nThis is an early-career role on purpose. You'll pair with me and two senior engineers most days, and we'll invest a lot in your growth. If you have more experience than that, we'd love to talk later this year, but this opening is specifically for someone near the start of their career.\n\nWe're fully remote, but we can only hire people based in the US. Pay is $150k-$200k plus equity.\n\nEmail me at ana@sablenest.example with a short note about something you built and what you learned from it.",
+      "url": null,
+      "company": "Sablenest",
+      "role": "Junior ML Engineer, Inference",
+      "location": "US",
+      "required_skills": [
+        "LLM evaluation",
+        "offline evaluation sets",
+        "regression testing",
+        "inference performance"
+      ],
+      "required_experience": "1-2 years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 1.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_056",
+      "job_id": "syn_056:0",
+      "content": "Lumistead | Backend Engineer | Remote (North America) | Full-time | $200k-$260k\n\nHi HN, I'm Jordan, CTO at Lumistead.\n\nWe sell an AI platform to utilities and energy retailers. Customers use it to answer billing questions, forecast load, and summarize regulatory filings. The models are in good hands; what's falling behind is everything around them.\n\nI'm hiring a Backend Engineer to build billing, auth and REST APIs for our AI platform. That means usage-based metering for model calls, SSO and fine-grained permissions for enterprise customers, and clean public APIs our customers' developers enjoy using. Utilities are strict about security and audits, so you'll also help us get through SOC 2 and a couple of state-level reviews.\n\nTo be clear, this isn't an ML role. You won't train or prompt models. You'll make the platform around them dependable.\n\nI'm looking for 5+ years of backend experience, ideally in Python or Go, with time spent on billing or identity systems. You should be comfortable with Postgres and with designing APIs that won't need breaking changes in six months.\n\nWe're remote across the US and Canada. Pay is $200k-$260k plus equity, and we offer good health coverage and a home-office budget.\n\nEmail me at jordan@lumistead.example with a few lines about the gnarliest billing or auth system you've worked on.",
+      "url": null,
+      "company": "Lumistead",
+      "role": "Backend Engineer",
+      "location": "North America",
+      "required_skills": [
+        "Python or Go",
+        "billing systems",
+        "identity systems",
+        "Postgres",
+        "REST API design"
+      ],
+      "required_experience": "5+ years of backend experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 200000.0,
+      "salary_max_usd": 260000.0
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "content": "Rivunest | AI Engineer | Remote (US only) | Fixed-term 12-month contract | $150k-$200k\n\nHi HN, I'm Grace, head of engineering at Rivunest.\n\nWe build software for solar and battery developers, and this year we've been shipping agentic workflows with tool calling for our energy customers. Our agents pull interconnection queue data, fill out utility applications, track permitting status, and nudge the right people when something stalls. Developers tell us these agents save their project managers hours every week, and we have a long list of workflows customers want next.\n\nWe've received a grant to build a new set of agents for community-solar projects, and I'm hiring an AI Engineer on a fixed-term 12-month contract to lead that build. You'd design the agents and their tools, work directly with two pilot customers, and build the evaluation sets we'll use to decide whether the agents are ready for wider release.\n\nYou should have 4+ years of experience building ML or LLM systems, and you should enjoy working with messy government and utility websites.\n\nThe contract is fixed at 12 months, paid at an annualized $150k-$200k, because it's tied to the grant. We'd love to keep working together afterward, but I can't promise that today.\n\nWe're remote, US only. Email me at grace@rivunest.example.",
+      "url": null,
+      "company": "Rivunest",
+      "role": "AI Engineer",
+      "location": "US only",
+      "required_skills": [
+        "Building ML or LLM systems"
+      ],
+      "required_experience": "4+ years of experience building ML or LLM systems",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 4.0,
+      "salary_min_usd": 150000.0,
+      "salary_max_usd": 200000.0
+    },
+    {
+      "post_id": "syn_075",
+      "job_id": "syn_075:0",
+      "content": "Quillnest | LLM Engineer | Onsite, Singapore | Full-time\n\nHi HN, I'm Wei, co-founder of Quillnest.\n\nWe build LLM features for accounting firms across Southeast Asia: drafting audit workpapers, summarizing ledgers, and answering tax questions with citations to local regulations. Our customers are conservative, and they should be. A wrong number in an audit file is a serious problem. That's why evaluation is the heart of our engineering work.\n\nI'm hiring an LLM Engineer to own the evaluation framework for our LLM features in accounting. You'd build offline eval sets with our in-house accountants, write regression tests that run on every prompt or model change, design LLM-as-judge setups and check them against human review, and produce the release reports that decide what ships. You'll also build tooling that turns customer-reported mistakes into new test cases automatically.\n\nYou should be senior, with 5+ years of experience, and you should have built evaluation for LLM or ML systems before. Some exposure to accounting or finance is helpful but not required.\n\nThe role is onsite in our Singapore office near Tanjong Pagar. We sponsor employment passes and help with relocation.\n\nEmail me at wei@quillnest.example with your resume and a note about an evaluation you built that caught a real problem.",
+      "url": null,
+      "company": "Quillnest",
+      "role": "LLM Engineer",
+      "location": "Singapore",
+      "required_skills": [
+        "LLM evaluation",
+        "Evaluation for LLM or ML systems"
+      ],
+      "required_experience": "Senior; 5+ years of experience and prior experience building evaluation for LLM or ML systems",
+      "remote_policy": "onsite",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_068",
+      "job_id": "syn_068:0",
+      "content": "Stratanest | Developer Advocate | REMOTE (Worldwide) | Full-time | $140k-$180k + equity\n\nHi HN, I'm Sam, founder of Stratanest. We make an open-source RAG SDK used by logistics companies to build assistants over shipping manifests, customs docs and carrier contracts. I'm hiring our first Developer Advocate to write tutorials and talks about the SDK, build sample apps, and be the voice of our community on GitHub and Discord. You won't own the retrieval engine; you'll make people successful with it. You'd need 4+ years of experience in devrel or engineering. Work from anywhere in the world. Email sam@stratanest.example.",
+      "url": null,
+      "company": "Stratanest",
+      "role": "Developer Advocate",
+      "location": "Worldwide",
+      "required_skills": [
+        "Developer relations",
+        "Engineering",
+        "Writing tutorials",
+        "Giving talks",
+        "Building sample applications",
+        "Community engagement on GitHub and Discord"
+      ],
+      "required_experience": "4+ years of experience in developer relations or engineering",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 4.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_032",
+      "job_id": "syn_032:0",
+      "content": "Nimboloop | Applied Scientist | Remote, must reside in the EU | Full-time | $200k-$260k\n\nNimboloop builds LLM agents that automate developer-tools workflows: triaging CI failures, opening fix PRs for flaky tests, and keeping dependency upgrades moving.\n\nWhat you'll do:\n- Build and ship production LLM agents that work inside GitHub, CI systems and issue trackers\n- Design tool interfaces and planning strategies that hold up on large, messy codebases\n- Build the evaluation harness that replays thousands of real CI failures against each new agent version\n- Work with customers to find the workflows where agents save the most time\n\nWhat we look for:\n- Senior level, with production experience building LLM or ML systems\n- Strong software engineering; you'll be reading a lot of other people's code\n- Experience with code models or developer tooling is a plus\n\nLocation and pay:\n- Fully remote, but you must live in the EU. We employ everyone through our EU entity and can't hire elsewhere\n- $200k-$260k equivalent in EUR, plus equity\n\nApply at nimboloop.example/jobs with a link to something you've built.",
+      "url": null,
+      "company": "Nimboloop",
+      "role": "Applied Scientist",
+      "location": "EU",
+      "required_skills": [
+        "Production experience building LLM or ML systems",
+        "Strong software engineering"
+      ],
+      "required_experience": "Senior level, with production experience building LLM or ML systems",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_014",
+      "job_id": "syn_014:0",
+      "content": "Fenwiwise | AI Engineer | Remote, must be based in Australia | Full-time | $200k-$260k\n\nAbout us\nFenwiwise builds tools for newsrooms and broadcasters. Our LLM agents monitor wire feeds, draft first versions of breaking-news summaries, tag archive footage, and prepare rights and clearance checks before a clip goes to air. Editors at eleven media groups use them every day.\n\nThe role\nYou'll build production LLM agents that automate media workflows. That means designing agent loops and tools that work against our customers' content systems, setting up guardrails so nothing goes to air unchecked, and building the evaluation sets we use to judge each new version. You'll work closely with our newsroom advisors, who will tell you plainly when an agent's output isn't publishable.\n\nAbout you\n- Senior level, with LLM systems shipped to production\n- Strong Python and comfort with messy integrations\n- Interest in journalism and media is a big plus\n\nLocation and pay\nWe're fully remote, but everyone must be based in Australia; we work Australian hours to match our customers. Pay is $200k-$260k equivalent in AUD, plus equity.\n\nApply at fenwiwise.example/careers.",
+      "url": null,
+      "company": "Fenwiwise",
+      "role": "AI Engineer",
+      "location": "Australia",
+      "required_skills": [
+        "Production LLM systems",
+        "Python",
+        "Integrations",
+        "LLM agent loops and tools",
+        "Guardrails",
+        "Evaluation sets"
+      ],
+      "required_experience": "Senior level, with LLM systems shipped to production",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_010",
+      "job_id": "syn_010:0",
+      "content": "Vantapath | Applied Scientist | Remote (US or Canada) | Full-time | $160k-$210k\n\nHi HN, I'm Ravi, research lead at Vantapath. We build LLM tools for utilities and grid operators. I'm hiring recent graduates (class of 2026 only) to help own the evaluation framework for our energy LLM features: offline evals, regression tests and release reports. Remote across the US and Canada. Email ravi@vantapath.example.",
+      "url": null,
+      "company": "Vantapath",
+      "role": "Applied Scientist",
+      "location": "US or Canada",
+      "required_skills": [
+        "LLM evaluation frameworks",
+        "offline evaluations",
+        "regression testing",
+        "release reporting"
+      ],
+      "required_experience": "Recent graduates (class of 2026 only)",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_057",
+      "job_id": "syn_057:0",
+      "content": "Tarnpath | ML Engineer, Inference | Onsite, Tel Aviv, Israel | Full-time\n\nHi HN, I'm Noa, VP Engineering at Tarnpath. We build LLM features for energy traders and grid operators, and I'm hiring an engineer to own the evaluation framework for them: offline evals built with our analysts, regression tests on every prompt or model change, and release reports. You'd need 3+ years of experience. The role is onsite in our Tel Aviv office. Email noa@tarnpath.example.",
+      "url": null,
+      "company": "Tarnpath",
+      "role": "ML Engineer, Inference",
+      "location": "Tel Aviv, Israel",
+      "required_skills": [
+        "LLMs",
+        "evaluation frameworks",
+        "offline evaluation",
+        "regression testing",
+        "prompt and model changes",
+        "release reporting"
+      ],
+      "required_experience": "3+ years of experience",
+      "remote_policy": "onsite",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "content": "Vantaloop | AI Engineer, Agents | Remote (Americas) | Full-time | $100k-$125k\n\nHi HN, I'm the CTO at Vantaloop. Freight brokers still book loads by phone and email, and we're building LLM agents that do that work for them: reading tenders, checking carrier capacity, negotiating rates within limits, and updating the TMS. These agents run in production for 40 brokerages today. I'm looking for an engineer with 3+ years of experience who wants to own agent reliability. You can work from anywhere in the Americas. Email me: cto@vantaloop.example",
+      "url": null,
+      "company": "Vantaloop",
+      "role": "AI Engineer, Agents",
+      "location": "Americas",
+      "required_skills": [
+        "LLM agents",
+        "agent reliability"
+      ],
+      "required_experience": "3+ years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 100000.0,
+      "salary_max_usd": 125000.0
+    },
+    {
+      "post_id": "syn_095",
+      "job_id": "syn_095:0",
+      "content": "Rivulytic | Product Manager, AI | Remote (Americas) | Full-time | $160k-$210k\n\nRivulytic builds LLM agents that screen candidates and schedule interviews for high-volume hiring teams. Our agents run thousands of candidate conversations a day across retail, logistics and healthcare employers.\n\nWe're hiring a Product Manager to own the roadmap for our LLM agent product. You'll decide which workflows the agents take on next, set the quality bar with our ML engineers, and work directly with recruiters to understand where the agents help and where they get in the way. This is a product role. You won't be building the agents yourself, though you should be comfortable reading eval reports and agent traces.\n\nWe're looking for 3+ years of product management, ideally on an AI or automation product. The team is remote across the Americas.\n\nApply at rivulytic.example/jobs.",
+      "url": null,
+      "company": "Rivulytic",
+      "role": "Product Manager, AI",
+      "location": "Americas",
+      "required_skills": [
+        "Product management",
+        "Roadmap ownership",
+        "Reading evaluation reports and agent traces"
+      ],
+      "required_experience": "3+ years of product management; ideally on an AI or automation product",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 160000.0,
+      "salary_max_usd": 210000.0
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "content": "Veloloop | Principal LLM Engineer | REMOTE (US) | Full-time | $200k-$260k\n\nAbout us\nVeloloop builds agents for manufacturers that handle purchase orders, supplier communication and production-schedule changes. Our agents use tool calls to work inside ERP, MES and email systems, and they now handle about a third of our customers' routine planning work.\n\nThe role\nWe're hiring a Principal LLM Engineer to lead how we build agentic workflows with tool calling for manufacturing customers. This is a principal-level role. You'll set the architecture for our agents (planning, tool design, memory, and verification), decide where agents should and shouldn't act on their own, and define the evaluation standards every agent must meet before it reaches a customer. You'll lead through design reviews and mentoring as much as through code, and you'll be the technical voice in conversations with our largest customers.\n\nAbout you\n- Principal-level experience: many years building and leading production ML or LLM systems\n- A record of setting technical direction across multiple teams\n- Comfort explaining technical risk to non-technical executives\n\nBenefits\nFully remote in the US. Pay is $200k-$260k plus significant equity, full health coverage, and a yearly offsite.\n\nApply at veloloop.example/careers.",
+      "url": null,
+      "company": "Veloloop",
+      "role": "Principal LLM Engineer",
+      "location": "US",
+      "required_skills": [
+        "LLM systems",
+        "agentic workflows",
+        "tool calling",
+        "agent architecture",
+        "planning",
+        "tool design",
+        "memory",
+        "verification",
+        "agent evaluation",
+        "production ML systems",
+        "technical leadership",
+        "technical risk communication"
+      ],
+      "required_experience": "Principal-level experience; many years building and leading production ML or LLM systems",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": 200000.0,
+      "salary_max_usd": 260000.0
+    },
+    {
+      "post_id": "syn_078",
+      "job_id": "syn_078:0",
+      "content": "Nimbomint | Staff Applied Scientist | REMOTE (US) | Full-time | $145k-$190k\n\nNimbomint builds AI recruiting tools for large employers: candidate matching, interview summaries and an assistant that answers candidates' questions around the clock. Our models handle millions of requests a week, and inference cost now drives our margins.\n\nWe're hiring a Staff Applied Scientist to optimize LLM inference and serving for our HR and recruiting product. You'll lead the technical strategy for how we serve models: deciding what runs on our GPUs versus hosted APIs, designing distillation and quantization programs, and setting latency and cost targets for every team that ships an LLM feature.\n\nWhat you'll do:\n- Lead serving architecture and model-routing decisions across the company\n- Drive distillation of large models into smaller ones that run cheaper\n- Mentor scientists and engineers, and review their designs\n- Work with finance on cost forecasts as usage grows\n\nWhat we look for:\n- Staff level, with 9+ years of experience in applied ML and production systems\n- A history of leading cross-team technical efforts\n- Deep familiarity with serving frameworks and GPU economics\n\nWe're fully remote in the US. Pay is $145k-$190k base plus a substantial equity grant.\n\nApply at nimbomint.example/careers.",
+      "url": null,
+      "company": "Nimbomint",
+      "role": "Staff Applied Scientist",
+      "location": "US",
+      "required_skills": [
+        "Applied machine learning",
+        "Production systems",
+        "Cross-team technical leadership",
+        "Model serving frameworks",
+        "GPU economics",
+        "LLM inference and serving",
+        "Model distillation",
+        "Quantization"
+      ],
+      "required_experience": "9+ years of experience in applied ML and production systems",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 9.0,
+      "salary_min_usd": 145000.0,
+      "salary_max_usd": 190000.0
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "content": "Tesselstead | Senior ML Engineer | Remote, anywhere in the US | Full-time | $160k-$210k\n\nHi HN, I'm Priya, head of engineering at Tesselstead.\n\nWe run a freight marketplace where shippers post loads and carriers search for them. Carriers search with messy queries (\"dry van chicago to atlanta tomorrow, no touch\"), and today our search ranking is mostly hand-tuned rules. That's what this hire will fix.\n\nYou'll build our search ranking models: query understanding, learning-to-rank on clicks and bookings, and the offline and online evaluation to know we're improving. You'll own the ranking service as well, so latency and reliability are yours too. At some point we might experiment with LLMs for query rewriting, but that's a maybe for next year, not the job.\n\nWe're looking for someone mid-to-senior (3-6 years) who has shipped ranking or search models in production and can tell a real improvement from noise in A/B results.\n\nThe team of nine is remote across the US. We meet in person twice a year, usually in Chicago. Pay is $160k-$210k, plus equity and good health coverage.\n\nEmail me at priya@tesselstead.example with a link to your resume and a sentence about the best ranking problem you've worked on.",
+      "url": null,
+      "company": "Tesselstead",
+      "role": "Senior ML Engineer",
+      "location": "US",
+      "required_skills": [
+        "Search ranking models",
+        "Query understanding",
+        "Learning-to-rank",
+        "Offline and online evaluation",
+        "A/B testing",
+        "Production ranking or search models",
+        "Ranking service ownership",
+        "Latency and reliability"
+      ],
+      "required_experience": "3-6 years",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 160000.0,
+      "salary_max_usd": 210000.0
+    },
+    {
+      "post_id": "syn_081",
+      "job_id": "syn_081:0",
+      "content": "Junomint | Staff Applied AI Engineer | REMOTE (Worldwide) | Full-time | $145k-$190k\n\nAbout us\nJunomint fine-tunes and serves open-weight LLMs for banks and lenders that can't send data to hosted APIs.\n\nThe role\nThis is a staff-level role (10+ years of experience). You'll set technical direction for our fine-tuning and serving stack, including distributed training, evaluation, and multi-tenant inference, and mentor the engineers building it.\n\nAbout you\nA long track record leading ML systems in production, ideally in regulated industries.\n\nRemote from anywhere. Apply at junomint.example/careers.",
+      "url": null,
+      "company": "Junomint",
+      "role": "Staff Applied AI Engineer",
+      "location": "Worldwide",
+      "required_skills": [
+        "fine-tuning",
+        "distributed training",
+        "model evaluation",
+        "multi-tenant inference",
+        "ML systems in production",
+        "technical leadership",
+        "mentoring"
+      ],
+      "required_experience": "10+ years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 10.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "content": "Sablestead | accounting | hiring two engineers\n\nHey HN, I'm the founder of Sablestead. Month-end close at most companies is still a pile of spreadsheets and Slack threads. We build agentic workflows that reconcile accounts, chase missing receipts and draft journal entries, calling into ERPs, bank feeds and expense tools along the way.\n\nLLM Engineer: Onsite, San Francisco, CA. $170k-$210k, full-time, senior level. You'd design the agents themselves: tool calling, planning, and the checks that keep an agent from posting a wrong entry. This role works from our SF office with the rest of the agent team.\n\nFrontend Engineer: REMOTE (US). $160k-$210k, full-time. You'd build the React dashboard where controllers review and approve what the agents did. This is our only remote role right now.\n\nEmail me at founder@sablestead.example and say which role you're interested in.",
+      "url": null,
+      "company": "Sablestead",
+      "role": "LLM Engineer",
+      "location": "San Francisco, CA",
+      "required_skills": [
+        "tool calling",
+        "planning"
+      ],
+      "required_experience": "Senior level",
+      "remote_policy": "onsite",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:1",
+      "content": "Sablestead | accounting | hiring two engineers\n\nHey HN, I'm the founder of Sablestead. Month-end close at most companies is still a pile of spreadsheets and Slack threads. We build agentic workflows that reconcile accounts, chase missing receipts and draft journal entries, calling into ERPs, bank feeds and expense tools along the way.\n\nLLM Engineer: Onsite, San Francisco, CA. $170k-$210k, full-time, senior level. You'd design the agents themselves: tool calling, planning, and the checks that keep an agent from posting a wrong entry. This role works from our SF office with the rest of the agent team.\n\nFrontend Engineer: REMOTE (US). $160k-$210k, full-time. You'd build the React dashboard where controllers review and approve what the agents did. This is our only remote role right now.\n\nEmail me at founder@sablestead.example and say which role you're interested in.",
+      "url": null,
+      "company": "Sablestead",
+      "role": "Frontend Engineer",
+      "location": "US",
+      "required_skills": [
+        "React"
+      ],
+      "required_experience": null,
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "content": "Corvimint | LLM Engineer | Remote (US or Canada) | Fixed-term 12-month contract | $180k-$240k\n\nCorvimint builds production LLM agents that automate cybersecurity workflows for mid-size security operations teams. Our agents triage alerts, pull context from SIEM, EDR and identity tools, decide whether an alert needs a human, and draft incident reports. Analysts at 60 companies rely on them every day.\n\nWe're hiring an LLM Engineer on a fixed-term 12-month contract to build a new generation of these agents. We've secured funding for a specific program: extending our agents from triage into containment actions such as isolating hosts and disabling accounts, with human approval built in.\n\nWhat you'll do:\n- Design agent loops and tool interfaces for containment actions in security tools\n- Build guardrails and approval flows so agents never act beyond their permissions\n- Build evaluation sets from replayed real incidents and measure agent decisions against analyst decisions\n- Work closely with our detection engineers and with customers in the design-partner program\n\nWhat we look for:\n- 4+ years of experience building ML or LLM systems in production\n- Familiarity with security operations is a strong plus\n- Careful engineering habits; mistakes in this domain are expensive\n\nAbout the contract: this is a fixed-term 12-month engagement, paid at an annualized $180k-$240k. It is tied to the program's funding and isn't guaranteed to become permanent.\n\nRemote across the US and Canada. Apply at corvimint.example/careers.",
+      "url": null,
+      "company": "Corvimint",
+      "role": "LLM Engineer",
+      "location": "US or Canada",
+      "required_skills": [
+        "Building ML or LLM systems in production",
+        "Designing agent loops and tool interfaces",
+        "Building guardrails and approval flows",
+        "Creating evaluation sets and measuring agent decisions"
+      ],
+      "required_experience": "4+ years of experience building ML or LLM systems in production",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 4.0,
+      "salary_min_usd": 180000.0,
+      "salary_max_usd": 240000.0
+    },
+    {
+      "post_id": "syn_094",
+      "job_id": "syn_094:0",
+      "content": "Tesselbeam | Frontend Engineer | Remote, anywhere in the US | Full-time | $160k-$210k\n\nHi HN, I'm Marco, co-founder at Tesselbeam. Our RAG-based assistant answers questions for property managers: lease terms, maintenance history, local rules. The retrieval side is in good shape. The UI is not. I need a Frontend Engineer to build the chat UI in React: streaming answers, inline citations that open the source document, and a review mode for managers. You'd need 3+ years of experience. Fully remote within the US. Email marco@tesselbeam.example.",
+      "url": null,
+      "company": "Tesselbeam",
+      "role": "Frontend Engineer",
+      "location": "United States",
+      "required_skills": [
+        "React"
+      ],
+      "required_experience": "3+ years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 160000.0,
+      "salary_max_usd": 210000.0
+    },
+    {
+      "post_id": "syn_008",
+      "job_id": "syn_008:0",
+      "content": "Junogrid | Research Engineer | REMOTE (US) | Full-time | $145k-$190k\n\nJunogrid builds AI teaching assistants for school districts. Our agents grade short-answer homework, draft feedback, and update the gradebook through tool calls into learning-management systems.\n\nWe're hiring a Research Engineer to lead how we ship agentic workflows with tool calling for education customers. You'll design agent architectures, decide how agents plan and verify their work, and set the evaluation standards the rest of the team follows. You'll work with teachers on our advisory board and with a team of five engineers.\n\nThis role requires 12+ years of experience, including several years leading ML or applied research teams. Fully remote in the US. Apply at junogrid.example/careers.",
+      "url": null,
+      "company": "Junogrid",
+      "role": "Research Engineer",
+      "location": "US",
+      "required_skills": [
+        "Agentic workflows",
+        "Tool calling",
+        "Agent architecture design",
+        "Agent planning and verification",
+        "Evaluation standards",
+        "ML or applied research team leadership"
+      ],
+      "required_experience": "12+ years of experience, including several years leading ML or applied research teams",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 12.0,
+      "salary_min_usd": 145000.0,
+      "salary_max_usd": 190000.0
+    },
+    {
+      "post_id": "syn_060",
+      "job_id": "syn_060:0",
+      "content": "Orrinmint | insurance | hiring\n\nAbout us\nOrrinmint builds LLM agents that automate insurance workflows for European carriers: claims intake, document checks, and drafting settlement letters. Our agents run inside the claims systems of four insurers in Germany and Austria.\n\nResearch Engineer (Hybrid, Berlin, Germany; full-time; senior level)\nYou'll build production LLM agents for claims handling. That means designing tool interfaces to legacy policy and claims systems, building planning and verification steps so agents don't settle the wrong amount, and running the evaluation sets our claims experts maintain. You'll prototype new agent techniques from recent papers and bring the ones that work into production. You'll be in our Berlin office three days a week.\n\nFrontend Engineer (REMOTE (US); full-time)\nYou'll build the review interface adjusters use to approve or correct what agents did. This role is remote for people based in the US, and it works closely with the Berlin team during overlapping hours.\n\nAbout you\nFor both roles, we value clear writing, careful testing, and curiosity about how insurance actually works.\n\nApply at orrinmint.example/jobs and tell us which role you want.",
+      "url": null,
+      "company": "Orrinmint",
+      "role": "Research Engineer",
+      "location": "Berlin, Germany",
+      "required_skills": [
+        "Production LLM agents",
+        "Tool interface design",
+        "Legacy policy and claims systems",
+        "Agent planning and verification",
+        "Evaluation of LLM agents",
+        "Prototyping agent techniques"
+      ],
+      "required_experience": "Senior level",
+      "remote_policy": "hybrid",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_060",
+      "job_id": "syn_060:1",
+      "content": "Orrinmint | insurance | hiring\n\nAbout us\nOrrinmint builds LLM agents that automate insurance workflows for European carriers: claims intake, document checks, and drafting settlement letters. Our agents run inside the claims systems of four insurers in Germany and Austria.\n\nResearch Engineer (Hybrid, Berlin, Germany; full-time; senior level)\nYou'll build production LLM agents for claims handling. That means designing tool interfaces to legacy policy and claims systems, building planning and verification steps so agents don't settle the wrong amount, and running the evaluation sets our claims experts maintain. You'll prototype new agent techniques from recent papers and bring the ones that work into production. You'll be in our Berlin office three days a week.\n\nFrontend Engineer (REMOTE (US); full-time)\nYou'll build the review interface adjusters use to approve or correct what agents did. This role is remote for people based in the US, and it works closely with the Berlin team during overlapping hours.\n\nAbout you\nFor both roles, we value clear writing, careful testing, and curiosity about how insurance actually works.\n\nApply at orrinmint.example/jobs and tell us which role you want.",
+      "url": null,
+      "company": "Orrinmint",
+      "role": "Frontend Engineer",
+      "location": "US",
+      "required_skills": [
+        "Frontend engineering",
+        "Building review interfaces"
+      ],
+      "required_experience": null,
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0",
+      "content": "Quillforge | Machine Learning Engineer | Remote (US only) | Full-time | Equity only (pre-seed)\n\nQuillforge automates the slowest parts of recruiting: screening inbound applicants, scheduling interviews across five calendars, and chasing hiring managers for feedback. We build agentic workflows with tool calling for HR and recruiting teams. Our agents work inside the applicant tracking systems, email and calendar tools teams already use.\n\nWe're a pre-seed company of three: two founders and one engineer. We have six design partners using the product weekly, and we're raising our seed round now.\n\nWhat you'll do:\n- Design and build agents that call ATS, calendar and email APIs to move candidates through a pipeline\n- Build the evaluation and tracing setup that tells us when an agent made a bad decision\n- Talk to recruiters directly and turn what you hear into product changes\n\nWho we're looking for:\n- Senior level, with experience shipping ML or LLM systems to production\n- Comfortable with ambiguity and with doing whatever the company needs that week\n\nCompensation: this role is equity only until we close our seed round. We're being upfront about that. The equity grant is meaningful, and we'll talk through the numbers on the first call.\n\nWe're fully remote, but we can only hire people based in the US for now.\n\nReach out at founders@quillforge.example.",
+      "url": null,
+      "company": "Quillforge",
+      "role": "Machine Learning Engineer",
+      "location": "US",
+      "required_skills": [
+        "Machine learning",
+        "LLM systems",
+        "Production ML/LLM systems",
+        "Agentic workflows",
+        "Tool calling",
+        "ATS, calendar, and email APIs"
+      ],
+      "required_experience": "Senior level; experience shipping ML or LLM systems to production",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_084",
+      "job_id": "syn_084:0",
+      "content": "Velostead | AI Engineer, Agents | Remote, anywhere in the US | Contract (6 months) | $140k-$180k + equity (annualized)\n\nHi HN, I'm Tom, CTO at Velostead. We build agents for real-estate brokerages: transaction checklists, document review and client follow-ups. Before a big launch, we need someone senior to own the evaluation framework for our LLM features: eval sets built with brokers, regression tests on every prompt change, and release reports.\n\nThis is a 6-month contract, paid at an annualized $140k-$180k, plus a small equity grant. It's fully remote in the US. If you've built LLM evals that caught real problems, email me at tom@velostead.example.",
+      "url": null,
+      "company": "Velostead",
+      "role": "AI Engineer, Agents",
+      "location": "US",
+      "required_skills": [
+        "LLM evaluation frameworks",
+        "evaluation sets",
+        "regression testing",
+        "prompt testing",
+        "release reporting"
+      ],
+      "required_experience": "Senior-level experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": 140000.0,
+      "salary_max_usd": 180000.0
+    },
+    {
+      "post_id": "syn_045",
+      "job_id": "syn_045:0",
+      "content": "Kestraforge | Applied Scientist | Remote (US only) | Full-time | $200k-$260k\n\nI'm the head of risk at Kestraforge. We process card payments for online merchants, and I'm hiring an Applied Scientist to build our fraud detection models on tabular transaction data: gradient-boosted trees, graph features, and the real-time scoring service behind them. 4+ years of experience. Remote, US only. Email me: risk@kestraforge.example",
+      "url": null,
+      "company": "Kestraforge",
+      "role": "Applied Scientist",
+      "location": "US only",
+      "required_skills": [
+        "fraud detection models",
+        "tabular transaction data",
+        "gradient-boosted trees",
+        "graph features",
+        "real-time scoring"
+      ],
+      "required_experience": "4+ years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 4.0,
+      "salary_min_usd": 200000.0,
+      "salary_max_usd": 260000.0
+    },
+    {
+      "post_id": "syn_011",
+      "job_id": "syn_011:0",
+      "content": "Vantamint | Staff Machine Learning Engineer | Remote (Americas) | Full-time | $160k-$210k\n\nHi HN, I'm Chris, CTO of Vantamint. We build AI that reads invoices, receipts and bank statements for accounting firms, and our LLM inference bill is now our second-largest cost. I'm hiring a Staff ML Engineer (10+ years) to own how we optimize LLM inference and serving across the product: batching, caching, quantization and model routing, plus the roadmap for the team doing that work. Remote anywhere in the Americas. Email chris@vantamint.example.",
+      "url": null,
+      "company": "Vantamint",
+      "role": "Staff Machine Learning Engineer",
+      "location": "Americas",
+      "required_skills": [
+        "LLM inference optimization",
+        "LLM serving",
+        "batching",
+        "caching",
+        "quantization",
+        "model routing",
+        "team roadmap planning"
+      ],
+      "required_experience": "10+ years",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 10.0,
+      "salary_min_usd": 160000.0,
+      "salary_max_usd": 210000.0
+    },
+    {
+      "post_id": "syn_017",
+      "job_id": "syn_017:0",
+      "content": "Zephyloop | LLM Engineer | Onsite, Toronto, Canada | Full-time\n\nHi HN, I'm Leah, CTO of Zephyloop. We fine-tune and serve open-weight LLMs in production for real-estate brokerages, powering listing descriptions and buyer Q&A. I'm hiring an LLM Engineer, senior (5+ years), to own our fine-tuning and serving stack. The role is onsite in Toronto, and we're not able to hire US-based candidates. Email leah@zephyloop.example.",
+      "url": null,
+      "company": "Zephyloop",
+      "role": "LLM Engineer",
+      "location": "Toronto, Canada",
+      "required_skills": [
+        "LLM fine-tuning",
+        "LLM serving"
+      ],
+      "required_experience": "5+ years",
+      "remote_policy": "onsite",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_036",
+      "job_id": "syn_036:0",
+      "content": "Tarnlytic | Applied AI Engineer | Remote (EU only) | Full-time | $150k-$200k\n\nAbout us\nTarnlytic builds LLM features for banks and payment companies: transaction explanations, dispute summaries, and a support copilot for operations teams.\n\nThe role\nYou'll own the evaluation framework for our LLM features: offline eval sets built with domain experts, regression tests that run on every prompt or model change, and the reports that decide whether a release ships. You'll also build tools that turn production failures into new test cases.\n\nAbout you\n- 4+ years of experience in ML or applied AI engineering\n- You've built evaluation pipelines for LLM systems and know where automatic metrics mislead\n\nLocation\nWe're remote, but we can only hire people who live in the EU, because of our banking customers' data-residency rules. Compensation is $150k-$200k equivalent, paid in EUR.\n\nApply at tarnlytic.example/careers.",
+      "url": null,
+      "company": "Tarnlytic",
+      "role": "Applied AI Engineer",
+      "location": "Remote (EU only)",
+      "required_skills": [
+        "ML or applied AI engineering",
+        "LLM evaluation pipelines",
+        "Understanding of the limitations of automatic metrics"
+      ],
+      "required_experience": "4+ years of experience in ML or applied AI engineering",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 4.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_006",
+      "job_id": "syn_006:0",
+      "content": "Tesselwise | LLM Engineer | Onsite, Bangalore, India | Full-time\n\nTesselwise builds study assistants for Indian engineering and medical entrance-exam students. Our app answers questions from textbooks, coaching notes and past papers, and it has to be right, because students trust it the night before an exam.\n\nWe're hiring an LLM Engineer to build RAG pipelines over those large education document collections. You'll own parsing of scanned textbooks and handwritten notes, chunking that respects equations and diagrams, hybrid retrieval in English and Hindi, and answer generation that cites the exact page. You'll also set up the evaluation sets we use with our subject-matter teachers.\n\nWe want 4+ years of experience, with at least one retrieval or search system shipped to real users. Strong Python is required; experience with multilingual embeddings is a plus.\n\nThe role is onsite at our Koramangala office in Bangalore, five days a week. We're a team of 35 and growing quickly, with lunch provided, health insurance for you and your family, and a generous learning budget.\n\nApply at tesselwise.example/careers with your resume and a short note on a retrieval problem you've solved.",
+      "url": null,
+      "company": "Tesselwise",
+      "role": "LLM Engineer",
+      "location": "Koramangala, Bangalore, India",
+      "required_skills": [
+        "Python",
+        "RAG pipelines",
+        "retrieval or search systems"
+      ],
+      "required_experience": "4+ years of experience, including at least one retrieval or search system shipped to real users",
+      "remote_policy": "onsite",
+      "filter_reason": "",
+      "min_experience_years": 4.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "content": "Corvistead | ML Engineer, Platform | REMOTE (US) | Full-time | $130k-$165k\n\nCorvistead builds analytics for law firms: matter profitability, billing forecasts, and staffing models. We have about 30 models in production, mostly gradient-boosted trees and some deep learning, and the infrastructure around them has not kept up.\n\nWe're hiring an ML Engineer to build our ML platform: the feature store, training pipelines, model registry, and deployment tooling our data scientists use every day. This is not an LLM role. Our models are classic predictive models, and your job is to make training and deploying them boring and reliable.\n\nWhat you'll do:\n- Design and build a feature store shared across teams, with point-in-time correct training data\n- Turn ad hoc training notebooks into reproducible pipelines with tracking and lineage\n- Own the model registry and promotion flow from experiment to production\n- Set up monitoring for data drift and model performance\n- Help data scientists ship faster by removing toil\n\nWhat we look for:\n- Mid-to-senior level (3-6 years) in ML engineering or data infrastructure\n- Experience with tools such as Feast, MLflow, Airflow or Dagster, and Kubernetes\n- Strong Python and SQL\n\nWe're fully remote within the US. Compensation is $130k-$165k plus equity and full benefits.\n\nApply at corvistead.example/careers.",
+      "url": null,
+      "company": "Corvistead",
+      "role": "ML Engineer, Platform",
+      "location": "US",
+      "required_skills": [
+        "Feast",
+        "MLflow",
+        "Airflow or Dagster",
+        "Kubernetes",
+        "Python",
+        "SQL"
+      ],
+      "required_experience": "3-6 years in ML engineering or data infrastructure",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 130000.0,
+      "salary_max_usd": 165000.0
+    },
+    {
+      "post_id": "syn_026",
+      "job_id": "syn_026:0",
+      "content": "Corvivane | AI Engineer, Agents | Remote (UK only) | Full-time | $180k-$240k\n\nAbout us\nCorvivane builds AI tooling for biotech labs: protocol assistants, sample tracking and an agent that plans experiments.\n\nThe role\nYou'll optimize LLM inference and serving for our biotech product: batching, caching, quantization, and routing between models so our agents respond fast and cost less. You'll also own the load tests and dashboards that keep us honest.\n\nAbout you\n5+ years building ML systems, with production model-serving experience.\n\nLocation\nRemote, but only for people based in the UK. Pay is $180k-$240k equivalent, paid in GBP. Apply at corvivane.example/careers.",
+      "url": null,
+      "company": "Corvivane",
+      "role": "AI Engineer, Agents",
+      "location": "UK",
+      "required_skills": [
+        "ML systems",
+        "Production model serving",
+        "LLM inference and serving optimization",
+        "Batching",
+        "Caching",
+        "Quantization",
+        "Model routing",
+        "Load testing",
+        "Dashboards"
+      ],
+      "required_experience": "5+ years building ML systems, with production model-serving experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "content": "Fenwilytic | Applied AI Engineer | Remote (US or Canada) | Full-time | $160k-$210k\n\nFenwilytic builds software for outpatient clinics. Front-desk teams spend hours on insurance eligibility checks, referral faxes and prior-auth paperwork, and our product takes that work off their plate.\n\nWe're hiring an Applied AI Engineer to design and ship agentic workflows for our healthcare customers. Day to day that means building agents that call tools (payer portals, EHR APIs, our own scheduling service), handling the messy failure cases, and getting those agents into production where clinics depend on them every morning. You'll work closely with our clinical ops lead and two other engineers.\n\nYou can live anywhere in the US or Canada; the team is fully distributed and meets in person twice a year.\n\nTo apply, email jobs@fenwilytic.example with a few lines about an agent or tool-using system you've shipped.",
+      "url": null,
+      "company": "Fenwilytic",
+      "role": "Applied AI Engineer",
+      "location": "US or Canada",
+      "required_skills": [
+        "Agentic workflows",
+        "Tool-using AI agents",
+        "Production deployment"
+      ],
+      "required_experience": null,
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_023",
+      "job_id": "syn_023:0",
+      "content": "Aldolytic | Developer Advocate | REMOTE (US) | Full-time | $140k-$180k + equity\n\nAldolytic makes a RAG SDK for security teams. It indexes threat-intel feeds, vulnerability databases and internal runbooks so analysts can build their own assistants on top. Thousands of developers use our open-source SDK, and we want many more.\n\nWhat you'll do:\n- Write tutorials, sample apps and blog posts about building with our RAG SDK\n- Give talks and workshops at security and developer conferences\n- Run our Discord and GitHub discussions, and bring developer feedback back to the product team\n- Build demo integrations with popular SIEM and SOAR tools\n- Turn common support questions into documentation\n\nWhat we look for:\n- 5+ years of experience in developer advocacy, developer relations or software engineering\n- You can build real demo apps in Python and TypeScript\n- Strong writing and speaking; a portfolio of talks or posts helps\n- Interest in security; you don't need to be an expert\n\nWhat this role isn't: you won't own the retrieval engine or ML models. Our core engineering team does. Your job is to make developers successful with what we've built.\n\nFully remote in the US, with up to 25% travel for events. Pay is $140k-$180k plus equity.\n\nApply at aldolytic.example/careers.",
+      "url": null,
+      "company": "Aldolytic",
+      "role": "Developer Advocate",
+      "location": "US",
+      "required_skills": [
+        "Python",
+        "TypeScript",
+        "Strong writing",
+        "Public speaking",
+        "Interest in security"
+      ],
+      "required_experience": "5+ years of experience in developer advocacy, developer relations, or software engineering",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 140000.0,
+      "salary_max_usd": 180000.0
+    },
+    {
+      "post_id": "syn_002",
+      "job_id": "syn_002:0",
+      "content": "Bravagrid | Research Scientist (research only) | Remote (US only) | Full-time | $160k-$210k\n\nBravagrid runs a research group studying how LLMs reason about clinical evidence: whether they can weigh conflicting trial results, spot flawed study designs, and explain their uncertainty. We're funded by a mix of grants and a hospital-system partner, and our output is papers, benchmarks and open datasets.\n\nThis is a research-only role. You'll publish research on LLM reasoning in medicine, design new benchmarks, and present at venues like NeurIPS, ACL and ML4H. There is no production work and no product roadmap. If you want to ship systems to users, this isn't the role.\n\nWhat we look for:\n- Senior (5+ years of research experience, typically including a PhD)\n- A publication record in NLP, ML or clinical informatics\n- Comfort running large evaluation studies on open and closed models\n\nWe're remote, US only. Compensation is $160k-$210k plus a conference and compute budget.\n\nApply at bravagrid.example/research with a CV and two papers you're proud of.",
+      "url": null,
+      "company": "Bravagrid",
+      "role": "Research Scientist (research only)",
+      "location": "US only",
+      "required_skills": [
+        "Publication record in NLP, ML, or clinical informatics",
+        "Experience running large evaluation studies on open and closed models",
+        "LLM reasoning research"
+      ],
+      "required_experience": "5+ years of research experience; typically including a PhD",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 160000.0,
+      "salary_max_usd": 210000.0
+    },
+    {
+      "post_id": "syn_028",
+      "job_id": "syn_028:0",
+      "content": "Rivuloop | Data Analyst | REMOTE (US) | Full-time | $140k-$180k + equity\n\nRivuloop makes an AI assistant that answers customer-support tickets for subscription businesses. It resolves about 60% of tickets on its own, and our customers want to know exactly where it helps and where it doesn't.\n\nWe're hiring a Data Analyst to analyze product usage of our AI assistant and build the dashboards our customers and our own team rely on. You'll define metrics like deflection rate, time to resolution and escalation reasons, dig into why one customer's numbers look different from another's, and present findings to customer success and leadership.\n\nTo be clear about scope: you won't build or tune the assistant itself. Our ML team does that. You'll be the person who tells them, with data, what's working.\n\nWhat we look for:\n- 5+ years of experience in analytics, ideally at a B2B SaaS company\n- Excellent SQL; comfort with Python or R for deeper analysis\n- Experience with Looker, Mode, Hex or similar\n- The ability to explain a tricky metric to a non-technical customer\n\nWe're fully remote in the US. Compensation is $140k-$180k plus equity, health, dental and vision.\n\nApply at rivuloop.example/jobs with a short note about an analysis that changed a decision.",
+      "url": null,
+      "company": "Rivuloop",
+      "role": "Data Analyst",
+      "location": "US",
+      "required_skills": [
+        "SQL",
+        "Python or R",
+        "Looker, Mode, Hex, or similar",
+        "Explain complex metrics to non-technical customers"
+      ],
+      "required_experience": "5+ years of experience in analytics, ideally at a B2B SaaS company",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 140000.0,
+      "salary_max_usd": 180000.0
+    },
+    {
+      "post_id": "syn_074",
+      "job_id": "syn_074:0",
+      "content": "Fenwiloop | Senior ML Engineer | Remote (US or Canada) | Part-time, flexible hours | $140k-$180k + equity pro-rated\n\nI'm the CTO at Fenwiloop. We use LLMs to categorize transactions and draft month-end reports for accounting firms. I need a part-time engineer with flexible hours to optimize LLM inference and serving for our product. Mid-to-senior level (3-6 years). Remote across the US and Canada. Email cto@fenwiloop.example.",
+      "url": null,
+      "company": "Fenwiloop",
+      "role": "Senior ML Engineer",
+      "location": "US or Canada",
+      "required_skills": [
+        "LLM inference optimization",
+        "LLM serving"
+      ],
+      "required_experience": "3-6 years",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "content": "Bravastead | ML Engineer, Inference | Remote, anywhere in the US | $150k-$200k | bravastead.example/careers\n\nBravastead prices and underwrites small-commercial insurance policies. Brokers send us submissions as PDFs, emails and spreadsheets, and our LLM stack turns them into a quote in minutes instead of days. Volume has grown about 6x this year, and inference has become our biggest engineering problem.\n\nWhat you'll do:\n- Own the LLM serving layer: model routing, continuous batching, speculative decoding, and caching\n- Drive down p95 latency and GPU cost per submission without hurting extraction quality\n- Decide when to run open-weight models on our own GPUs and when to call hosted APIs\n- Build the dashboards and load tests that tell us whether a change actually helped\n- Work with our underwriting product team to understand which delays brokers actually feel\n\nWhat we look for:\n- 5+ years building ML systems, with real time spent on model serving in production\n- Comfort with vLLM, TensorRT-LLM, or similar, and with profiling GPU workloads\n- Good judgment about trade-offs between cost, latency and quality\n- Clear writing; we're remote, so most decisions happen in docs\n\nThe whole team works remotely from across the US. We pay $150k-$200k depending on experience, plus equity, medical, dental and a home-office budget.\n\nApply at bravastead.example/careers or email inference@bravastead.example.",
+      "url": null,
+      "company": "Bravastead",
+      "role": "ML Engineer, Inference",
+      "location": "US",
+      "required_skills": [
+        "ML systems",
+        "Production model serving",
+        "vLLM",
+        "TensorRT-LLM",
+        "GPU workload profiling",
+        "Model routing",
+        "Continuous batching",
+        "Speculative decoding",
+        "Caching"
+      ],
+      "required_experience": "5+ years building ML systems, including production model serving",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 150000.0,
+      "salary_max_usd": 200000.0
+    },
+    {
+      "post_id": "syn_034",
+      "job_id": "syn_034:0",
+      "content": "Pivowise | LLM Engineer | Remote (US or Canada) | Full-time | $145k-$190k\n\nI'm the founder of Pivowise. Freight forwarders drown in documents: bills of lading, customs forms, carrier contracts. We build RAG pipelines over those large logistics document collections so ops teams get answers with citations. I need an LLM Engineer with 8+ years of experience, which is a firm requirement for this role. Remote across the US and Canada. Email founder@pivowise.example.",
+      "url": null,
+      "company": "Pivowise",
+      "role": "LLM Engineer",
+      "location": "US or Canada",
+      "required_skills": [
+        "LLM engineering",
+        "RAG pipelines",
+        "working with large document collections"
+      ],
+      "required_experience": "8+ years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 8.0,
+      "salary_min_usd": 145000.0,
+      "salary_max_usd": 190000.0
+    },
+    {
+      "post_id": "syn_030",
+      "job_id": "syn_030:0",
+      "content": "Kestralytic | Site Reliability Engineer | Remote (US or Canada) | Full-time | $145k-$190k\n\nI'm the CTO at Kestralytic. We run LLM-powered bookkeeping for small businesses, and our infrastructure is starting to creak. I need an SRE to keep our Kubernetes clusters and CI healthy: on-call, incident reviews, Terraform, and faster deploys. You'd need 3+ years of experience. Remote across the US and Canada. Email me at cto@kestralytic.example.",
+      "url": null,
+      "company": "Kestralytic",
+      "role": "Site Reliability Engineer",
+      "location": "US or Canada",
+      "required_skills": [
+        "Kubernetes",
+        "CI",
+        "on-call",
+        "incident reviews",
+        "Terraform",
+        "faster deploys"
+      ],
+      "required_experience": "3+ years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_080",
+      "job_id": "syn_080:0",
+      "content": "Kestravane | Junior AI Engineer, Agents | Remote (US or Canada) | Full-time | $145k-$190k\n\nKestravane builds agents for general contractors. Our agents read RFIs, submittals and change orders, check them against drawings and specs, and update project-management tools through tool calls. Superintendents use them on job sites across the US and Canada.\n\nWe're hiring a junior engineer to join our agents team. This role is designed for someone with 1-2 years of experience who wants to grow into building agents in production.\n\nWhat you'll do:\n- Help ship agentic workflows with tool calling for our construction customers\n- Write and maintain integrations with tools like Procore and Autodesk\n- Add test cases to our evaluation suite whenever an agent makes a mistake in the field\n- Investigate agent traces and fix the bugs you find\n- Pair regularly with senior engineers on design and code review\n\nWhat we look for:\n- Junior level: 1-2 years of professional experience (internships count)\n- Solid Python and curiosity about LLMs\n- Willingness to learn how construction actually works; we'll send you to a job site in your first month\n\nWhat we offer:\n- Fully remote across the US and Canada\n- $145k-$190k plus equity\n- A dedicated mentor and a learning budget\n\nApply at kestravane.example/careers.",
+      "url": null,
+      "company": "Kestravane",
+      "role": "Junior AI Engineer, Agents",
+      "location": "US or Canada",
+      "required_skills": [
+        "Python",
+        "LLMs"
+      ],
+      "required_experience": "1-2 years of professional experience (internships count)",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 1.0,
+      "salary_min_usd": 145000.0,
+      "salary_max_usd": 190000.0
+    },
+    {
+      "post_id": "syn_047",
+      "job_id": "syn_047:0",
+      "content": "Sablelytic | healthcare | two openings\n\nSablelytic builds LLM agents that automate healthcare workflows for NHS trusts and private clinics: referral triage, discharge summaries, and appointment follow-ups.\n\nApplied Scientist (Onsite, London, UK, full-time, 3+ years of experience): you'll build our production agents, including tool calling against hospital systems, clinical safety checks, and the evaluation sets our clinicians review. This role is based in our London office five days a week.\n\nFrontend Engineer (REMOTE (US), full-time): you'll build the clinician-facing web app where staff review and approve agent actions. This role is remote for people based in the US.\n\nApply at sablelytic.example/careers and mention the role in your subject line.",
+      "url": null,
+      "company": "Sablelytic",
+      "role": "Applied Scientist",
+      "location": "London, UK",
+      "required_skills": [
+        "LLM agents",
+        "tool calling",
+        "clinical safety checks",
+        "evaluation sets"
+      ],
+      "required_experience": "3+ years of experience",
+      "remote_policy": "onsite",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_047",
+      "job_id": "syn_047:1",
+      "content": "Sablelytic | healthcare | two openings\n\nSablelytic builds LLM agents that automate healthcare workflows for NHS trusts and private clinics: referral triage, discharge summaries, and appointment follow-ups.\n\nApplied Scientist (Onsite, London, UK, full-time, 3+ years of experience): you'll build our production agents, including tool calling against hospital systems, clinical safety checks, and the evaluation sets our clinicians review. This role is based in our London office five days a week.\n\nFrontend Engineer (REMOTE (US), full-time): you'll build the clinician-facing web app where staff review and approve agent actions. This role is remote for people based in the US.\n\nApply at sablelytic.example/careers and mention the role in your subject line.",
+      "url": null,
+      "company": "Sablelytic",
+      "role": "Frontend Engineer",
+      "location": "US",
+      "required_skills": [
+        "Frontend engineering",
+        "clinician-facing web app development"
+      ],
+      "required_experience": null,
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_033",
+      "job_id": "syn_033:0",
+      "content": "Corviforge | Senior ML Engineer | Remote (Germany only) | Full-time | $160k-$210k\n\nAbout us\nCorviforge builds document assistants for German public-sector agencies: benefit applications, permit requests and citizen correspondence. Everything runs in German data centers, and our customers care a lot about speed and cost.\n\nThe role\nYou'll optimize LLM inference and serving for our government product. That includes running open-weight models on our own GPUs, continuous batching, quantization, KV-cache management, and routing requests between models of different sizes. You'll build load tests and dashboards for latency and cost per request, and you'll work with our security team because every change has to pass public-sector compliance review.\n\nAbout you\n- Mid-to-senior level (3-6 years), with production model-serving experience\n- Experience with vLLM, TGI or similar\n- German is helpful but not required; our engineering team works in English\n\nLocation\nFully remote, but you must live in Germany. We only employ people through our German entity. Pay is $160k-$210k equivalent in EUR.\n\nApply at corviforge.example/careers.",
+      "url": null,
+      "company": "Corviforge",
+      "role": "Senior ML Engineer",
+      "location": "Germany",
+      "required_skills": [
+        "Production model-serving",
+        "vLLM, TGI, or similar",
+        "LLM inference and serving optimization",
+        "Open-weight models on GPUs",
+        "Continuous batching",
+        "Quantization",
+        "KV-cache management",
+        "Model request routing",
+        "Load testing",
+        "Latency and cost-per-request dashboards"
+      ],
+      "required_experience": "Mid-to-senior level (3-6 years), with production model-serving experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "content": "Bravaforge | Senior ML Engineer | Hybrid, New York, NY (3 days/week in office) | Full-time | $150k-$200k\n\nBravaforge powers checkout and post-purchase support for about 900 online stores. Shoppers ask where their order is, want to swap a size, or need a refund, and our agents handle most of that without a human.\n\nAs a Senior ML Engineer you'll design and ship agentic workflows with tool calling for our e-commerce customers. The agents call order-management systems, shipping carriers and payment processors, so most of the job is making them reliable: structured tool schemas, retries, guardrails, and graceful hand-off to a human when the agent is unsure. You'll also build the traces and replay tools we use to debug bad conversations.\n\nYou should have 3+ years of experience building and shipping ML or LLM systems. Python is our main language; we use Postgres, Temporal and a mix of hosted and open-weight models.\n\nThe team works from our Flatiron office Tuesday through Thursday and from home the rest of the week. Pay is $150k-$200k plus equity, full benefits, and a yearly learning budget.\n\nWe're a team of 22 and profitable. Interviews: a call with me, a take-home based on a real agent bug, and a half-day onsite.\n\nApply: bravaforge.example/careers",
+      "url": null,
+      "company": "Bravaforge",
+      "role": "Senior ML Engineer",
+      "location": "New York, NY",
+      "required_skills": [
+        "ML or LLM systems",
+        "Python",
+        "Postgres",
+        "Temporal",
+        "agentic workflows",
+        "tool calling"
+      ],
+      "required_experience": "3+ years of experience building and shipping ML or LLM systems",
+      "remote_policy": "hybrid",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 150000.0,
+      "salary_max_usd": 200000.0
+    },
+    {
+      "post_id": "syn_067",
+      "job_id": "syn_067:0",
+      "content": "Aldovane | AI Engineer, Agents | Remote (US only) | Full-time | $180k-$240k\n\nAbout us\nAldovane builds AI agents for state and local governments: benefits eligibility, permit processing, and answering resident questions around the clock. Our agents run for seven state agencies, and response time matters to the people waiting on them.\n\nThe role\nYou'll optimize LLM inference and serving for our government product: model routing, batching, caching and quantization, all inside FedRAMP-authorized environments. You'll own the latency and cost targets for every agent we run.\n\nAbout you\nThis role requires 12+ years of experience, including deep production model-serving work and experience in regulated environments.\n\nRemote, US only. Apply at aldovane.example/careers.",
+      "url": null,
+      "company": "Aldovane",
+      "role": "AI Engineer, Agents",
+      "location": "US",
+      "required_skills": [
+        "LLM inference optimization",
+        "model serving",
+        "model routing",
+        "batching",
+        "caching",
+        "quantization",
+        "production model serving",
+        "experience in regulated environments",
+        "FedRAMP-authorized environments"
+      ],
+      "required_experience": "12+ years of experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 12.0,
+      "salary_min_usd": 180000.0,
+      "salary_max_usd": 240000.0
+    },
+    {
+      "post_id": "syn_064",
+      "job_id": "syn_064:0",
+      "content": "Marlostead | Senior ML Engineer | REMOTE (US) | Full-time | $150k-$200k\n\nMarlostead runs an AI coding assistant used by about 40,000 developers. Every keystroke can trigger a model call, so inference speed and cost are the product.\n\nWhat you'll do:\n- Optimize LLM inference and serving for our developer-tools product: batching, speculative decoding, quantization and caching\n- Own p50/p95 latency and GPU cost per request\n- Build the load tests and benchmarks we trust when making changes\n\nWhat we look for:\n- 7+ years of experience is required for this role, including production model serving\n- Deep knowledge of GPU performance and serving frameworks\n\nFully remote in the US. Apply at marlostead.example/careers.",
+      "url": null,
+      "company": "Marlostead",
+      "role": "Senior ML Engineer",
+      "location": "US",
+      "required_skills": [
+        "LLM inference and serving",
+        "Batching",
+        "Speculative decoding",
+        "Quantization",
+        "Caching",
+        "GPU performance",
+        "Serving frameworks",
+        "Production model serving",
+        "Load testing",
+        "Benchmarking"
+      ],
+      "required_experience": "7+ years of experience, including production model serving",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 7.0,
+      "salary_min_usd": 150000.0,
+      "salary_max_usd": 200000.0
+    },
+    {
+      "post_id": "syn_050",
+      "job_id": "syn_050:0",
+      "content": "Wrenlytic | Product Designer | REMOTE (US) | Full-time | $130k-$165k\n\nAbout us\nWrenlytic builds AI agents that help factory planners handle purchase orders, supplier delays and production changes.\n\nThe role\nYou'll design the UX for AI agent workflows: how planners hand tasks to an agent, review its work, see why it made a decision, and step in when it gets something wrong. You'll run research with plant staff, prototype in Figma, and work with engineers to ship. This is a design role; you won't build the agents.\n\nAbout you\nMid-to-senior level (3-6 years), with a portfolio showing complex B2B workflows. Experience designing for AI or automation products is a plus.\n\nFully remote in the US. Apply at wrenlytic.example/jobs.",
+      "url": null,
+      "company": "Wrenlytic",
+      "role": "Product Designer",
+      "location": "US",
+      "required_skills": [
+        "UX design",
+        "B2B workflow design",
+        "user research",
+        "Figma",
+        "prototyping"
+      ],
+      "required_experience": "Mid-to-senior level (3–6 years), with a portfolio showing complex B2B workflows",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 130000.0,
+      "salary_max_usd": 165000.0
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "content": "Yarrowise | ML Engineer | REMOTE (US) | Contract-to-hire | $145k-$190k\n\nAbout us\nYarrowise builds LLM tools for biotech research teams: literature Q&A, protocol drafting, and an assistant that answers questions about a lab's own experiment history. Scientists at 20 companies use it every day, and they notice immediately when an answer cites the wrong paper.\n\nThe role\nYou'll own the evaluation framework for our LLM features in biotech. That includes offline eval sets built with our in-house scientists, regression tests that run on every prompt or model change, LLM-as-judge setups checked against expert review, and the release reports that decide whether a new version ships. You'll also build tools that turn scientists' thumbs-down feedback into new test cases.\n\nAbout you\n- Senior (5+ years) in ML engineering, with LLM evaluation experience\n- Comfort reading scientific papers is a plus\n\nTerms\nThis role is contract-to-hire. We start with a three-month contract at an annualized $145k-$190k and convert to a permanent position if it's a good fit for both sides. Fully remote in the US.\n\nApply at yarrowise.example/careers.",
+      "url": null,
+      "company": "Yarrowise",
+      "role": "ML Engineer",
+      "location": "US",
+      "required_skills": [
+        "ML engineering",
+        "LLM evaluation"
+      ],
+      "required_experience": "Senior; 5+ years in ML engineering, with LLM evaluation experience",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 145000.0,
+      "salary_max_usd": 190000.0
+    },
+    {
+      "post_id": "syn_005",
+      "job_id": "syn_005:0",
+      "content": "Halcyloop | Principal Research Engineer | Remote (Americas) | Full-time | $160k-$210k\n\nHalcyloop powers product search and shopping assistants for large online retailers. Our RAG pipelines index tens of millions of product pages, reviews and manuals, and answer shoppers' questions in real time.\n\nWe're hiring a Principal Research Engineer to lead the next generation of these RAG pipelines over large e-commerce document collections. This is a principal-level role. You'll set the technical direction for retrieval and grounding across the company, decide which research ideas are worth productionizing, and mentor a team of eight engineers and scientists. You'll still write code, but your main impact will be through architecture and the people you guide.\n\nWhat you'll work on:\n- Retrieval architecture across hybrid search, learned sparse retrieval and reranking\n- Grounding and citation quality for answers that drive purchase decisions\n- Evaluation strategy that ties offline metrics to conversion\n\nWe expect principal-level experience: many years leading ML systems and teams at scale, with a public or internal track record to match.\n\nRemote anywhere in the Americas. Pay is $160k-$210k plus significant equity. Apply at halcyloop.example/careers.",
+      "url": null,
+      "company": "Halcyloop",
+      "role": "Principal Research Engineer",
+      "location": "Americas",
+      "required_skills": [
+        "RAG pipelines",
+        "Hybrid search",
+        "Learned sparse retrieval",
+        "Reranking",
+        "Grounding and citation quality",
+        "Evaluation strategy",
+        "ML systems leadership",
+        "Team mentorship"
+      ],
+      "required_experience": "Principal-level experience; many years leading ML systems and teams at scale",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": null,
+      "salary_min_usd": 160000.0,
+      "salary_max_usd": 210000.0
+    },
+    {
+      "post_id": "syn_085",
+      "job_id": "syn_085:0",
+      "content": "Rivuwise | Machine Learning Engineer | REMOTE (Worldwide) | Freelance / contract | $180k-$240k (annualized)\n\nRivuwise builds production LLM agents that automate construction workflows: reviewing submittals against specs, drafting RFIs, and tracking change orders through tool calls into project-management systems.\n\nWhat you'll do:\n- Build and improve agents that work inside Procore, email and document systems\n- Expand our evaluation suite with real project documents\n\nWhat we look for:\n- 3+ years of experience with ML or LLM systems in production\n- Comfort working independently as a freelance contractor\n\nTerms: freelance contract, billed monthly at an annualized $180k-$240k rate. Work from anywhere. Apply at rivuwise.example/contractors.",
+      "url": null,
+      "company": "Rivuwise",
+      "role": "Machine Learning Engineer",
+      "location": "Worldwide",
+      "required_skills": [
+        "Machine learning",
+        "LLM systems",
+        "Production ML/LLM systems",
+        "Independent freelance contracting"
+      ],
+      "required_experience": "3+ years of experience with ML or LLM systems in production",
+      "remote_policy": "remote",
+      "filter_reason": "",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 180000.0,
+      "salary_max_usd": 240000.0
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "content": "Junopath | Applied Scientist | Hybrid, Seattle, WA (2 days/week in office) | Full-time\n\nJunopath builds an internal search and Q&A assistant for engineering organizations. It reads design docs, runbooks, code comments and incident reports, and answers questions like \"why did we pick this queue?\" with links to the source.\n\nWhat you'll do:\n- Build and improve the RAG pipelines behind the assistant: indexing large document collections, retrieval, reranking, and grounded generation\n- Design experiments to measure answer quality and turn the results into product changes\n- Work with two engineers and a designer on what users see\n\nWhat we look for:\n- 4+ years of experience in applied ML, ideally with retrieval or search\n- Strong Python and solid experimental habits\n\nWe're in Seattle's South Lake Union and work from the office two days a week.\n\nApply at junopath.example/careers.",
+      "url": null,
+      "company": "Junopath",
+      "role": "Applied Scientist",
+      "location": "Seattle, WA",
+      "required_skills": [
+        "Applied machine learning",
+        "Retrieval or search",
+        "Python",
+        "Experimental design"
+      ],
+      "required_experience": "4+ years of experience in applied ML, ideally with retrieval or search",
+      "remote_policy": "hybrid",
+      "filter_reason": "",
+      "min_experience_years": 4.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    }
+  ],
+  "non_semantic_filter": {
+    "rules": {
+      "allowed_locations": [
+        "US"
+      ],
+      "remote_policy": null,
+      "max_experience_years": null,
+      "min_salary_usd": null
+    },
+    "decisions": [
+      {
+        "job_id": "syn_027:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_031:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_058:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_056:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_037:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_075:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_068:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_032:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_014:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_010:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_057:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_098:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_095:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_035:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_078:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_042:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_081:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_092:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_092:1",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_018:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_094:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_008:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_060:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_060:1",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_089:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_084:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_045:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_011:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_017:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_036:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_006:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_070:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_026:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_007:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_023:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_002:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_028:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_074:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_053:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_034:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_030:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_080:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_047:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_047:1",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_033:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_062:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_067:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_064:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_050:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_076:0",
+        "kept": true,
+        "reasons": []
+      },
+      {
+        "job_id": "syn_005:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_085:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      },
+      {
+        "job_id": "syn_049:0",
+        "kept": false,
+        "reasons": [
+          "location"
+        ]
+      }
+    ]
+  },
+  "sem_job_filter_decisions": {
+    "required_conditions": [
+      "Full-time role in ML/AI engineering, such as ML engineer, AI engineer, LLM engineer, applied scientist, or research engineer.",
+      "Open to candidates in the US.",
+      "Suitable for a candidate with five years of experience."
+    ],
+    "decisions": [
+      {
+        "post_id": "syn_031",
+        "job_id": "syn_031:0",
+        "company": "Bravavane",
+        "role": "AI Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 대상 원격 풀타임 AI Engineer 직무이며, ML 시스템 경력 5년 이상 조건이 명시되어 필수조건에 부합합니다. 다만 실제 사용자에게 의존되는 LLM 제품을 출시한 경험도 요구되며, 지원자의 해당 경험은 확인되지 않았습니다."
+      },
+      {
+        "post_id": "syn_058",
+        "job_id": "syn_058:0",
+        "company": "Sablenest",
+        "role": "Junior ML Engineer, Inference",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "ML 엔지니어 정규직이며 미국 거주자 채용 조건은 충족합니다. 그러나 공고는 경력 1~2년의 초기 경력자를 대상으로 하고, 더 많은 경력자는 추후 논의한다고 명시해 5년 경력자에게 적합하지 않습니다."
+      },
+      {
+        "post_id": "syn_035",
+        "job_id": "syn_035:0",
+        "company": "Veloloop",
+        "role": "Principal LLM Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "전일제 Principal LLM Engineer로 ML/AI 엔지니어링 직무에 해당하고, 공고는 미국 내 원격 근무를 명시합니다. 경력은 ‘principal-level’ 및 ‘many years’로 요구하지만 구체적인 연수는 없어 5년 경력자의 적합성은 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_078",
+        "job_id": "syn_078:0",
+        "company": "Nimbomint",
+        "role": "Staff Applied Scientist",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 원격 풀타임 Applied Scientist 직무로 지역·직무 조건은 맞지만, 공고는 응용 ML 및 프로덕션 시스템 경력 9년 이상을 요구합니다. 5년 경력 후보자에게는 필수 경력 조건이 명시적으로 미충족입니다."
+      },
+      {
+        "post_id": "syn_042",
+        "job_id": "syn_042:0",
+        "company": "Tesselstead",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "Senior ML Engineer 정규직으로 ML 엔지니어링 직무에 해당하며, 공고는 미국 어디서나 원격 근무 가능하다고 명시합니다. 요구 경력 3~6년 범위에 5년이 포함됩니다."
+      },
+      {
+        "post_id": "syn_092",
+        "job_id": "syn_092:1",
+        "company": "Sablestead",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고의 해당 직무는 React 대시보드를 만드는 Frontend Engineer로, 필수조건인 ML/AI 엔지니어링 직무가 아닙니다. 미국 원격 근무는 명시되어 있으며, 경력 요건은 공고에 없어 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_008",
+        "job_id": "syn_008:0",
+        "company": "Junogrid",
+        "role": "Research Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "정규직 Research Engineer이며 미국 원격 근무가 가능하지만, 공고는 경력 12년 이상과 ML/응용연구팀 리더 경력 수년을 요구하므로 경력 5년 후보자에게 적합하지 않습니다."
+      },
+      {
+        "post_id": "syn_060",
+        "job_id": "syn_060:1",
+        "company": "Orrinmint",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "Frontend Engineer는 리뷰 인터페이스를 만드는 직무로, 필수조건인 ML/AI 엔지니어링 직무에 해당하지 않습니다. 미국 거주자 대상 원격·풀타임은 확인되며, 5년 경력 적합성은 공고에 명시되지 않아 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_089",
+        "job_id": "syn_089:0",
+        "company": "Quillforge",
+        "role": "Machine Learning Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직 Machine Learning Engineer 직무이며 미국 거주자만 채용한다고 명시되어 있습니다. 경력 연수 기준은 없고 시니어 수준 및 ML/LLM 시스템의 프로덕션 출시 경험을 요구하지만, 5년 경력의 적합 여부를 판단할 세부 경력 정보는 확인되지 않습니다."
+      },
+      {
+        "post_id": "syn_084",
+        "job_id": "syn_084:0",
+        "company": "Velostead",
+        "role": "AI Engineer, Agents",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "미국 내 지원 가능이라고 명시되어 있습니다. 6개월 계약직으로 공고됐지만 근무시간이 명시되지 않아 풀타임 여부는 확인할 수 없으며, 시니어 경력은 요구하지만 5년 경력 적합성도 확인할 정보가 없습니다. 명시적인 필수조건 불충족 근거는 없습니다."
+      },
+      {
+        "post_id": "syn_070",
+        "job_id": "syn_070:0",
+        "company": "Corvistead",
+        "role": "ML Engineer, Platform",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "정규직 ML Engineer 직무이며 미국 내 원격 근무가 가능합니다. 요구 경력 3~6년 범위에 5년이 포함됩니다."
+      },
+      {
+        "post_id": "syn_023",
+        "job_id": "syn_023:0",
+        "company": "Aldolytic",
+        "role": "Developer Advocate",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "미국 지원 가능하며 5년 이상 경력 조건은 공고와 부합합니다. 그러나 직무는 Developer Advocate로, 공고에서 검색 엔진이나 ML 모델을 담당하지 않는다고 명시해 필수조건인 ML/AI 엔지니어링 직무에 해당하지 않습니다."
+      },
+      {
+        "post_id": "syn_028",
+        "job_id": "syn_028:0",
+        "company": "Rivuloop",
+        "role": "Data Analyst",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "공고는 Full-time Data Analyst 직무이며, ML/AI 엔지니어링 직무가 아닙니다. 공고에서도 assistant를 만들거나 튜닝하지 않고 ML 팀이 담당한다고 명시합니다. 미국 지원 가능 및 분석 경력 5년 이상 조건은 충족합니다."
+      },
+      {
+        "post_id": "syn_053",
+        "job_id": "syn_053:0",
+        "company": "Bravastead",
+        "role": "ML Engineer, Inference",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "ML Engineer, Inference 직무로 ML/AI 엔지니어링 조건에 부합하고, 미국 전역 원격 근무가 가능하며 공고에 ML 시스템 구축 5년 이상 경력을 요구합니다. 정규직 여부는 공고에 명시되지 않아 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_047",
+        "job_id": "syn_047:1",
+        "company": "Sablelytic",
+        "role": "Frontend Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "필수조건은 ML/AI 엔지니어링 직무지만, 공고의 추출된 직무는 clinician-facing 웹 앱을 만드는 Frontend Engineer입니다. 미국 거주자 대상 원격·풀타임은 명시되어 있으나, 경력 조건은 확인할 수 없습니다."
+      },
+      {
+        "post_id": "syn_067",
+        "job_id": "syn_067:0",
+        "company": "Aldovane",
+        "role": "AI Engineer, Agents",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "AI Engineer 정규직이며 미국 지원 가능 조건은 충족합니다. 하지만 공고가 12년 이상의 경력을 필수로 요구하므로 5년 경력 후보자에게 부적합합니다."
+      },
+      {
+        "post_id": "syn_064",
+        "job_id": "syn_064:0",
+        "company": "Marlostead",
+        "role": "Senior ML Engineer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "풀타임 ML 엔지니어 직무이며 미국 지원자를 대상으로 합니다. 다만 공고에서 프로덕션 모델 서빙을 포함한 경력 7년 이상을 필수로 요구하므로, 경력 5년인 후보자에게 적합하지 않습니다."
+      },
+      {
+        "post_id": "syn_050",
+        "job_id": "syn_050:0",
+        "company": "Wrenlytic",
+        "role": "Product Designer",
+        "url": null,
+        "eligibility": "ineligible",
+        "kept": false,
+        "reason": "직무는 AI 에이전트 워크플로를 설계하는 Product Designer이며, ML/AI 엔지니어링 직무가 아닙니다. 미국 지원 가능 조건은 충족하고, 5년 경력은 명시된 3~6년 범위에 포함됩니다."
+      },
+      {
+        "post_id": "syn_076",
+        "job_id": "syn_076:0",
+        "company": "Yarrowise",
+        "role": "ML Engineer",
+        "url": null,
+        "eligibility": "eligible",
+        "kept": true,
+        "reason": "ML Engineer 직무이며 미국 내 완전 원격 근무로 미국 지원 조건에 부합합니다. 공고는 ML 엔지니어링 5년 이상과 LLM 평가 경험을 요구해 5년 경력 조건에 맞습니다. 다만 LLM 평가 경험은 지원자 정보가 없어 확인할 수 없고, 3개월 계약 후 정규직 전환 방식으로 근무시간 및 정규직 전환 여부도 확정되지 않았습니다."
+      }
+    ]
+  },
+  "sem_job_filter": [
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "content": "Bravavane | AI Engineer | REMOTE (US) | Full-time\n\nHi HN, I'm Dana, co-founder and CTO of Bravavane.\n\nA real estate transaction involves an absurd amount of busywork: chasing signatures, ordering inspections, reconciling disclosure packets, reminding everyone about deadlines. Brokerages pay coordinators to do it by hand. We build LLM agents that do it for them, and they run in production for a few hundred agents across four states today.\n\nI'm hiring an AI Engineer to help build those agents. Concretely, you'd design agent loops that read incoming documents and emails, decide what needs to happen next, call our integrations (e-signature, MLS, calendars, title companies) and know when to stop and ask a human. A lot of the work is reliability: evaluating agent runs, finding where they go wrong, and fixing the prompts, tools or code behind them.\n\nYou should have 5+ years building ML systems, and you should have shipped something with LLMs that real users depend on. Experience with tool calling, structured outputs and tracing would help a lot.\n\nWe're a small team, fully remote across the US, and we keep meetings to a minimum. We write things down, review each other's code quickly, and ship most days.\n\nIf this sounds interesting, email me at dana@bravavane.example with a link to something you've built. I read every email myself.",
+      "url": null,
+      "company": "Bravavane",
+      "role": "AI Engineer",
+      "location": "US",
+      "required_skills": [
+        "Building ML systems",
+        "LLMs"
+      ],
+      "required_experience": "5+ years building ML systems; shipped an LLM product used by real users",
+      "remote_policy": "remote",
+      "filter_reason": "미국 대상 원격 풀타임 AI Engineer 직무이며, ML 시스템 경력 5년 이상 조건이 명시되어 필수조건에 부합합니다. 다만 실제 사용자에게 의존되는 LLM 제품을 출시한 경험도 요구되며, 지원자의 해당 경험은 확인되지 않았습니다.",
+      "min_experience_years": 5.0,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "content": "Veloloop | Principal LLM Engineer | REMOTE (US) | Full-time | $200k-$260k\n\nAbout us\nVeloloop builds agents for manufacturers that handle purchase orders, supplier communication and production-schedule changes. Our agents use tool calls to work inside ERP, MES and email systems, and they now handle about a third of our customers' routine planning work.\n\nThe role\nWe're hiring a Principal LLM Engineer to lead how we build agentic workflows with tool calling for manufacturing customers. This is a principal-level role. You'll set the architecture for our agents (planning, tool design, memory, and verification), decide where agents should and shouldn't act on their own, and define the evaluation standards every agent must meet before it reaches a customer. You'll lead through design reviews and mentoring as much as through code, and you'll be the technical voice in conversations with our largest customers.\n\nAbout you\n- Principal-level experience: many years building and leading production ML or LLM systems\n- A record of setting technical direction across multiple teams\n- Comfort explaining technical risk to non-technical executives\n\nBenefits\nFully remote in the US. Pay is $200k-$260k plus significant equity, full health coverage, and a yearly offsite.\n\nApply at veloloop.example/careers.",
+      "url": null,
+      "company": "Veloloop",
+      "role": "Principal LLM Engineer",
+      "location": "US",
+      "required_skills": [
+        "LLM systems",
+        "agentic workflows",
+        "tool calling",
+        "agent architecture",
+        "planning",
+        "tool design",
+        "memory",
+        "verification",
+        "agent evaluation",
+        "production ML systems",
+        "technical leadership",
+        "technical risk communication"
+      ],
+      "required_experience": "Principal-level experience; many years building and leading production ML or LLM systems",
+      "remote_policy": "remote",
+      "filter_reason": "전일제 Principal LLM Engineer로 ML/AI 엔지니어링 직무에 해당하고, 공고는 미국 내 원격 근무를 명시합니다. 경력은 ‘principal-level’ 및 ‘many years’로 요구하지만 구체적인 연수는 없어 5년 경력자의 적합성은 확인할 수 없습니다.",
+      "min_experience_years": null,
+      "salary_min_usd": 200000.0,
+      "salary_max_usd": 260000.0
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "content": "Tesselstead | Senior ML Engineer | Remote, anywhere in the US | Full-time | $160k-$210k\n\nHi HN, I'm Priya, head of engineering at Tesselstead.\n\nWe run a freight marketplace where shippers post loads and carriers search for them. Carriers search with messy queries (\"dry van chicago to atlanta tomorrow, no touch\"), and today our search ranking is mostly hand-tuned rules. That's what this hire will fix.\n\nYou'll build our search ranking models: query understanding, learning-to-rank on clicks and bookings, and the offline and online evaluation to know we're improving. You'll own the ranking service as well, so latency and reliability are yours too. At some point we might experiment with LLMs for query rewriting, but that's a maybe for next year, not the job.\n\nWe're looking for someone mid-to-senior (3-6 years) who has shipped ranking or search models in production and can tell a real improvement from noise in A/B results.\n\nThe team of nine is remote across the US. We meet in person twice a year, usually in Chicago. Pay is $160k-$210k, plus equity and good health coverage.\n\nEmail me at priya@tesselstead.example with a link to your resume and a sentence about the best ranking problem you've worked on.",
+      "url": null,
+      "company": "Tesselstead",
+      "role": "Senior ML Engineer",
+      "location": "US",
+      "required_skills": [
+        "Search ranking models",
+        "Query understanding",
+        "Learning-to-rank",
+        "Offline and online evaluation",
+        "A/B testing",
+        "Production ranking or search models",
+        "Ranking service ownership",
+        "Latency and reliability"
+      ],
+      "required_experience": "3-6 years",
+      "remote_policy": "remote",
+      "filter_reason": "Senior ML Engineer 정규직으로 ML 엔지니어링 직무에 해당하며, 공고는 미국 어디서나 원격 근무 가능하다고 명시합니다. 요구 경력 3~6년 범위에 5년이 포함됩니다.",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 160000.0,
+      "salary_max_usd": 210000.0
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0",
+      "content": "Quillforge | Machine Learning Engineer | Remote (US only) | Full-time | Equity only (pre-seed)\n\nQuillforge automates the slowest parts of recruiting: screening inbound applicants, scheduling interviews across five calendars, and chasing hiring managers for feedback. We build agentic workflows with tool calling for HR and recruiting teams. Our agents work inside the applicant tracking systems, email and calendar tools teams already use.\n\nWe're a pre-seed company of three: two founders and one engineer. We have six design partners using the product weekly, and we're raising our seed round now.\n\nWhat you'll do:\n- Design and build agents that call ATS, calendar and email APIs to move candidates through a pipeline\n- Build the evaluation and tracing setup that tells us when an agent made a bad decision\n- Talk to recruiters directly and turn what you hear into product changes\n\nWho we're looking for:\n- Senior level, with experience shipping ML or LLM systems to production\n- Comfortable with ambiguity and with doing whatever the company needs that week\n\nCompensation: this role is equity only until we close our seed round. We're being upfront about that. The equity grant is meaningful, and we'll talk through the numbers on the first call.\n\nWe're fully remote, but we can only hire people based in the US for now.\n\nReach out at founders@quillforge.example.",
+      "url": null,
+      "company": "Quillforge",
+      "role": "Machine Learning Engineer",
+      "location": "US",
+      "required_skills": [
+        "Machine learning",
+        "LLM systems",
+        "Production ML/LLM systems",
+        "Agentic workflows",
+        "Tool calling",
+        "ATS, calendar, and email APIs"
+      ],
+      "required_experience": "Senior level; experience shipping ML or LLM systems to production",
+      "remote_policy": "remote",
+      "filter_reason": "정규직 Machine Learning Engineer 직무이며 미국 거주자만 채용한다고 명시되어 있습니다. 경력 연수 기준은 없고 시니어 수준 및 ML/LLM 시스템의 프로덕션 출시 경험을 요구하지만, 5년 경력의 적합 여부를 판단할 세부 경력 정보는 확인되지 않습니다.",
+      "min_experience_years": null,
+      "salary_min_usd": null,
+      "salary_max_usd": null
+    },
+    {
+      "post_id": "syn_084",
+      "job_id": "syn_084:0",
+      "content": "Velostead | AI Engineer, Agents | Remote, anywhere in the US | Contract (6 months) | $140k-$180k + equity (annualized)\n\nHi HN, I'm Tom, CTO at Velostead. We build agents for real-estate brokerages: transaction checklists, document review and client follow-ups. Before a big launch, we need someone senior to own the evaluation framework for our LLM features: eval sets built with brokers, regression tests on every prompt change, and release reports.\n\nThis is a 6-month contract, paid at an annualized $140k-$180k, plus a small equity grant. It's fully remote in the US. If you've built LLM evals that caught real problems, email me at tom@velostead.example.",
+      "url": null,
+      "company": "Velostead",
+      "role": "AI Engineer, Agents",
+      "location": "US",
+      "required_skills": [
+        "LLM evaluation frameworks",
+        "evaluation sets",
+        "regression testing",
+        "prompt testing",
+        "release reporting"
+      ],
+      "required_experience": "Senior-level experience",
+      "remote_policy": "remote",
+      "filter_reason": "미국 내 지원 가능이라고 명시되어 있습니다. 6개월 계약직으로 공고됐지만 근무시간이 명시되지 않아 풀타임 여부는 확인할 수 없으며, 시니어 경력은 요구하지만 5년 경력 적합성도 확인할 정보가 없습니다. 명시적인 필수조건 불충족 근거는 없습니다.",
+      "min_experience_years": null,
+      "salary_min_usd": 140000.0,
+      "salary_max_usd": 180000.0
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "content": "Corvistead | ML Engineer, Platform | REMOTE (US) | Full-time | $130k-$165k\n\nCorvistead builds analytics for law firms: matter profitability, billing forecasts, and staffing models. We have about 30 models in production, mostly gradient-boosted trees and some deep learning, and the infrastructure around them has not kept up.\n\nWe're hiring an ML Engineer to build our ML platform: the feature store, training pipelines, model registry, and deployment tooling our data scientists use every day. This is not an LLM role. Our models are classic predictive models, and your job is to make training and deploying them boring and reliable.\n\nWhat you'll do:\n- Design and build a feature store shared across teams, with point-in-time correct training data\n- Turn ad hoc training notebooks into reproducible pipelines with tracking and lineage\n- Own the model registry and promotion flow from experiment to production\n- Set up monitoring for data drift and model performance\n- Help data scientists ship faster by removing toil\n\nWhat we look for:\n- Mid-to-senior level (3-6 years) in ML engineering or data infrastructure\n- Experience with tools such as Feast, MLflow, Airflow or Dagster, and Kubernetes\n- Strong Python and SQL\n\nWe're fully remote within the US. Compensation is $130k-$165k plus equity and full benefits.\n\nApply at corvistead.example/careers.",
+      "url": null,
+      "company": "Corvistead",
+      "role": "ML Engineer, Platform",
+      "location": "US",
+      "required_skills": [
+        "Feast",
+        "MLflow",
+        "Airflow or Dagster",
+        "Kubernetes",
+        "Python",
+        "SQL"
+      ],
+      "required_experience": "3-6 years in ML engineering or data infrastructure",
+      "remote_policy": "remote",
+      "filter_reason": "정규직 ML Engineer 직무이며 미국 내 원격 근무가 가능합니다. 요구 경력 3~6년 범위에 5년이 포함됩니다.",
+      "min_experience_years": 3.0,
+      "salary_min_usd": 130000.0,
+      "salary_max_usd": 165000.0
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "content": "Bravastead | ML Engineer, Inference | Remote, anywhere in the US | $150k-$200k | bravastead.example/careers\n\nBravastead prices and underwrites small-commercial insurance policies. Brokers send us submissions as PDFs, emails and spreadsheets, and our LLM stack turns them into a quote in minutes instead of days. Volume has grown about 6x this year, and inference has become our biggest engineering problem.\n\nWhat you'll do:\n- Own the LLM serving layer: model routing, continuous batching, speculative decoding, and caching\n- Drive down p95 latency and GPU cost per submission without hurting extraction quality\n- Decide when to run open-weight models on our own GPUs and when to call hosted APIs\n- Build the dashboards and load tests that tell us whether a change actually helped\n- Work with our underwriting product team to understand which delays brokers actually feel\n\nWhat we look for:\n- 5+ years building ML systems, with real time spent on model serving in production\n- Comfort with vLLM, TensorRT-LLM, or similar, and with profiling GPU workloads\n- Good judgment about trade-offs between cost, latency and quality\n- Clear writing; we're remote, so most decisions happen in docs\n\nThe whole team works remotely from across the US. We pay $150k-$200k depending on experience, plus equity, medical, dental and a home-office budget.\n\nApply at bravastead.example/careers or email inference@bravastead.example.",
+      "url": null,
+      "company": "Bravastead",
+      "role": "ML Engineer, Inference",
+      "location": "US",
+      "required_skills": [
+        "ML systems",
+        "Production model serving",
+        "vLLM",
+        "TensorRT-LLM",
+        "GPU workload profiling",
+        "Model routing",
+        "Continuous batching",
+        "Speculative decoding",
+        "Caching"
+      ],
+      "required_experience": "5+ years building ML systems, including production model serving",
+      "remote_policy": "remote",
+      "filter_reason": "ML Engineer, Inference 직무로 ML/AI 엔지니어링 조건에 부합하고, 미국 전역 원격 근무가 가능하며 공고에 ML 시스템 구축 5년 이상 경력을 요구합니다. 정규직 여부는 공고에 명시되지 않아 확인할 수 없습니다.",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 150000.0,
+      "salary_max_usd": 200000.0
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "content": "Yarrowise | ML Engineer | REMOTE (US) | Contract-to-hire | $145k-$190k\n\nAbout us\nYarrowise builds LLM tools for biotech research teams: literature Q&A, protocol drafting, and an assistant that answers questions about a lab's own experiment history. Scientists at 20 companies use it every day, and they notice immediately when an answer cites the wrong paper.\n\nThe role\nYou'll own the evaluation framework for our LLM features in biotech. That includes offline eval sets built with our in-house scientists, regression tests that run on every prompt or model change, LLM-as-judge setups checked against expert review, and the release reports that decide whether a new version ships. You'll also build tools that turn scientists' thumbs-down feedback into new test cases.\n\nAbout you\n- Senior (5+ years) in ML engineering, with LLM evaluation experience\n- Comfort reading scientific papers is a plus\n\nTerms\nThis role is contract-to-hire. We start with a three-month contract at an annualized $145k-$190k and convert to a permanent position if it's a good fit for both sides. Fully remote in the US.\n\nApply at yarrowise.example/careers.",
+      "url": null,
+      "company": "Yarrowise",
+      "role": "ML Engineer",
+      "location": "US",
+      "required_skills": [
+        "ML engineering",
+        "LLM evaluation"
+      ],
+      "required_experience": "Senior; 5+ years in ML engineering, with LLM evaluation experience",
+      "remote_policy": "remote",
+      "filter_reason": "ML Engineer 직무이며 미국 내 완전 원격 근무로 미국 지원 조건에 부합합니다. 공고는 ML 엔지니어링 5년 이상과 LLM 평가 경험을 요구해 5년 경력 조건에 맞습니다. 다만 LLM 평가 경험은 지원자 정보가 없어 확인할 수 없고, 3개월 계약 후 정규직 전환 방식으로 근무시간 및 정규직 전환 여부도 확정되지 않았습니다.",
+      "min_experience_years": 5.0,
+      "salary_min_usd": 145000.0,
+      "salary_max_usd": 190000.0
+    }
+  ],
+  "ranking_pointwise": [
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 97.0,
+      "rank": 1,
+      "reason": "직무가 프로덕션 LLM 추론 인프라의 서빙·라우팅·배칭·캐싱과 지연시간 및 비용 최적화에 집중해, 프로덕션 LLM 시스템 구축 선호와 매우 잘 맞습니다. 미국 전역 원격이며 연봉 $150,000~$200,000으로 원격 및 최소 $120,000 조건도 충족합니다. 다만 원격 근무 대상이 미국으로 한정되고, 공고가 vLLM/TensorRT-LLM 등 구체적인 경험을 요구하므로 해당 지역 및 기술 요건은 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "role": "Principal LLM Engineer",
+      "company": "Veloloop",
+      "url": null,
+      "score": 94.0,
+      "rank": 2,
+      "reason": "선호하는 프로덕션 LLM 시스템 구축과 직접 맞닿은 에이전트·툴 호출·평가 업무이며, 미국 내 완전 원격이고 연봉도 선호 하한인 $120,000을 크게 웃돕니다. 다만 선호 프로필에는 principal급 기술 리더십이나 다년간의 경력에 대한 정보가 없어 해당 역할 수준과의 적합성은 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_084",
+      "job_id": "syn_084:0",
+      "role": "AI Engineer, Agents",
+      "company": "Velostead",
+      "url": null,
+      "score": 94.0,
+      "rank": 3,
+      "reason": "LLM 에이전트의 평가 프레임워크 구축과 프롬프트 변경별 회귀 테스트를 맡는 역할로, 프로덕션 LLM 시스템 구축·평가 선호와 매우 잘 맞습니다. 미국 내 완전 원격이며, 연환산 보수 $140,000~$180,000도 선호 하한인 $120,000을 넘습니다. 다만 6개월 계약직이므로 연중 지속되는 정규 연봉을 뜻하지는 않는다는 점을 고려했습니다."
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "role": "ML Engineer",
+      "company": "Yarrowise",
+      "url": null,
+      "score": 92.0,
+      "rank": 4,
+      "reason": "주요 업무가 프로덕션 LLM 기능의 평가 체계 구축, 회귀 테스트, LLM-as-judge 검증 및 배포 판단으로, 프로덕션 LLM 시스템 구축·평가 선호와 매우 잘 맞습니다. 미국 완전 원격이며 연환산 급여도 $145k~$190k로 최소 기준인 $120k를 넘습니다. 다만 3개월 계약 후 정규직 전환 여부가 확정되지 않아 약간의 불확실성이 있습니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 82.0,
+      "rank": 5,
+      "reason": "프로덕션 LLM 에이전트 구축과 평가가 직무의 핵심이라 선호하는 업무와 매우 잘 맞고, 미국 내 완전 원격 근무 조건도 충족합니다. 다만 연봉 정보가 없어 연간 $120,000 이상인지 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "role": "Senior ML Engineer",
+      "company": "Tesselstead",
+      "url": null,
+      "score": 58.0,
+      "rank": 6,
+      "reason": "미국 내 완전 원격 근무가 가능하고 연봉 범위($160k–$210k)도 최소 희망액인 $120k를 충족합니다. 검색 랭킹 모델을 실제 서비스에 구축·운영하는 역할은 프로덕션 ML 경험과 인접하지만, 핵심 업무는 검색·랭킹이며 에이전트, RAG, LLM 추론·평가 시스템 구축은 내년 이후의 가능성으로만 언급되어 있습니다. 따라서 원격·보상 조건은 잘 맞지만 가장 중요한 LLM 시스템 중심 업무 선호와는 차이가 있습니다."
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0",
+      "role": "Machine Learning Engineer",
+      "company": "Quillforge",
+      "url": null,
+      "score": 58.0,
+      "rank": 7,
+      "reason": "프로덕션 LLM 시스템 선호와 매우 잘 맞습니다. 에이전트·툴 호출을 구축하고 평가 및 추적 체계를 마련하는 일이 핵심이며, 완전 원격 조건도 충족합니다. 다만 연봉 최소 $120,000 선호와 크게 어긋납니다. 시드 투자 유치 전까지 보상은 지분만 제공한다고 명시되어 있어, 보상 조건이 중요한 경우 적합도가 낮아집니다."
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "role": "ML Engineer, Platform",
+      "company": "Corvistead",
+      "url": null,
+      "score": 45.0,
+      "rank": 8,
+      "reason": "완전 원격 근무 조건과 연봉 하한($120,000 이상)은 충족합니다. 다만 가장 중요한 선호인 프로덕션 LLM 시스템 구축과는 직무 핵심이 다릅니다. 이 역할은 LLM이 아닌 전통적 예측 모델의 feature store, 학습 파이프라인, 모델 배포·모니터링 플랫폼 구축에 초점을 둡니다."
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "role": "ML Engineer, Inference",
+      "company": "Bravastead",
+      "url": null,
+      "score": 97.0,
+      "rank": 1,
+      "reason": "직무가 프로덕션 LLM 추론 인프라의 서빙·라우팅·배칭·캐싱과 지연시간 및 비용 최적화에 집중해, 프로덕션 LLM 시스템 구축 선호와 매우 잘 맞습니다. 미국 전역 원격이며 연봉 $150,000~$200,000으로 원격 및 최소 $120,000 조건도 충족합니다. 다만 원격 근무 대상이 미국으로 한정되고, 공고가 vLLM/TensorRT-LLM 등 구체적인 경험을 요구하므로 해당 지역 및 기술 요건은 확인이 필요합니다."
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035:0",
+      "role": "Principal LLM Engineer",
+      "company": "Veloloop",
+      "url": null,
+      "score": 94.0,
+      "rank": 2,
+      "reason": "선호하는 프로덕션 LLM 시스템 구축과 직접 맞닿은 에이전트·툴 호출·평가 업무이며, 미국 내 완전 원격이고 연봉도 선호 하한인 $120,000을 크게 웃돕니다. 다만 선호 프로필에는 principal급 기술 리더십이나 다년간의 경력에 대한 정보가 없어 해당 역할 수준과의 적합성은 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_084",
+      "job_id": "syn_084:0",
+      "role": "AI Engineer, Agents",
+      "company": "Velostead",
+      "url": null,
+      "score": 94.0,
+      "rank": 3,
+      "reason": "LLM 에이전트의 평가 프레임워크 구축과 프롬프트 변경별 회귀 테스트를 맡는 역할로, 프로덕션 LLM 시스템 구축·평가 선호와 매우 잘 맞습니다. 미국 내 완전 원격이며, 연환산 보수 $140,000~$180,000도 선호 하한인 $120,000을 넘습니다. 다만 6개월 계약직이므로 연중 지속되는 정규 연봉을 뜻하지는 않는다는 점을 고려했습니다."
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076:0",
+      "role": "ML Engineer",
+      "company": "Yarrowise",
+      "url": null,
+      "score": 92.0,
+      "rank": 4,
+      "reason": "주요 업무가 프로덕션 LLM 기능의 평가 체계 구축, 회귀 테스트, LLM-as-judge 검증 및 배포 판단으로, 프로덕션 LLM 시스템 구축·평가 선호와 매우 잘 맞습니다. 미국 완전 원격이며 연환산 급여도 $145k~$190k로 최소 기준인 $120k를 넘습니다. 다만 3개월 계약 후 정규직 전환 여부가 확정되지 않아 약간의 불확실성이 있습니다."
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "role": "AI Engineer",
+      "company": "Bravavane",
+      "url": null,
+      "score": 82.0,
+      "rank": 5,
+      "reason": "프로덕션 LLM 에이전트 구축과 평가가 직무의 핵심이라 선호하는 업무와 매우 잘 맞고, 미국 내 완전 원격 근무 조건도 충족합니다. 다만 연봉 정보가 없어 연간 $120,000 이상인지 확인할 수 없습니다."
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "role": "Senior ML Engineer",
+      "company": "Tesselstead",
+      "url": null,
+      "score": 58.0,
+      "rank": 6,
+      "reason": "미국 내 완전 원격 근무가 가능하고 연봉 범위($160k–$210k)도 최소 희망액인 $120k를 충족합니다. 검색 랭킹 모델을 실제 서비스에 구축·운영하는 역할은 프로덕션 ML 경험과 인접하지만, 핵심 업무는 검색·랭킹이며 에이전트, RAG, LLM 추론·평가 시스템 구축은 내년 이후의 가능성으로만 언급되어 있습니다. 따라서 원격·보상 조건은 잘 맞지만 가장 중요한 LLM 시스템 중심 업무 선호와는 차이가 있습니다."
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0",
+      "role": "Machine Learning Engineer",
+      "company": "Quillforge",
+      "url": null,
+      "score": 58.0,
+      "rank": 7,
+      "reason": "프로덕션 LLM 시스템 선호와 매우 잘 맞습니다. 에이전트·툴 호출을 구축하고 평가 및 추적 체계를 마련하는 일이 핵심이며, 완전 원격 조건도 충족합니다. 다만 연봉 최소 $120,000 선호와 크게 어긋납니다. 시드 투자 유치 전까지 보상은 지분만 제공한다고 명시되어 있어, 보상 조건이 중요한 경우 적합도가 낮아집니다."
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "role": "ML Engineer, Platform",
+      "company": "Corvistead",
+      "url": null,
+      "score": 45.0,
+      "rank": 8,
+      "reason": "완전 원격 근무 조건과 연봉 하한($120,000 이상)은 충족합니다. 다만 가장 중요한 선호인 프로덕션 LLM 시스템 구축과는 직무 핵심이 다릅니다. 이 역할은 LLM이 아닌 전통적 예측 모델의 feature store, 학습 파이프라인, 모델 배포·모니터링 플랫폼 구축에 초점을 둡니다."
+    }
+  ]
+}

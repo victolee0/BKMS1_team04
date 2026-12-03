@@ -1,0 +1,102 @@
+[
+  {
+    "post_id": "49928334",
+    "job_id": "49928334:0",
+    "role": "Applied AI Engineer",
+    "company": "Kaavio",
+    "url": null,
+    "score": null,
+    "rank": 1,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49555567",
+    "job_id": "49555567:1",
+    "role": "Senior Inference Engineer",
+    "company": "vCluster Labs",
+    "url": null,
+    "score": null,
+    "rank": 2,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49528837",
+    "job_id": "49528837:0",
+    "role": "Founding Full Stack / Applied AI Engineer",
+    "company": "Cora AI",
+    "url": null,
+    "score": null,
+    "rank": 3,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49995549",
+    "job_id": "49995549:0",
+    "role": "AI Engineer",
+    "company": "Mastra",
+    "url": null,
+    "score": null,
+    "rank": 4,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49929798",
+    "job_id": "49929798:0",
+    "role": "Founding Engineer",
+    "company": "Tahoma AI",
+    "url": null,
+    "score": null,
+    "rank": 5,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49523985",
+    "job_id": "49523985:0",
+    "role": "Senior AI Engineer",
+    "company": "Starbridge",
+    "url": null,
+    "score": null,
+    "rank": 6,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49524943",
+    "job_id": "49524943:0",
+    "role": "AI Engineer",
+    "company": "GovStar",
+    "url": null,
+    "score": null,
+    "rank": 7,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49541388",
+    "job_id": "49541388:1",
+    "role": "Senior Software Engineer I (Agentic Engineering)",
+    "company": "Coder",
+    "url": null,
+    "score": null,
+    "rank": 8,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "50063001",
+    "job_id": "50063001:0",
+    "role": "AI Application Engineer",
+    "company": "Typify.dev",
+    "url": null,
+    "score": null,
+    "rank": 9,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49924581",
+    "job_id": "49924581:0",
+    "role": "AI Harness Engineer",
+    "company": "Tether",
+    "url": null,
+    "score": null,
+    "rank": 10,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  }
+]

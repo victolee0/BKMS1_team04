@@ -1,0 +1,102 @@
+[
+  {
+    "post_id": "syn_051",
+    "job_id": "syn_051",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.653408830871266,
+    "rank": 1,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_071",
+    "job_id": "syn_071",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.6325075565405339,
+    "rank": 2,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_067",
+    "job_id": "syn_067",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.6148876460161985,
+    "rank": 3,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_046",
+    "job_id": "syn_046",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.614836284054675,
+    "rank": 4,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_036",
+    "job_id": "syn_036",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.606594420866609,
+    "rank": 5,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_076",
+    "job_id": "syn_076",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.6053443434182267,
+    "rank": 6,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_039",
+    "job_id": "syn_039",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.6051235132886714,
+    "rank": 7,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_064",
+    "job_id": "syn_064",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.6046248869506163,
+    "rank": 8,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_074",
+    "job_id": "syn_074",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.6022432648093956,
+    "rank": 9,
+    "reason": "Cosine 관련도 점수"
+  },
+  {
+    "post_id": "syn_025",
+    "job_id": "syn_025",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 0.6005107018487656,
+    "rank": 10,
+    "reason": "Cosine 관련도 점수"
+  }
+]

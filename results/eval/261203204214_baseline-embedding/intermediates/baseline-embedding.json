@@ -1,0 +1,306 @@
+{
+  "baseline_embedding": [
+    {
+      "post_id": "49540773",
+      "job_id": "49540773",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6364104336832862,
+      "rank": 1,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49524822",
+      "job_id": "49524822",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5805311519757527,
+      "rank": 2,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49935210",
+      "job_id": "49935210",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5744677502484673,
+      "rank": 3,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49527452",
+      "job_id": "49527452",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5717761743999044,
+      "rank": 4,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49609343",
+      "job_id": "49609343",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5655350408389261,
+      "rank": 5,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49995549",
+      "job_id": "49995549",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5641415232748763,
+      "rank": 6,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49928334",
+      "job_id": "49928334",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5623749809969111,
+      "rank": 7,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5604924360461911,
+      "rank": 8,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5603316940447918,
+      "rank": 9,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5601365072757416,
+      "rank": 10,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49571280",
+      "job_id": "49571280",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5596806445200736,
+      "rank": 11,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49546647",
+      "job_id": "49546647",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5590253017549554,
+      "rank": 12,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49528364",
+      "job_id": "49528364",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5388819407908763,
+      "rank": 13,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49931740",
+      "job_id": "49931740",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5363823793920985,
+      "rank": 14,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49525600",
+      "job_id": "49525600",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5282493072280929,
+      "rank": 15,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49598799",
+      "job_id": "49598799",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5225846424370082,
+      "rank": 16,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49550509",
+      "job_id": "49550509",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5171780160767879,
+      "rank": 17,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "50063001",
+      "job_id": "50063001",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5164610045092884,
+      "rank": 18,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49924581",
+      "job_id": "49924581",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5127708004858802,
+      "rank": 19,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49528405",
+      "job_id": "49528405",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5069469712509984,
+      "rank": 20,
+      "reason": "Cosine 관련도 점수"
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "49540773",
+      "job_id": "49540773",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6364104336832862,
+      "rank": 1,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49524822",
+      "job_id": "49524822",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5805311519757527,
+      "rank": 2,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49935210",
+      "job_id": "49935210",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5744677502484673,
+      "rank": 3,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49527452",
+      "job_id": "49527452",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5717761743999044,
+      "rank": 4,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49609343",
+      "job_id": "49609343",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5655350408389261,
+      "rank": 5,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49995549",
+      "job_id": "49995549",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5641415232748763,
+      "rank": 6,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49928334",
+      "job_id": "49928334",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5623749809969111,
+      "rank": 7,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5604924360461911,
+      "rank": 8,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5603316940447918,
+      "rank": 9,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5601365072757416,
+      "rank": 10,
+      "reason": "Cosine 관련도 점수"
+    }
+  ]
+}

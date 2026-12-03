@@ -1,0 +1,102 @@
+[
+  {
+    "post_id": "syn_086",
+    "job_id": "syn_086:0",
+    "role": "Senior AI Engineer",
+    "company": "Tesselharbor",
+    "url": null,
+    "score": null,
+    "rank": 1,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_031",
+    "job_id": "syn_031:0",
+    "role": "AI Engineer",
+    "company": "Bravavane",
+    "url": null,
+    "score": null,
+    "rank": 2,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_071",
+    "job_id": "syn_071:0",
+    "role": "LLM Engineer",
+    "company": "Quillstead",
+    "url": null,
+    "score": null,
+    "rank": 3,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_062",
+    "job_id": "syn_062:0",
+    "role": "Senior ML Engineer",
+    "company": "Bravaforge",
+    "url": null,
+    "score": null,
+    "rank": 4,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_053",
+    "job_id": "syn_053:0",
+    "role": "ML Engineer, Inference",
+    "company": "Bravastead",
+    "url": null,
+    "score": null,
+    "rank": 5,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_007",
+    "job_id": "syn_007:0",
+    "role": "Applied AI Engineer",
+    "company": "Fenwilytic",
+    "url": null,
+    "score": null,
+    "rank": 6,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_098",
+    "job_id": "syn_098:0",
+    "role": "AI Engineer, Agents",
+    "company": "Vantaloop",
+    "url": null,
+    "score": null,
+    "rank": 7,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_099",
+    "job_id": "syn_099:0",
+    "role": "Senior LLM Engineer",
+    "company": "Bravanest",
+    "url": null,
+    "score": null,
+    "rank": 8,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_063",
+    "job_id": "syn_063:0",
+    "role": "LLM Engineer",
+    "company": "Velobeam",
+    "url": null,
+    "score": null,
+    "rank": 9,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_092",
+    "job_id": "syn_092:0",
+    "role": "LLM Engineer",
+    "company": "Sablestead",
+    "url": null,
+    "score": null,
+    "rank": 10,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  }
+]

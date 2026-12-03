@@ -1,0 +1,102 @@
+[
+  {
+    "post_id": "syn_027",
+    "job_id": "syn_027",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 46.89457495955014,
+    "rank": 1,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_031",
+    "job_id": "syn_031",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 38.608787804312115,
+    "rank": 2,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_058",
+    "job_id": "syn_058",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 38.48256905120496,
+    "rank": 3,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_056",
+    "job_id": "syn_056",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 36.61859718708236,
+    "rank": 4,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_037",
+    "job_id": "syn_037",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 36.39349043271005,
+    "rank": 5,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_075",
+    "job_id": "syn_075",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 35.60147935796915,
+    "rank": 6,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_068",
+    "job_id": "syn_068",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 35.39066393884704,
+    "rank": 7,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_032",
+    "job_id": "syn_032",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 34.82651231039965,
+    "rank": 8,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_014",
+    "job_id": "syn_014",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 34.16322782580547,
+    "rank": 9,
+    "reason": "BM25 관련도 점수"
+  },
+  {
+    "post_id": "syn_010",
+    "job_id": "syn_010",
+    "role": "원본 게시물",
+    "company": null,
+    "url": null,
+    "score": 33.55951096765057,
+    "rank": 10,
+    "reason": "BM25 관련도 점수"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "post_id": "syn_031",
+    "job_id": "syn_031:0",
+    "role": "AI Engineer",
+    "company": "Bravavane",
+    "url": null,
+    "score": null,
+    "rank": 1,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_007",
+    "job_id": "syn_007:0",
+    "role": "Applied AI Engineer",
+    "company": "Fenwilytic",
+    "url": null,
+    "score": null,
+    "rank": 2,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_098",
+    "job_id": "syn_098:0",
+    "role": "AI Engineer, Agents",
+    "company": "Vantaloop",
+    "url": null,
+    "score": null,
+    "rank": 3,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_062",
+    "job_id": "syn_062:0",
+    "role": "Senior ML Engineer",
+    "company": "Bravaforge",
+    "url": null,
+    "score": null,
+    "rank": 4,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_053",
+    "job_id": "syn_053:0",
+    "role": "ML Engineer, Inference",
+    "company": "Bravastead",
+    "url": null,
+    "score": null,
+    "rank": 5,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_049",
+    "job_id": "syn_049:0",
+    "role": "Applied Scientist",
+    "company": "Junopath",
+    "url": null,
+    "score": null,
+    "rank": 6,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_092",
+    "job_id": "syn_092:0",
+    "role": "LLM Engineer",
+    "company": "Sablestead",
+    "url": null,
+    "score": null,
+    "rank": 7,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_045",
+    "job_id": "syn_045:0",
+    "role": "Applied Scientist",
+    "company": "Kestraforge",
+    "url": null,
+    "score": null,
+    "rank": 8,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_042",
+    "job_id": "syn_042:0",
+    "role": "Senior ML Engineer",
+    "company": "Tesselstead",
+    "url": null,
+    "score": null,
+    "rank": 9,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "syn_070",
+    "job_id": "syn_070:0",
+    "role": "ML Engineer, Platform",
+    "company": "Corvistead",
+    "url": null,
+    "score": null,
+    "rank": 10,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  }
+]

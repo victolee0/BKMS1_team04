@@ -1,0 +1,3 @@
+﻿method,backend,stage,input_rows,output_rows,llm_calls,embedding_calls,input_tokens,output_tokens,elapsed_seconds
+baseline-embedding,openai,baseline_embedding,100,100,0,4,27740,0,0.5988381250062957
+baseline-embedding,openai,top_k,100,10,0,0,0,0,2.6165973395109177e-05

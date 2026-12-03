@@ -1,0 +1,62 @@
+[
+  {
+    "post_id": "49541388",
+    "job_id": "49541388:1",
+    "role": "Senior Software Engineer I (Agentic Engineering)",
+    "company": "Coder",
+    "url": null,
+    "score": null,
+    "rank": 1,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49541233",
+    "job_id": "49541233:0",
+    "role": "Founding Infrastructure Engineer",
+    "company": "VLM Run",
+    "url": null,
+    "score": null,
+    "rank": 2,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49524167",
+    "job_id": "49524167:2",
+    "role": "AI Automation Engineer",
+    "company": "WorkHero",
+    "url": null,
+    "score": null,
+    "rank": 3,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49524520",
+    "job_id": "49524520:1",
+    "role": "AI/ML Engineer",
+    "company": "Sumble",
+    "url": null,
+    "score": null,
+    "rank": 4,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49528364",
+    "job_id": "49528364:0",
+    "role": "Backend Engineer",
+    "company": "Product Genius",
+    "url": null,
+    "score": null,
+    "rank": 5,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  },
+  {
+    "post_id": "49927083",
+    "job_id": "49927083:0",
+    "role": "Visiting Fellow",
+    "company": "America First Policy Institute",
+    "url": null,
+    "score": null,
+    "rank": 6,
+    "reason": "Pairwise LLM 비교로 도출한 상대 순위(점수 없음)"
+  }
+]

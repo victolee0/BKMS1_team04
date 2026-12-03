@@ -1,0 +1,306 @@
+{
+  "baseline_embedding": [
+    {
+      "post_id": "syn_051",
+      "job_id": "syn_051",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.653408830871266,
+      "rank": 1,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6325075565405339,
+      "rank": 2,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_067",
+      "job_id": "syn_067",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6148876460161985,
+      "rank": 3,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_046",
+      "job_id": "syn_046",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.614836284054675,
+      "rank": 4,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_036",
+      "job_id": "syn_036",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.606594420866609,
+      "rank": 5,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6053443434182267,
+      "rank": 6,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_039",
+      "job_id": "syn_039",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6051235132886714,
+      "rank": 7,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_064",
+      "job_id": "syn_064",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6046248869506163,
+      "rank": 8,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_074",
+      "job_id": "syn_074",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6022432648093956,
+      "rank": 9,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_025",
+      "job_id": "syn_025",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6005107018487656,
+      "rank": 10,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_026",
+      "job_id": "syn_026",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6002979848625656,
+      "rank": 11,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_072",
+      "job_id": "syn_072",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5955570595514351,
+      "rank": 12,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5938536744208962,
+      "rank": 13,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_078",
+      "job_id": "syn_078",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5921367904470696,
+      "rank": 14,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_003",
+      "job_id": "syn_003",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5904999996758452,
+      "rank": 15,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5857736022347675,
+      "rank": 16,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_027",
+      "job_id": "syn_027",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5855591782744003,
+      "rank": 17,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5855350963289729,
+      "rank": 18,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5845287428931554,
+      "rank": 19,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_081",
+      "job_id": "syn_081",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.5844798222544441,
+      "rank": 20,
+      "reason": "Cosine 관련도 점수"
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "syn_051",
+      "job_id": "syn_051",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.653408830871266,
+      "rank": 1,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6325075565405339,
+      "rank": 2,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_067",
+      "job_id": "syn_067",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6148876460161985,
+      "rank": 3,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_046",
+      "job_id": "syn_046",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.614836284054675,
+      "rank": 4,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_036",
+      "job_id": "syn_036",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.606594420866609,
+      "rank": 5,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6053443434182267,
+      "rank": 6,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_039",
+      "job_id": "syn_039",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6051235132886714,
+      "rank": 7,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_064",
+      "job_id": "syn_064",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6046248869506163,
+      "rank": 8,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_074",
+      "job_id": "syn_074",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6022432648093956,
+      "rank": 9,
+      "reason": "Cosine 관련도 점수"
+    },
+    {
+      "post_id": "syn_025",
+      "job_id": "syn_025",
+      "role": "원본 게시물",
+      "company": null,
+      "url": null,
+      "score": 0.6005107018487656,
+      "rank": 10,
+      "reason": "Cosine 관련도 점수"
+    }
+  ]
+}
