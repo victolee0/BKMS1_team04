@@ -133,18 +133,30 @@ def post_rankings_from_scores(items: list[tuple[Candidate, float, str]]) -> list
 
 
 class FilterRules(BaseModel):
-    """명시적인 필수조건만 표현. null/빈 배열은 해당 제약 없음."""
-    allowed_locations: list[str]
-    remote_policy: Literal["remote", "hybrid", "onsite"] | None
+    """Required role, country, employment and experience only; no preferences."""
+    model_config = ConfigDict(extra="forbid")
+    allowed_role_categories: list[str] = Field(description="Allowed role expressions verbatim from user input; no predefined categories or inferred synonyms")
+    allowed_countries: list[str] = Field(description="Official English country names; e.g. United States of America")
+    allowed_employment_types: list[str] = Field(description="Required employment types verbatim from user input")
     max_experience_years: float | None = Field(ge=0)
-    min_salary_usd: float | None = Field(ge=0)
+    excluded_seniority_levels: list[str] = Field(description="Explicitly excluded seniority expressions verbatim from user input; do not infer from years of experience")
+
+
+
+class RequiredJobAttributes(BaseModel):
+    role_category: str | None = Field(default=None, description="Role expression verbatim from the posting; no predefined categories")
+    eligible_countries: list[str] | None = Field(default=None, description="Countries where this role can employ the candidate, official English names; null if uncertain")
+    worldwide: bool | None = None
+    employment_type: str | None = Field(default=None, description="Employment type verbatim from the posting; null if unstated")
+    seniority_level: str | None = Field(default=None, description="Seniority expression verbatim from the posting; null if unstated")
+
 
 
 class StructuredProfileResponse(ProfileExtractResponse):
     filter_rules: FilterRules
 
 
-class ExtractedRole(BaseModel):
+class ExtractedRole(RequiredJobAttributes):
     company: str | None
     role: str
     location: str | None
@@ -160,7 +172,7 @@ class JobExtractResponse(BaseModel):
     roles: list[ExtractedRole]
 
 
-class ExtractedJob(Candidate):
+class ExtractedJob(Candidate, RequiredJobAttributes):
     min_experience_years: float | None = Field(ge=0)
     salary_min_usd: float | None = Field(ge=0)
     salary_max_usd: float | None = Field(ge=0)

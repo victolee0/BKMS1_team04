@@ -117,9 +117,9 @@ class MockLLMClient:
             extra = {}
             if response_model is StructuredProfileResponse:
                 extra["filter_rules"] = FilterRules(
-                    allowed_locations=[], remote_policy="remote" if "remote" in text else None,
+                    allowed_role_categories=[], allowed_countries=[], allowed_employment_types=[],
+                    excluded_seniority_levels=[],
                     max_experience_years=3 if "3 years" in text else None,
-                    min_salary_usd=100000 if "100,000" in text else None,
                 )
             return response_model(required_conditions=required, preferences=preferences, **extra)
         if response_model is JobExtractResponse:

@@ -1,7 +1,5 @@
 # Semantic Job Operators
 
-채용 추천 파이프라인의 정확도·API 호출 비용 비교. 영어 입력 데이터 사용
-
 ## 설치
 
 Python 3.10 이상
@@ -11,7 +9,7 @@ pip install -e '.[test]'
 python -m pytest -q
 ```
 
-프로젝트 루트 `.env`에 `OPENAI_API_KEY` 설정. 기존 환경변수 우선, `.env` 자동 로딩
+프로젝트 루트 `.env`에 `OPENAI_API_KEY` 설정
 
 
 ## 파이프라인
@@ -39,7 +37,7 @@ python -m pytest -q
 
 - ProfileExtract 없는 방법: query 원문을 필터·순위화에 직접 전달
 - JobExtract 없는 의미 필터 방법: SemJobFilter에서 직무 추출과 적격 판정 함께 수행
-- Filter: 위치, 원격 여부, 요구 경력, 급여 조건과 비교해 필터링 (non-semantic operator) 
+- Filter: 직무 범주·지원 가능 국가·고용 형태·경력 필수조건 비교. 원격·급여·LLM 업무 선호는 순위화에 사용
 - `&`: 두 추출 결과의 결합 의미, 현재 실행은 순차 처리
 - Pointwise: 직무별 0~100점 산출 후 동일 공고의 최고 점수 선택
 - Pairwise: 공고별 첫 적격 직무를 선택한 뒤 두 후보씩 비교 정렬
@@ -188,18 +186,20 @@ TopK 순서의 공고 ID·직무 ID·회사·직무명·URL·점수·순위·근
 | `ranking_pointwise` | TopK 적용 전 전체 순위 |
 | `top_k` | 최종 추천 목록 |
 
-일반 Filter 결과 예시:
 
 ```json
 {
   "non_semantic_filter": {
     "rules": {
-      "allowed_locations": [], "remote_policy": "remote",
-      "max_experience_years": 4, "min_salary_usd": 120000
+      "allowed_role_categories": ["ML engineer", "AI engineer", "LLM engineer", "applied scientist", "research engineer"],
+      "allowed_countries": ["United States of America"],
+      "allowed_employment_types": ["full-time"],
+      "max_experience_years": 5,
+      "excluded_seniority_levels": []
     },
     "decisions": [
       {"job_id": "49922584:0", "kept": true, "reasons": []},
-      {"job_id": "49922584:1", "kept": false, "reasons": ["experience", "salary"]}
+      {"job_id": "49922584:1", "kept": false, "reasons": ["experience", "employment"]}
     ]
   }
 }
@@ -219,4 +219,3 @@ TopK 순서의 공고 ID·직무 ID·회사·직무명·URL·점수·순위·근
   }
 }
 ```
-

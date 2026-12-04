@@ -23,8 +23,9 @@ def job(**updates):
 
 
 def rules(**updates):
-    return FilterRules(**(dict(allowed_locations=[], remote_policy='remote',
-                              max_experience_years=3, min_salary_usd=100000) | updates))
+    return FilterRules(**(dict(allowed_role_categories=[], allowed_countries=[],
+                              allowed_employment_types=['full_time'],
+                              max_experience_years=3, excluded_seniority_levels=[]) | updates))
 
 
 @pytest.mark.parametrize('updates,keep', [
@@ -32,10 +33,10 @@ def rules(**updates):
     ({'min_experience_years': 3}, True),
     ({'min_experience_years': 4}, False),
     ({'salary_max_usd': 100000}, True),
-    ({'salary_max_usd': 99999}, False),
+    ({'salary_max_usd': 99999}, True),
     ({'salary_min_usd': 70000}, True),
     ({'salary_min_usd': 70000, 'salary_max_usd': 150000}, True),
-    ({'remote_policy': 'onsite'}, False),
+    ({'remote_policy': 'onsite'}, True),
 ])
 def test_non_semantic_boundaries(updates, keep):
     metrics = Metrics()
@@ -47,12 +48,13 @@ def test_non_semantic_boundaries(updates, keep):
 def test_location_and_disabled_rules():
     metrics = Metrics()
     selected = NonSemanticFilter(metrics).run(
-        [job(location=' SEOUL '), job(location='London'), job(location=None)],
-        rules(allowed_locations=['Seoul']),
+        [job(location='US', eligible_countries=['United States of America']),
+         job(location='London', eligible_countries=['United Kingdom']), job(location=None)],
+        rules(allowed_countries=['United States of America']),
     )
     assert len(selected) == 2
-    assert NonSemanticFilter(Metrics()).run([job(remote_policy='onsite', min_experience_years=20)],
-        rules(remote_policy=None, max_experience_years=None, min_salary_usd=None))
+    assert NonSemanticFilter(Metrics()).run([job(employment_type='contract', min_experience_years=20)],
+        rules(allowed_employment_types=[], max_experience_years=None))
 
 
 @pytest.mark.parametrize('rows', [
@@ -94,7 +96,7 @@ class MultiRoleLLM(MockLLMClient):
             return response_model(required_conditions=['remote'], preferences=['ML'], filter_rules=rules())
         if response_model is JobExtractResponse:
             fields = set(ExtractedRole.model_fields)
-            return response_model(roles=[ExtractedRole(**{k: v for k, v in job(remote_policy=p).model_dump().items() if k in fields})
+            return response_model(roles=[ExtractedRole(**{k: v for k, v in job(remote_policy=p, employment_type='contract' if p == 'onsite' else 'full_time').model_dump().items() if k in fields})
                                          for p in ['onsite', 'remote', 'remote']])
         if response_model is EligibilityResponse:
             return response_model(eligibility='eligible', reason='ok')
