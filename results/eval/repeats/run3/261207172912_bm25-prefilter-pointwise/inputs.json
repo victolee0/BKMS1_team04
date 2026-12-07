@@ -1,0 +1,19 @@
+{
+  "source_commit": "9fb2606eac54c7f85e9ef28f4aad419b2dae0ae3",
+  "query_id": "US_AI_engineer",
+  "n_postings": 100,
+  "files": {
+    "postings": {
+      "path": "data/eval/real_postings.jsonl",
+      "sha256": "396229e30f0cb2d9076ac691ca237fc1b9075e221c455e477ec1d691cd4cd065"
+    },
+    "labels": {
+      "path": "data/eval/real_labels.csv",
+      "sha256": "048dc739fc07a418ffe5384814380bcbeb85f8020004e6055416c7cd20e059c4"
+    },
+    "queries": {
+      "path": "data/eval/queries.json",
+      "sha256": "a44b0817885e0c7aca271eac9ddd6551d2abbfcb4d8ea41135cbefb2276dee96"
+    }
+  }
+}

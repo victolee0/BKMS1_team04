@@ -1,0 +1,3 @@
+﻿method,backend,stage,input_rows,output_rows,llm_calls,embedding_calls,input_tokens,output_tokens,elapsed_seconds
+baseline-single,openai,baseline_single_prompt,100,52,100,0,93360,60601,102.44942354201339
+baseline-single,openai,top_k,52,10,0,0,0,0,4.0708022424951196e-05

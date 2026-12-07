@@ -1,0 +1,2324 @@
+{
+  "sem_job_filter_decisions": {
+    "decisions": [
+      {
+        "post_id": "49522949",
+        "job_id": "49522949:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523558",
+        "job_id": "49523558:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523703",
+        "job_id": "49523703:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523797",
+        "job_id": "49523797:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523808",
+        "job_id": "49523808:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49523808",
+        "job_id": "49523808:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523808",
+        "job_id": "49523808:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523808",
+        "job_id": "49523808:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:6",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:7",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:8",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:9",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523950",
+        "job_id": "49523950:10",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523956",
+        "job_id": "49523956:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49523985",
+        "job_id": "49523985:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49523985",
+        "job_id": "49523985:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524167",
+        "job_id": "49524167:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524167",
+        "job_id": "49524167:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524167",
+        "job_id": "49524167:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524167",
+        "job_id": "49524167:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524180",
+        "job_id": "49524180:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524180",
+        "job_id": "49524180:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524180",
+        "job_id": "49524180:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524180",
+        "job_id": "49524180:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524180",
+        "job_id": "49524180:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524406",
+        "job_id": "49524406:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524502",
+        "job_id": "49524502:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524520",
+        "job_id": "49524520:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524520",
+        "job_id": "49524520:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524520",
+        "job_id": "49524520:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524731",
+        "job_id": "49524731:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524781",
+        "job_id": "49524781:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524781",
+        "job_id": "49524781:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524781",
+        "job_id": "49524781:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524781",
+        "job_id": "49524781:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524781",
+        "job_id": "49524781:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524781",
+        "job_id": "49524781:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524781",
+        "job_id": "49524781:6",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524822",
+        "job_id": "49524822:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524822",
+        "job_id": "49524822:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524880",
+        "job_id": "49524880:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49524943",
+        "job_id": "49524943:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49525399",
+        "job_id": "49525399:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49525463",
+        "job_id": "49525463:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49525600",
+        "job_id": "49525600:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49525600",
+        "job_id": "49525600:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49525600",
+        "job_id": "49525600:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49525748",
+        "job_id": "49525748:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526154",
+        "job_id": "49526154:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49526154",
+        "job_id": "49526154:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526154",
+        "job_id": "49526154:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526154",
+        "job_id": "49526154:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526154",
+        "job_id": "49526154:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526478",
+        "job_id": "49526478:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526478",
+        "job_id": "49526478:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526478",
+        "job_id": "49526478:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526478",
+        "job_id": "49526478:3",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49526478",
+        "job_id": "49526478:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49526478",
+        "job_id": "49526478:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49527113",
+        "job_id": "49527113:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49527113",
+        "job_id": "49527113:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49527452",
+        "job_id": "49527452:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49527646",
+        "job_id": "49527646:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49528364",
+        "job_id": "49528364:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49528405",
+        "job_id": "49528405:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49528405",
+        "job_id": "49528405:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49528405",
+        "job_id": "49528405:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49528637",
+        "job_id": "49528637:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49528637",
+        "job_id": "49528637:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49528637",
+        "job_id": "49528637:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49528837",
+        "job_id": "49528837:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49530057",
+        "job_id": "49530057:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49530909",
+        "job_id": "49530909:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49530909",
+        "job_id": "49530909:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49530909",
+        "job_id": "49530909:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49531439",
+        "job_id": "49531439:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49532898",
+        "job_id": "49532898:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49532978",
+        "job_id": "49532978:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49534270",
+        "job_id": "49534270:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49534270",
+        "job_id": "49534270:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49534270",
+        "job_id": "49534270:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49534270",
+        "job_id": "49534270:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49534270",
+        "job_id": "49534270:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:3",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:4",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:5",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:6",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:7",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49537584",
+        "job_id": "49537584:8",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49540773",
+        "job_id": "49540773:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49541233",
+        "job_id": "49541233:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:6",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:7",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49541388",
+        "job_id": "49541388:8",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49543040",
+        "job_id": "49543040:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49546647",
+        "job_id": "49546647:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49550509",
+        "job_id": "49550509:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49552294",
+        "job_id": "49552294:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49555567",
+        "job_id": "49555567:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49559434",
+        "job_id": "49559434:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49559434",
+        "job_id": "49559434:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49559434",
+        "job_id": "49559434:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49559434",
+        "job_id": "49559434:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49559434",
+        "job_id": "49559434:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49570095",
+        "job_id": "49570095:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49570095",
+        "job_id": "49570095:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49570095",
+        "job_id": "49570095:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49570095",
+        "job_id": "49570095:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49571280",
+        "job_id": "49571280:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49595476",
+        "job_id": "49595476:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49595476",
+        "job_id": "49595476:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49595476",
+        "job_id": "49595476:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49598799",
+        "job_id": "49598799:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49609343",
+        "job_id": "49609343:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49661611",
+        "job_id": "49661611:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:3",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:6",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:7",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:8",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49713455",
+        "job_id": "49713455:9",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922615",
+        "job_id": "49922615:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922615",
+        "job_id": "49922615:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922615",
+        "job_id": "49922615:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922615",
+        "job_id": "49922615:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922693",
+        "job_id": "49922693:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922693",
+        "job_id": "49922693:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922769",
+        "job_id": "49922769:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922803",
+        "job_id": "49922803:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49922899",
+        "job_id": "49922899:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49923010",
+        "job_id": "49923010:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49923163",
+        "job_id": "49923163:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49923454",
+        "job_id": "49923454:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49924087",
+        "job_id": "49924087:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49924087",
+        "job_id": "49924087:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49924087",
+        "job_id": "49924087:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49924087",
+        "job_id": "49924087:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49924087",
+        "job_id": "49924087:4",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49924087",
+        "job_id": "49924087:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49924239",
+        "job_id": "49924239:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49924581",
+        "job_id": "49924581:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49926511",
+        "job_id": "49926511:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49926793",
+        "job_id": "49926793:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49926811",
+        "job_id": "49926811:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927083",
+        "job_id": "49927083:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49927083",
+        "job_id": "49927083:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927083",
+        "job_id": "49927083:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927083",
+        "job_id": "49927083:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927083",
+        "job_id": "49927083:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927984",
+        "job_id": "49927984:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927984",
+        "job_id": "49927984:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927984",
+        "job_id": "49927984:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49927984",
+        "job_id": "49927984:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49927984",
+        "job_id": "49927984:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49928334",
+        "job_id": "49928334:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928334",
+        "job_id": "49928334:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:3",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:4",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:5",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:6",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:7",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:8",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49928396",
+        "job_id": "49928396:9",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49929264",
+        "job_id": "49929264:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49929264",
+        "job_id": "49929264:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49929264",
+        "job_id": "49929264:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49929798",
+        "job_id": "49929798:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49930681",
+        "job_id": "49930681:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49930868",
+        "job_id": "49930868:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49930868",
+        "job_id": "49930868:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49931740",
+        "job_id": "49931740:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49932264",
+        "job_id": "49932264:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49933038",
+        "job_id": "49933038:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49935210",
+        "job_id": "49935210:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49935587",
+        "job_id": "49935587:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49939804",
+        "job_id": "49939804:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49946276",
+        "job_id": "49946276:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49946276",
+        "job_id": "49946276:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49962075",
+        "job_id": "49962075:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49962303",
+        "job_id": "49962303:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49964254",
+        "job_id": "49964254:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49965012",
+        "job_id": "49965012:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49966852",
+        "job_id": "49966852:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49966852",
+        "job_id": "49966852:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49968228",
+        "job_id": "49968228:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49968228",
+        "job_id": "49968228:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49968228",
+        "job_id": "49968228:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49972736",
+        "job_id": "49972736:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49972736",
+        "job_id": "49972736:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49972736",
+        "job_id": "49972736:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49972736",
+        "job_id": "49972736:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:6",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980680",
+        "job_id": "49980680:7",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:2",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:6",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49980976",
+        "job_id": "49980976:7",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49987144",
+        "job_id": "49987144:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49987144",
+        "job_id": "49987144:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49991656",
+        "job_id": "49991656:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49994263",
+        "job_id": "49994263:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49994263",
+        "job_id": "49994263:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49995549",
+        "job_id": "49995549:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49997244",
+        "job_id": "49997244:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49997244",
+        "job_id": "49997244:1",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49997244",
+        "job_id": "49997244:2",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "49997244",
+        "job_id": "49997244:3",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49997244",
+        "job_id": "49997244:4",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "49997244",
+        "job_id": "49997244:5",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "50003866",
+        "job_id": "50003866:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "50004401",
+        "job_id": "50004401:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "50063001",
+        "job_id": "50063001:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "50063001",
+        "job_id": "50063001:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      }
+    ]
+  },
+  "sem_job_filter": [
+    {
+      "post_id": "49522949",
+      "job_id": "49522949:0"
+    },
+    {
+      "post_id": "49523808",
+      "job_id": "49523808:0"
+    },
+    {
+      "post_id": "49523950",
+      "job_id": "49523950:0"
+    },
+    {
+      "post_id": "49523950",
+      "job_id": "49523950:1"
+    },
+    {
+      "post_id": "49523950",
+      "job_id": "49523950:2"
+    },
+    {
+      "post_id": "49523956",
+      "job_id": "49523956:0"
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985:0"
+    },
+    {
+      "post_id": "49524167",
+      "job_id": "49524167:0"
+    },
+    {
+      "post_id": "49524167",
+      "job_id": "49524167:1"
+    },
+    {
+      "post_id": "49524167",
+      "job_id": "49524167:2"
+    },
+    {
+      "post_id": "49524520",
+      "job_id": "49524520:1"
+    },
+    {
+      "post_id": "49524731",
+      "job_id": "49524731:0"
+    },
+    {
+      "post_id": "49524781",
+      "job_id": "49524781:0"
+    },
+    {
+      "post_id": "49524822",
+      "job_id": "49524822:0"
+    },
+    {
+      "post_id": "49524822",
+      "job_id": "49524822:1"
+    },
+    {
+      "post_id": "49524943",
+      "job_id": "49524943:0"
+    },
+    {
+      "post_id": "49525463",
+      "job_id": "49525463:0"
+    },
+    {
+      "post_id": "49525600",
+      "job_id": "49525600:0"
+    },
+    {
+      "post_id": "49525600",
+      "job_id": "49525600:1"
+    },
+    {
+      "post_id": "49526154",
+      "job_id": "49526154:0"
+    },
+    {
+      "post_id": "49526478",
+      "job_id": "49526478:3"
+    },
+    {
+      "post_id": "49527452",
+      "job_id": "49527452:0"
+    },
+    {
+      "post_id": "49528405",
+      "job_id": "49528405:0"
+    },
+    {
+      "post_id": "49528637",
+      "job_id": "49528637:0"
+    },
+    {
+      "post_id": "49528837",
+      "job_id": "49528837:0"
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:0"
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:1"
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:2"
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:3"
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:4"
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:5"
+    },
+    {
+      "post_id": "49541233",
+      "job_id": "49541233:0"
+    },
+    {
+      "post_id": "49541388",
+      "job_id": "49541388:0"
+    },
+    {
+      "post_id": "49541388",
+      "job_id": "49541388:1"
+    },
+    {
+      "post_id": "49555567",
+      "job_id": "49555567:0"
+    },
+    {
+      "post_id": "49559434",
+      "job_id": "49559434:0"
+    },
+    {
+      "post_id": "49559434",
+      "job_id": "49559434:1"
+    },
+    {
+      "post_id": "49570095",
+      "job_id": "49570095:0"
+    },
+    {
+      "post_id": "49595476",
+      "job_id": "49595476:0"
+    },
+    {
+      "post_id": "49713455",
+      "job_id": "49713455:0"
+    },
+    {
+      "post_id": "49713455",
+      "job_id": "49713455:1"
+    },
+    {
+      "post_id": "49713455",
+      "job_id": "49713455:2"
+    },
+    {
+      "post_id": "49713455",
+      "job_id": "49713455:3"
+    },
+    {
+      "post_id": "49922693",
+      "job_id": "49922693:1"
+    },
+    {
+      "post_id": "49923454",
+      "job_id": "49923454:0"
+    },
+    {
+      "post_id": "49924087",
+      "job_id": "49924087:4"
+    },
+    {
+      "post_id": "49924239",
+      "job_id": "49924239:0"
+    },
+    {
+      "post_id": "49924581",
+      "job_id": "49924581:0"
+    },
+    {
+      "post_id": "49927083",
+      "job_id": "49927083:0"
+    },
+    {
+      "post_id": "49927984",
+      "job_id": "49927984:2"
+    },
+    {
+      "post_id": "49928334",
+      "job_id": "49928334:0"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:0"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:1"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:2"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:3"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:4"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:5"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:6"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:7"
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:8"
+    },
+    {
+      "post_id": "49929264",
+      "job_id": "49929264:2"
+    },
+    {
+      "post_id": "49929798",
+      "job_id": "49929798:0"
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:0"
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:1"
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:2"
+    },
+    {
+      "post_id": "49968228",
+      "job_id": "49968228:2"
+    },
+    {
+      "post_id": "49980680",
+      "job_id": "49980680:0"
+    },
+    {
+      "post_id": "49980680",
+      "job_id": "49980680:1"
+    },
+    {
+      "post_id": "49980976",
+      "job_id": "49980976:0"
+    },
+    {
+      "post_id": "49995549",
+      "job_id": "49995549:0"
+    },
+    {
+      "post_id": "49997244",
+      "job_id": "49997244:0"
+    },
+    {
+      "post_id": "49997244",
+      "job_id": "49997244:1"
+    },
+    {
+      "post_id": "49997244",
+      "job_id": "49997244:2"
+    },
+    {
+      "post_id": "50063001",
+      "job_id": "50063001:0"
+    }
+  ],
+  "ranking_pairwise": [
+    {
+      "post_id": "49528837",
+      "job_id": "49528837:0",
+      "rank": 1,
+      "score": null
+    },
+    {
+      "post_id": "49928334",
+      "job_id": "49928334:0",
+      "rank": 2,
+      "score": null
+    },
+    {
+      "post_id": "49995549",
+      "job_id": "49995549:0",
+      "rank": 3,
+      "score": null
+    },
+    {
+      "post_id": "49555567",
+      "job_id": "49555567:0",
+      "rank": 4,
+      "score": null
+    },
+    {
+      "post_id": "49929798",
+      "job_id": "49929798:0",
+      "rank": 5,
+      "score": null
+    },
+    {
+      "post_id": "49924581",
+      "job_id": "49924581:0",
+      "rank": 6,
+      "score": null
+    },
+    {
+      "post_id": "49525600",
+      "job_id": "49525600:0",
+      "rank": 7,
+      "score": null
+    },
+    {
+      "post_id": "49524822",
+      "job_id": "49524822:0",
+      "rank": 8,
+      "score": null
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985:0",
+      "rank": 9,
+      "score": null
+    },
+    {
+      "post_id": "49997244",
+      "job_id": "49997244:0",
+      "rank": 10,
+      "score": null
+    },
+    {
+      "post_id": "49570095",
+      "job_id": "49570095:0",
+      "rank": 11,
+      "score": null
+    },
+    {
+      "post_id": "49980976",
+      "job_id": "49980976:0",
+      "rank": 12,
+      "score": null
+    },
+    {
+      "post_id": "49924239",
+      "job_id": "49924239:0",
+      "rank": 13,
+      "score": null
+    },
+    {
+      "post_id": "49524943",
+      "job_id": "49524943:0",
+      "rank": 14,
+      "score": null
+    },
+    {
+      "post_id": "49541388",
+      "job_id": "49541388:0",
+      "rank": 15,
+      "score": null
+    },
+    {
+      "post_id": "49524781",
+      "job_id": "49524781:0",
+      "rank": 16,
+      "score": null
+    },
+    {
+      "post_id": "49524731",
+      "job_id": "49524731:0",
+      "rank": 17,
+      "score": null
+    },
+    {
+      "post_id": "49524520",
+      "job_id": "49524520:1",
+      "rank": 18,
+      "score": null
+    },
+    {
+      "post_id": "49524167",
+      "job_id": "49524167:0",
+      "rank": 19,
+      "score": null
+    },
+    {
+      "post_id": "49537584",
+      "job_id": "49537584:0",
+      "rank": 20,
+      "score": null
+    },
+    {
+      "post_id": "49526478",
+      "job_id": "49526478:3",
+      "rank": 21,
+      "score": null
+    },
+    {
+      "post_id": "49528637",
+      "job_id": "49528637:0",
+      "rank": 22,
+      "score": null
+    },
+    {
+      "post_id": "49527452",
+      "job_id": "49527452:0",
+      "rank": 23,
+      "score": null
+    },
+    {
+      "post_id": "49928396",
+      "job_id": "49928396:0",
+      "rank": 24,
+      "score": null
+    },
+    {
+      "post_id": "49929264",
+      "job_id": "49929264:2",
+      "rank": 25,
+      "score": null
+    },
+    {
+      "post_id": "49927984",
+      "job_id": "49927984:2",
+      "rank": 26,
+      "score": null
+    },
+    {
+      "post_id": "50063001",
+      "job_id": "50063001:0",
+      "rank": 27,
+      "score": null
+    },
+    {
+      "post_id": "49713455",
+      "job_id": "49713455:0",
+      "rank": 28,
+      "score": null
+    },
+    {
+      "post_id": "49924087",
+      "job_id": "49924087:4",
+      "rank": 29,
+      "score": null
+    },
+    {
+      "post_id": "49923454",
+      "job_id": "49923454:0",
+      "rank": 30,
+      "score": null
+    },
+    {
+      "post_id": "49595476",
+      "job_id": "49595476:0",
+      "rank": 31,
+      "score": null
+    },
+    {
+      "post_id": "49968228",
+      "job_id": "49968228:2",
+      "rank": 32,
+      "score": null
+    },
+    {
+      "post_id": "49541233",
+      "job_id": "49541233:0",
+      "rank": 33,
+      "score": null
+    },
+    {
+      "post_id": "49528405",
+      "job_id": "49528405:0",
+      "rank": 34,
+      "score": null
+    },
+    {
+      "post_id": "49559434",
+      "job_id": "49559434:0",
+      "rank": 35,
+      "score": null
+    },
+    {
+      "post_id": "49523956",
+      "job_id": "49523956:0",
+      "rank": 36,
+      "score": null
+    },
+    {
+      "post_id": "49523808",
+      "job_id": "49523808:0",
+      "rank": 37,
+      "score": null
+    },
+    {
+      "post_id": "49525463",
+      "job_id": "49525463:0",
+      "rank": 38,
+      "score": null
+    },
+    {
+      "post_id": "49980680",
+      "job_id": "49980680:0",
+      "rank": 39,
+      "score": null
+    },
+    {
+      "post_id": "49522949",
+      "job_id": "49522949:0",
+      "rank": 40,
+      "score": null
+    },
+    {
+      "post_id": "49927083",
+      "job_id": "49927083:0",
+      "rank": 41,
+      "score": null
+    },
+    {
+      "post_id": "49523950",
+      "job_id": "49523950:0",
+      "rank": 42,
+      "score": null
+    },
+    {
+      "post_id": "49935587",
+      "job_id": "49935587:0",
+      "rank": 43,
+      "score": null
+    },
+    {
+      "post_id": "49922693",
+      "job_id": "49922693:1",
+      "rank": 44,
+      "score": null
+    },
+    {
+      "post_id": "49526154",
+      "job_id": "49526154:0",
+      "rank": 45,
+      "score": null
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "49528837",
+      "job_id": "49528837:0",
+      "rank": 1,
+      "score": null
+    },
+    {
+      "post_id": "49928334",
+      "job_id": "49928334:0",
+      "rank": 2,
+      "score": null
+    },
+    {
+      "post_id": "49995549",
+      "job_id": "49995549:0",
+      "rank": 3,
+      "score": null
+    },
+    {
+      "post_id": "49555567",
+      "job_id": "49555567:0",
+      "rank": 4,
+      "score": null
+    },
+    {
+      "post_id": "49929798",
+      "job_id": "49929798:0",
+      "rank": 5,
+      "score": null
+    },
+    {
+      "post_id": "49924581",
+      "job_id": "49924581:0",
+      "rank": 6,
+      "score": null
+    },
+    {
+      "post_id": "49525600",
+      "job_id": "49525600:0",
+      "rank": 7,
+      "score": null
+    },
+    {
+      "post_id": "49524822",
+      "job_id": "49524822:0",
+      "rank": 8,
+      "score": null
+    },
+    {
+      "post_id": "49523985",
+      "job_id": "49523985:0",
+      "rank": 9,
+      "score": null
+    },
+    {
+      "post_id": "49997244",
+      "job_id": "49997244:0",
+      "rank": 10,
+      "score": null
+    }
+  ]
+}

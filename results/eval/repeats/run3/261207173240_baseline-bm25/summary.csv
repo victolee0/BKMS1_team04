@@ -1,0 +1,2 @@
+﻿method,backend,n_input,n_recommended,ndcg@10,llm_calls,embedding_calls,input_tokens,output_tokens,elapsed_seconds
+baseline-bm25,openai,100,10,0.3064583523403573,0,0,0,0,0.004274292004993185

@@ -86,6 +86,31 @@ python -m jobsem.cli --dataset data/eval/synthetic_postings.jsonl --query data/e
 
 각 데이터셋의 공고 100개를 동일 질의 `US_AI_engineer`로 평가했다. 생성 모델은 `gpt-6-luna`, 임베딩 모델은 `text-embedding-3-small`이며 BM25 후보는 50개, 방법별 동시 요청은 최대 5개다. 두 데이터셋 모두 공고별 0~3등급을 사용해 nDCG@10을 계산했다.
 
+#### 전체 14개 방법의 3회 평균
+
+공고 100개씩에 대해 14개 방법을 각각 3회 실행했다(실데이터 42건, 합성 데이터 42건). 평균은 각 회차 nDCG@10을 반올림하기 전에 합산해 3으로 나눈 값이다. 입력 공고·라벨·질의·모델·파이프라인 설정은 세 회차에서 동일하다.
+
+[전체 3회 실험 보고서 PDF](results/ndcg_20261207/all_three_run_report.pdf) · [회차별 점수·평균 사용량·84개 실행 경로 CSV](results/ndcg_20261207/all_three_run_means.csv)
+
+| 순위 | 실데이터 방법 | 평균 nDCG@10 | 합성 데이터 방법 | 평균 nDCG@10 |
+|---:|---|---:|---|---:|
+| 1 | `structured-bm25-prefilter-pointwise` | 0.9303 | `original-pairwise` | 0.9659 |
+| 2 | `bm25-prefilter-pointwise` | 0.9132 | `original-pointwise` | 0.9525 |
+| 3 | `structured-pairwise` | 0.9051 | `baseline-single` | 0.8994 |
+| 4 | `structured-pointwise` | 0.8999 | `structured-pointwise` | 0.8313 |
+| 5 | `bm25-prefilter-pairwise` | 0.8872 | `bm25-prefilter-pairwise` | 0.7436 |
+| 6 | `extract-no-filter-pointwise` | 0.8836 | `bm25-prefilter-pointwise` | 0.7190 |
+| 7 | `original-pairwise` | 0.8776 | `structured-pairwise` | 0.6808 |
+| 8 | `original-pointwise` | 0.8409 | `structured-bm25-prefilter-pointwise` | 0.6470 |
+| 9 | `baseline-single` | 0.8021 | `extract-filter-pointwise` | 0.6191 |
+| 10 | `baseline-embedding` | 0.4381 | `extract-filter-pairwise` | 0.6030 |
+| 11 | `extract-filter-pairwise` | 0.3383 | `extract-no-filter-pointwise` | 0.5353 |
+| 12 | `extract-filter-pointwise` | 0.3368 | `extract-bm25-filter-pointwise` | 0.2387 |
+| 13 | `baseline-bm25` | 0.3065 | `baseline-embedding` | 0.1737 |
+| 14 | `extract-bm25-filter-pointwise` | 0.2073 | `baseline-bm25` | 0.0744 |
+
+첫 실행 28건과 상위 3개 방법의 기존 추가 실행 12건을 포함했다. 각 데이터셋의 나머지 11개 방법은 두 번씩 추가 실행했다. 아래에 첫 실행과 상위 3개 방법의 당시 결과를 함께 보관했다.
+
 #### 14개 방법의 첫 실행
 
 각 점수는 해당 실행의 요약 파일로 연결된다. 실데이터 점수가 높은 순서로 정렬했다. [전체 측정값 CSV](results/ndcg_20261207/comparison.csv) · [실험 보고서 PDF](results/ndcg_20261207/job_recommendation_ndcg_20261207.pdf)

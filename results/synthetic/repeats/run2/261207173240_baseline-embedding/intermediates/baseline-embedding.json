@@ -1,0 +1,186 @@
+{
+  "baseline_embedding": [
+    {
+      "post_id": "syn_051",
+      "job_id": "syn_051",
+      "rank": 1,
+      "score": 0.6535908361586131
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071",
+      "rank": 2,
+      "score": 0.6325322683715086
+    },
+    {
+      "post_id": "syn_046",
+      "job_id": "syn_046",
+      "rank": 3,
+      "score": 0.6149323001989362
+    },
+    {
+      "post_id": "syn_067",
+      "job_id": "syn_067",
+      "rank": 4,
+      "score": 0.6149263109368031
+    },
+    {
+      "post_id": "syn_036",
+      "job_id": "syn_036",
+      "rank": 5,
+      "score": 0.6067113212989894
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076",
+      "rank": 6,
+      "score": 0.6053462480248022
+    },
+    {
+      "post_id": "syn_039",
+      "job_id": "syn_039",
+      "rank": 7,
+      "score": 0.6050899599601548
+    },
+    {
+      "post_id": "syn_064",
+      "job_id": "syn_064",
+      "rank": 8,
+      "score": 0.604541583123907
+    },
+    {
+      "post_id": "syn_074",
+      "job_id": "syn_074",
+      "rank": 9,
+      "score": 0.6022422383870114
+    },
+    {
+      "post_id": "syn_025",
+      "job_id": "syn_025",
+      "rank": 10,
+      "score": 0.6006014693167787
+    },
+    {
+      "post_id": "syn_026",
+      "job_id": "syn_026",
+      "rank": 11,
+      "score": 0.600382489467874
+    },
+    {
+      "post_id": "syn_072",
+      "job_id": "syn_072",
+      "rank": 12,
+      "score": 0.5956170467083642
+    },
+    {
+      "post_id": "syn_035",
+      "job_id": "syn_035",
+      "rank": 13,
+      "score": 0.5939650142838291
+    },
+    {
+      "post_id": "syn_078",
+      "job_id": "syn_078",
+      "rank": 14,
+      "score": 0.5921864539249904
+    },
+    {
+      "post_id": "syn_003",
+      "job_id": "syn_003",
+      "rank": 15,
+      "score": 0.5904793510785076
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018",
+      "rank": 16,
+      "score": 0.5860587138344593
+    },
+    {
+      "post_id": "syn_027",
+      "job_id": "syn_027",
+      "rank": 17,
+      "score": 0.5855835359677187
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053",
+      "rank": 18,
+      "score": 0.5855338387254329
+    },
+    {
+      "post_id": "syn_081",
+      "job_id": "syn_081",
+      "rank": 19,
+      "score": 0.5846440049793196
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070",
+      "rank": 20,
+      "score": 0.5845346252993125
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "syn_051",
+      "job_id": "syn_051",
+      "rank": 1,
+      "score": 0.6535908361586131
+    },
+    {
+      "post_id": "syn_071",
+      "job_id": "syn_071",
+      "rank": 2,
+      "score": 0.6325322683715086
+    },
+    {
+      "post_id": "syn_046",
+      "job_id": "syn_046",
+      "rank": 3,
+      "score": 0.6149323001989362
+    },
+    {
+      "post_id": "syn_067",
+      "job_id": "syn_067",
+      "rank": 4,
+      "score": 0.6149263109368031
+    },
+    {
+      "post_id": "syn_036",
+      "job_id": "syn_036",
+      "rank": 5,
+      "score": 0.6067113212989894
+    },
+    {
+      "post_id": "syn_076",
+      "job_id": "syn_076",
+      "rank": 6,
+      "score": 0.6053462480248022
+    },
+    {
+      "post_id": "syn_039",
+      "job_id": "syn_039",
+      "rank": 7,
+      "score": 0.6050899599601548
+    },
+    {
+      "post_id": "syn_064",
+      "job_id": "syn_064",
+      "rank": 8,
+      "score": 0.604541583123907
+    },
+    {
+      "post_id": "syn_074",
+      "job_id": "syn_074",
+      "rank": 9,
+      "score": 0.6022422383870114
+    },
+    {
+      "post_id": "syn_025",
+      "job_id": "syn_025",
+      "rank": 10,
+      "score": 0.6006014693167787
+    }
+  ]
+}

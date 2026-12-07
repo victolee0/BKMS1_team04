@@ -1,0 +1,575 @@
+{
+  "sem_profile_extract": {
+    "has_filter_rules": false
+  },
+  "bm25_prefilter": [
+    "syn_027",
+    "syn_031",
+    "syn_058",
+    "syn_056",
+    "syn_037",
+    "syn_075",
+    "syn_068",
+    "syn_032",
+    "syn_014",
+    "syn_010",
+    "syn_057",
+    "syn_098",
+    "syn_095",
+    "syn_035",
+    "syn_078",
+    "syn_042",
+    "syn_081",
+    "syn_092",
+    "syn_018",
+    "syn_094",
+    "syn_008",
+    "syn_060",
+    "syn_089",
+    "syn_084",
+    "syn_045",
+    "syn_011",
+    "syn_017",
+    "syn_036",
+    "syn_006",
+    "syn_070",
+    "syn_026",
+    "syn_007",
+    "syn_023",
+    "syn_002",
+    "syn_028",
+    "syn_074",
+    "syn_053",
+    "syn_034",
+    "syn_030",
+    "syn_080",
+    "syn_047",
+    "syn_033",
+    "syn_062",
+    "syn_067",
+    "syn_064",
+    "syn_050",
+    "syn_076",
+    "syn_005",
+    "syn_085",
+    "syn_049"
+  ],
+  "sem_job_filter_decisions": {
+    "decisions": [
+      {
+        "post_id": "syn_027",
+        "job_id": "syn_027:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_031",
+        "job_id": "syn_031:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_058",
+        "job_id": "syn_058:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_056",
+        "job_id": "syn_056:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_037",
+        "job_id": "syn_037:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_075",
+        "job_id": "syn_075:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_068",
+        "job_id": "syn_068:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_032",
+        "job_id": "syn_032:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_014",
+        "job_id": "syn_014:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_010",
+        "job_id": "syn_010:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_057",
+        "job_id": "syn_057:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_098",
+        "job_id": "syn_098:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_095",
+        "job_id": "syn_095:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_035",
+        "job_id": "syn_035:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_078",
+        "job_id": "syn_078:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_042",
+        "job_id": "syn_042:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_081",
+        "job_id": "syn_081:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_092",
+        "job_id": "syn_092:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_092",
+        "job_id": "syn_092:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_018",
+        "job_id": "syn_018:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_094",
+        "job_id": "syn_094:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_008",
+        "job_id": "syn_008:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_060",
+        "job_id": "syn_060:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_060",
+        "job_id": "syn_060:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_089",
+        "job_id": "syn_089:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_084",
+        "job_id": "syn_084:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_045",
+        "job_id": "syn_045:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_011",
+        "job_id": "syn_011:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_017",
+        "job_id": "syn_017:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_036",
+        "job_id": "syn_036:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_006",
+        "job_id": "syn_006:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_070",
+        "job_id": "syn_070:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_026",
+        "job_id": "syn_026:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_007",
+        "job_id": "syn_007:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_023",
+        "job_id": "syn_023:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_002",
+        "job_id": "syn_002:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_028",
+        "job_id": "syn_028:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_074",
+        "job_id": "syn_074:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_053",
+        "job_id": "syn_053:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_034",
+        "job_id": "syn_034:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_030",
+        "job_id": "syn_030:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_080",
+        "job_id": "syn_080:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_047",
+        "job_id": "syn_047:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_047",
+        "job_id": "syn_047:1",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_033",
+        "job_id": "syn_033:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_062",
+        "job_id": "syn_062:0",
+        "kept": true,
+        "eligibility": "eligible"
+      },
+      {
+        "post_id": "syn_067",
+        "job_id": "syn_067:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_064",
+        "job_id": "syn_064:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_050",
+        "job_id": "syn_050:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_076",
+        "job_id": "syn_076:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_005",
+        "job_id": "syn_005:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_085",
+        "job_id": "syn_085:0",
+        "kept": false,
+        "eligibility": "ineligible"
+      },
+      {
+        "post_id": "syn_049",
+        "job_id": "syn_049:0",
+        "kept": true,
+        "eligibility": "eligible"
+      }
+    ]
+  },
+  "sem_job_filter": [
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0"
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0"
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0"
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0"
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0"
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0"
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0"
+    },
+    {
+      "post_id": "syn_045",
+      "job_id": "syn_045:0"
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0"
+    },
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0"
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0"
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0"
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0"
+    }
+  ],
+  "ranking_pointwise": [
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "rank": 1,
+      "score": 98.0
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "rank": 2,
+      "score": 98.0
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "rank": 3,
+      "score": 96.0
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "rank": 4,
+      "score": 94.0
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "rank": 5,
+      "score": 88.0
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "rank": 6,
+      "score": 78.0
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "rank": 7,
+      "score": 76.0
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "rank": 8,
+      "score": 75.0
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "rank": 9,
+      "score": 68.0
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "rank": 10,
+      "score": 65.0
+    },
+    {
+      "post_id": "syn_045",
+      "job_id": "syn_045:0",
+      "rank": 11,
+      "score": 55.0
+    },
+    {
+      "post_id": "syn_070",
+      "job_id": "syn_070:0",
+      "rank": 12,
+      "score": 55.0
+    },
+    {
+      "post_id": "syn_089",
+      "job_id": "syn_089:0",
+      "rank": 13,
+      "score": 55.0
+    }
+  ],
+  "top_k": [
+    {
+      "post_id": "syn_007",
+      "job_id": "syn_007:0",
+      "rank": 1,
+      "score": 98.0
+    },
+    {
+      "post_id": "syn_053",
+      "job_id": "syn_053:0",
+      "rank": 2,
+      "score": 98.0
+    },
+    {
+      "post_id": "syn_037",
+      "job_id": "syn_037:0",
+      "rank": 3,
+      "score": 96.0
+    },
+    {
+      "post_id": "syn_018",
+      "job_id": "syn_018:0",
+      "rank": 4,
+      "score": 94.0
+    },
+    {
+      "post_id": "syn_098",
+      "job_id": "syn_098:0",
+      "rank": 5,
+      "score": 88.0
+    },
+    {
+      "post_id": "syn_031",
+      "job_id": "syn_031:0",
+      "rank": 6,
+      "score": 78.0
+    },
+    {
+      "post_id": "syn_049",
+      "job_id": "syn_049:0",
+      "rank": 7,
+      "score": 76.0
+    },
+    {
+      "post_id": "syn_062",
+      "job_id": "syn_062:0",
+      "rank": 8,
+      "score": 75.0
+    },
+    {
+      "post_id": "syn_092",
+      "job_id": "syn_092:0",
+      "rank": 9,
+      "score": 68.0
+    },
+    {
+      "post_id": "syn_042",
+      "job_id": "syn_042:0",
+      "rank": 10,
+      "score": 65.0
+    }
+  ]
+}
