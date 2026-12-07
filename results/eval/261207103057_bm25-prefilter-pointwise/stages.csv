@@ -1,0 +1,5 @@
+﻿method,backend,stage,input_rows,output_rows,llm_calls,embedding_calls,input_tokens,output_tokens,elapsed_seconds
+bm25-prefilter-pointwise,openai,bm25_prefilter,100,50,0,0,0,0,0.004145084007177502
+bm25-prefilter-pointwise,openai,sem_job_filter,50,36,50,0,59283,36114,59.41684787499253
+bm25-prefilter-pointwise,openai,ranking_pointwise,36,18,36,0,30106,9936,24.340457000012975
+bm25-prefilter-pointwise,openai,top_k,18,10,0,0,0,0,5.7290977565571666e-05

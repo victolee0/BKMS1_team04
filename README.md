@@ -72,7 +72,7 @@ python -m pytest -q
 python -m jobsem.cli --dataset data/eval/real_postings.jsonl --query data/eval/queries.json --query-id US_AI_engineer --labels data/eval/real_labels.csv --eval-kind real --backend openai --methods extract-filter-pointwise --out results/eval
 ```
 
-**합성 데이터 100개 평가 — Recall@5·10**
+**합성 데이터 100개 평가 — nDCG@10**
 
 ```powershell
 python -m jobsem.cli --dataset data/eval/synthetic_postings.jsonl --query data/eval/queries.json --query-id US_AI_engineer --labels data/eval/synthetic_labels.csv --eval-kind synthetic --backend openai --methods extract-filter-pointwise --out results/synthetic
@@ -81,6 +81,35 @@ python -m jobsem.cli --dataset data/eval/synthetic_postings.jsonl --query data/e
 `--methods all`로 전체 비교, `--candidate-count`로 BM25 후보 수 지정. 호출 제한 필요 시 `--max-llm-calls 500`처럼 명시. 미지정 시 제한 없음, 결과 설정의 호출 상한은 `null`
 
 ## 결과
+
+### 2026년 12월 7일 nDCG@10 평가
+
+각 데이터셋의 공고 100개를 동일 질의 `US_AI_engineer`로 평가했다. 생성 모델은 `gpt-6-luna`, 임베딩 모델은 `text-embedding-3-small`이며 BM25 후보는 50개, 방법별 동시 요청은 최대 5개다. 두 데이터셋 모두 공고별 0~3등급을 사용해 nDCG@10을 계산했다.
+
+#### 14개 방법의 첫 실행
+
+각 점수는 해당 실행의 요약 파일로 연결된다. 실데이터 점수가 높은 순서로 정렬했다. [전체 측정값 CSV](results/ndcg_20261207/comparison.csv) · [실험 보고서 PDF](results/ndcg_20261207/job_recommendation_ndcg_20261207.pdf)
+
+| 방법 | 실데이터 nDCG@10 | 합성 데이터 nDCG@10 |
+|---|---:|---:|
+| `bm25-prefilter-pairwise` | [0.9439](results/eval/261207104736_bm25-prefilter-pairwise/summary.json) | [0.7854](results/synthetic/261207103934_bm25-prefilter-pairwise/summary.json) |
+| `structured-bm25-prefilter-pointwise` | [0.9321](results/eval/261207103221_structured-bm25-prefilter-pointwise/summary.json) | [0.6670](results/synthetic/261207103106_structured-bm25-prefilter-pointwise/summary.json) |
+| `structured-pairwise` | [0.9313](results/eval/261207110324_structured-pairwise/summary.json) | [0.5588](results/synthetic/261207104911_structured-pairwise/summary.json) |
+| `bm25-prefilter-pointwise` | [0.9034](results/eval/261207103057_bm25-prefilter-pointwise/summary.json) | [0.7565](results/synthetic/261207103019_bm25-prefilter-pointwise/summary.json) |
+| `extract-no-filter-pointwise` | [0.8772](results/eval/261207104222_extract-no-filter-pointwise/summary.json) | [0.4412](results/synthetic/261207103707_extract-no-filter-pointwise/summary.json) |
+| `structured-pointwise` | [0.8738](results/eval/261207103737_structured-pointwise/summary.json) | [0.8595](results/synthetic/261207103415_structured-pointwise/summary.json) |
+| `original-pairwise` | [0.8646](results/eval/261207105111_original-pairwise/summary.json) | [0.9819](results/synthetic/261207104211_original-pairwise/summary.json) |
+| `baseline-single` | [0.8426](results/eval/261207102910_baseline-single/summary.json) | [0.9490](results/synthetic/261207102910_baseline-single/summary.json) |
+| `original-pointwise` | [0.8103](results/eval/261207103453_original-pointwise/summary.json) | [0.9659](results/synthetic/261207103243_original-pointwise/summary.json) |
+| `baseline-embedding` | [0.4381](results/eval/261207102907_baseline-embedding/summary.json) | [0.1737](results/synthetic/261207102907_baseline-embedding/summary.json) |
+| `extract-filter-pairwise` | [0.3872](results/eval/261207111442_extract-filter-pairwise/summary.json) | [0.6187](results/synthetic/261207105842_extract-filter-pairwise/summary.json) |
+| `extract-filter-pointwise` | [0.3567](results/eval/261207104011_extract-filter-pointwise/summary.json) | [0.6208](results/synthetic/261207103535_extract-filter-pointwise/summary.json) |
+| `baseline-bm25` | [0.3065](results/eval/261207102806_baseline-bm25/summary.json) | [0.0744](results/synthetic/261207102806_baseline-bm25/summary.json) |
+| `extract-bm25-filter-pointwise` | [0.1521](results/eval/261207103345_extract-bm25-filter-pointwise/summary.json) | [0.2187](results/synthetic/261207103152_extract-bm25-filter-pointwise/summary.json) |
+
+12월 7일 공개 결과의 `inputs.json`에는 입력을 재현할 수 있도록 원본 데이터·라벨·질의의 저장소 경로, 커밋 및 SHA-256이 있다. `rankings/`와 `intermediates/`에는 공고·직무 ID, 순위·점수, 필터 통과 여부와 사유 코드가 있다. 아래 예시는 로컬 CLI가 생성하는 전체 파일 형식이다.
+
+### 실행별 파일 구성
 
 매 실행마다 `<out>/<YYMMDDHHMMSS>_<PIPELINENAME>/` 신규 생성. 같은 초에 이름 중복 시 `_01`, `_02` 순으로 추가하여 기존 결과 보존
 
@@ -138,7 +167,7 @@ results/eval/261203103000_extract-filter-pointwise/
 }
 ```
 
-`real`: nDCG@10 / `synthetic`: Recall@5·10 / `demo`: 모두. 평가 단위 `post_id`, Recall 정답 `grade=3`. `run_type=smoke`에서는 정확도 필드 없음. 비용은 호출·토큰 기준이며 금액 환산 없음
+모든 데이터셋에서 nDCG@10 사용. 평가 단위는 `post_id`이며 모든 관련도 등급을 반영. `run_type=smoke`에서는 정확도 필드 없음. 비용은 호출·토큰 기준이며 금액 환산 없음
 
 ### `summary.csv` — 방법 간 비교표
 

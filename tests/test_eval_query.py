@@ -160,9 +160,9 @@ def test_four_grade_csv_sampling_and_metrics(tmp_path):
     assert main(args) == 0
     summaries = [json.loads(p.read_text(encoding='utf8')) for p in (tmp_path / 'out').glob('*/summary.json')]
     full = next(s for s in summaries if s['run_type'] == 'evaluation')
-    assert full['config']['recall_relevant_score'] == 3
+    assert full['config']['max_score'] == 3
     assert 'ndcg@10' in full['results'][0]
-    assert 'recall@10' in full['results'][0]
+    assert not {'recall@5', 'recall@10'} & full['results'][0].keys()
 
 
 
@@ -192,8 +192,7 @@ def test_new_evaluation_files_and_full_cli(kind, tmp_path):
     assert not summary['errors']
     assert len(summary['results']) == 14
     assert all(r['n_input'] == 100 for r in summary['results'])
-    metric = 'ndcg@10' if kind == 'real' else 'recall@10'
-    assert all(metric in r for r in summary['results'])
+    assert all('ndcg@10' in r and not {'recall@5', 'recall@10'} & r.keys() for r in summary['results'])
 
 
 def test_query_array_selection(tmp_path):

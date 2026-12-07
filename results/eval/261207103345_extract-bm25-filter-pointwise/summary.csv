@@ -1,0 +1,2 @@
+﻿method,backend,n_input,n_recommended,ndcg@10,llm_calls,embedding_calls,input_tokens,output_tokens,elapsed_seconds
+extract-bm25-filter-pointwise,openai,100,2,0.1520674310407554,55,0,54575,36558,67.57929187300033

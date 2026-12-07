@@ -159,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
         try:
             ranked = run_pipeline(method, jobs, profile, metrics, llm, embedder,
                                   k=args.k, candidate_count=args.candidate_count)
-            values = {} if args.sample_size is not None else evaluate(ranked, labels, args.eval_kind, relevant_score=max_score)
+            values = {} if args.sample_size is not None else evaluate(ranked, labels)
             row = {"method": method, "backend": args.backend, "n_input": len(jobs),
                    "n_recommended": len(ranked), **values, **metrics.totals()}
             summary_rows.append(row)
@@ -185,7 +185,7 @@ def main(argv: list[str] | None = None) -> int:
         "config": {"concurrency": args.concurrency, "query_id": query.query_id if query else None,
                    "sample_size": args.sample_size, "sample_per_score": args.sample_per_score,
                    "sample_scores": args.sample_scores if args.sample_per_score else None,
-                   "max_score": max_score, "recall_relevant_score": max_score,
+                   "max_score": max_score,
                    "seed": args.seed, "n_labeled": n_labeled,
                    "selected_post_ids": [job.post_id for job in jobs], "methods": methods, "k": args.k, "candidate_count": args.candidate_count,
                    "max_llm_calls_across_methods": args.max_llm_calls, "attempted_llm_calls": global_budget.used,

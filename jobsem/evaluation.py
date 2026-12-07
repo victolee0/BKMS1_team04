@@ -87,13 +87,6 @@ def ndcg_at_k(ranked: list[RankedJob], labels: dict[str, int], k: int) -> float:
     return dcg(actual) / denom if denom else 0.0
 
 
-def evaluate(ranked: list[RankedJob], labels: dict[str, int], kind: str, *, relevant_score: int = 3) -> dict:
-    """입력: 방법별 추천 결과. 출력: 가상 Recall / 실제 nDCG / 데모 전체 지표."""
-    if kind == "synthetic":
-        return {"recall@5": recall_at_k(ranked, labels, 5, relevant_score=relevant_score),
-                "recall@10": recall_at_k(ranked, labels, 10, relevant_score=relevant_score)}
-    if kind == "real":
-        return {"ndcg@10": ndcg_at_k(ranked, labels, 10)}
-    return {"recall@5": recall_at_k(ranked, labels, 5, relevant_score=relevant_score),
-            "recall@10": recall_at_k(ranked, labels, 10, relevant_score=relevant_score),
-            "ndcg@10": ndcg_at_k(ranked, labels, 10)}
+def evaluate(ranked: list[RankedJob], labels: dict[str, int], kind: str | None = None, *, relevant_score: int = 3) -> dict:
+    """공고 등급 전체를 사용한다. kind와 relevant_score는 이전 호출 방식과의 호환용이다."""
+    return {"ndcg@10": ndcg_at_k(ranked, labels, 10)}

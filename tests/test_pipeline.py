@@ -42,8 +42,8 @@ def test_metrics_and_all_mock_pipelines():
         stats = m.totals()
         assert stats['elapsed_seconds'] >= 0
         scores = evaluate(ranked, labels, 'synthetic')
-        assert 0.0 <= scores['recall@5'] <= 1.0
-        assert 0.0 <= scores['recall@10'] <= 1.0
+        assert set(scores) == {'ndcg@10'}
+        assert 0.0 <= scores['ndcg@10'] <= 1.0
         if method == 'baseline-bm25':
             assert stats['llm_calls'] == 0
         if method == 'baseline-embedding':

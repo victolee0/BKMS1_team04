@@ -23,8 +23,7 @@ with Path(args.out).open('w', encoding='utf-8-sig', newline='') as f:
     writer.writeheader()
     writer.writerows(rows)
 for r in rows:
-    print(f"{r['experiment']:28s} {r['method']:37s} recall@5={r.get('recall@5', '-')}, "
-          f"recall@10={r.get('recall@10', '-')}, nDCG@10={r.get('ndcg@10', '-')}, "
+    print(f"{r['experiment']:28s} {r['method']:37s} nDCG@10={r.get('ndcg@10', '-')}, "
           f"LLM calls={r['llm_calls']}, tokens={r['input_tokens']+r['output_tokens']}, "
           f"seconds={r['elapsed_seconds']:.2f}")
 print('비교표 저장:', args.out)

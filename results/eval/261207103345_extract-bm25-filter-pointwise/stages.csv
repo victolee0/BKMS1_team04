@@ -1,0 +1,8 @@
+﻿method,backend,stage,input_rows,output_rows,llm_calls,embedding_calls,input_tokens,output_tokens,elapsed_seconds
+extract-bm25-filter-pointwise,openai,sem_profile_extract,1,2,1,0,653,625,5.478314791020239
+extract-bm25-filter-pointwise,openai,bm25_prefilter,100,50,0,0,0,0,0.004561415989883244
+extract-bm25-filter-pointwise,openai,sem_job_extract,50,126,50,0,50333,35089,56.4578394999844
+extract-bm25-filter-pointwise,openai,non_semantic_filter,126,2,0,0,0,0,0.002042792009888217
+extract-bm25-filter-pointwise,openai,sem_job_filter,2,2,2,0,1824,398,2.8883285830088425
+extract-bm25-filter-pointwise,openai,ranking_pointwise,2,2,2,0,1765,446,2.74811466599931
+extract-bm25-filter-pointwise,openai,top_k,2,2,0,0,0,0,9.012498776428401e-05
