@@ -107,6 +107,23 @@ python -m jobsem.cli --dataset data/eval/synthetic_postings.jsonl --query data/e
 | `baseline-bm25` | [0.3065](results/eval/261207102806_baseline-bm25/summary.json) | [0.0744](results/synthetic/261207102806_baseline-bm25/summary.json) |
 | `extract-bm25-filter-pointwise` | [0.1521](results/eval/261207103345_extract-bm25-filter-pointwise/summary.json) | [0.2187](results/synthetic/261207103152_extract-bm25-filter-pointwise/summary.json) |
 
+#### 데이터별 상위 3개 방법의 3회 평균
+
+첫 실행에서 각 데이터셋의 nDCG@10 상위 3개 방법을 선정해 같은 공고·라벨·질의·모델 설정으로 두 번 더 실행했다. 평균은 첫 실행을 포함한 세 점수의 산술평균이며, 표시는 소수점 넷째 자리로 반올림했다. 각 회차 점수는 해당 실행의 요약 파일로 연결된다.
+
+[3회 평균과 실행 경로 CSV](results/ndcg_20261207/top3_three_run_means.csv) · [반복 실험 보고서 PDF](results/ndcg_20261207/top3_three_run_summary.pdf)
+
+| 데이터 | 방법 | 1회 | 2회 | 3회 | 평균 nDCG@10 | 평균 LLM 호출 | 평균 시간(초) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 실데이터 | `structured-bm25-prefilter-pointwise` | [0.9321](results/eval/261207103221_structured-bm25-prefilter-pointwise/summary.json) | [0.9256](results/eval/repeats/run2/261207113816_structured-bm25-prefilter-pointwise/summary.json) | [0.9331](results/eval/repeats/run3/261207113742_structured-bm25-prefilter-pointwise/summary.json) | **0.9303** | 86.3 | 80.20 |
+| 실데이터 | `structured-pairwise` | [0.9313](results/eval/261207110324_structured-pairwise/summary.json) | [0.9078](results/eval/repeats/run2/261207112621_structured-pairwise/summary.json) | [0.8762](results/eval/repeats/run3/261207112621_structured-pairwise/summary.json) | **0.9051** | 289.3 | 677.16 |
+| 실데이터 | `bm25-prefilter-pairwise` | [0.9439](results/eval/261207104736_bm25-prefilter-pairwise/summary.json) | [0.8448](results/eval/repeats/run2/261207113402_bm25-prefilter-pairwise/summary.json) | [0.8728](results/eval/repeats/run3/261207113342_bm25-prefilter-pairwise/summary.json) | **0.8872** | 101.0 | 218.52 |
+| 합성 데이터 | `original-pairwise` | [0.9819](results/synthetic/261207104211_original-pairwise/summary.json) | [0.9883](results/synthetic/repeats/run2/261207112621_original-pairwise/summary.json) | [0.9274](results/synthetic/repeats/run3/261207112621_original-pairwise/summary.json) | **0.9659** | 217.0 | 440.30 |
+| 합성 데이터 | `original-pointwise` | [0.9659](results/synthetic/261207103243_original-pointwise/summary.json) | [0.9688](results/synthetic/repeats/run2/261207113724_original-pointwise/summary.json) | [0.9227](results/synthetic/repeats/run3/261207113640_original-pointwise/summary.json) | **0.9525** | 130.3 | 91.82 |
+| 합성 데이터 | `baseline-single` | [0.9490](results/synthetic/261207102910_baseline-single/summary.json) | [0.8762](results/synthetic/repeats/run2/261207113854_baseline-single/summary.json) | [0.8730](results/synthetic/repeats/run3/261207113836_baseline-single/summary.json) | **0.8994** | 100.0 | 68.51 |
+
+표는 각 데이터셋의 선정된 세 방법을 평균 nDCG@10 순으로 정렬했다. 시간은 방법별 단계 경과시간 합계다. 추가 실행은 방법당 최대 5개 요청, 동시에 최대 4개 실험으로 진행했다.
+
 12월 7일 공개 결과의 `inputs.json`에는 입력을 재현할 수 있도록 원본 데이터·라벨·질의의 저장소 경로, 커밋 및 SHA-256이 있다. `rankings/`와 `intermediates/`에는 공고·직무 ID, 순위·점수, 필터 통과 여부와 사유 코드가 있다. 아래 예시는 로컬 CLI가 생성하는 전체 파일 형식이다.
 
 ### 실행별 파일 구성

@@ -1,0 +1,2 @@
+﻿method,backend,n_input,n_recommended,ndcg@10,llm_calls,embedding_calls,input_tokens,output_tokens,elapsed_seconds
+original-pointwise,openai,100,10,0.9688407993568972,131,0,129550,40988,89.32189454100444
